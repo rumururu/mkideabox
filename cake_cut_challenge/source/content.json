@@ -29,6 +29,10 @@
         "순위는 선택 기능입니다. 처음 '순위에 올리기'를 누를 때 동의를 묻고, 동의한 경우에만 정보를 보냅니다. 보내는 정보는 앱이 처음 만든 무작위 설치 ID(광고 ID·기기 ID가 아님), 그림 별명(디저트 그림 번호와 4자리 숫자, 예: 🍰 #4821), 날짜, 케이크 종류, 점수뿐입니다. 사진, 칼선, 이름, 사용자가 입력한 글자는 보내지 않으며 채팅 기능도 없습니다. 다른 사용자에게는 그림 별명, 점수, 순위만 보입니다. 서버는 Supabase, Inc.의 서비스(서울 리전)를 사용하며 순위 표시와 남용 방지(요청 횟수 제한)에만 씁니다. 요청 횟수 제한용 기록은 1분 뒤 지워지고, 순위 기록은 사용자가 지울 때까지 보관합니다. Supabase 개인정보처리방침: https://supabase.com/privacy"
       ],
       [
+        "웹 링크 방문 횟수",
+        "웹 페이지(cake.mkideabox.com)를 게시물 링크로 열면, 그 링크에 붙은 출처 이름(예: threads)별로 '방문'과 '채점 완료'를 하루 단위 합계 횟수로만 셉니다. 설치 ID·기기 정보·IP 주소는 함께 저장하지 않으므로 누가 방문했는지는 알 수 없습니다. 같은 브라우저는 출처마다 한 번만 세도록 그 표시를 브라우저 안에 저장합니다. 앱에서는 세지 않습니다."
+      ],
+      [
         "데이터 삭제",
         "순위 화면의 '내 순위 기록 지우기'를 누르면 서버의 순위 기록(설치 ID·그림 별명·점수)이 바로 지워지고 참여 동의도 취소됩니다. 앱을 삭제하면 기기에 저장된 정보가 모두 지워집니다. 앱을 먼저 삭제했다면 그림 별명과 순위에 올린 날짜를 아래 메일로 알려 주세요. 확인 후 삭제합니다. 광고 관련 데이터는 Google이 처리하며, 기기 설정에서 광고 ID를 재설정·삭제하거나(Android) 추적 허용을 끄면(iOS) 맞춤 광고를 막을 수 있습니다. 사진 도전은 30일 뒤 자동으로 지워지며, 더 빨리 지우려면 도전 링크를 메일로 보내 주세요."
       ],
@@ -78,6 +82,10 @@
       [
         "Today's cake rankings",
         "The rankings are optional. The first time you tap \"Post to rankings\", the app asks for your consent and sends information only if you agree. It sends only a random install ID created by the app (not an advertising ID or device ID), a picture name (a dessert picture number and 4 digits, for example 🍰 #4821), the date, the cake type and your score. Photos, cuts, names and anything you type are never sent, and there is no chat. Other users see only the picture name, score and rank. The server runs on Supabase, Inc. (Seoul region) and is used only to show the rankings and prevent abuse (rate limits). Rate-limit records are deleted after one minute; ranking records are kept until you delete them. Supabase privacy policy: https://supabase.com/privacy"
+      ],
+      [
+        "Web link visit counts",
+        "When the web page (cake.mkideabox.com) is opened from a link that carries a source name (for example, threads), we count 'visits' and 'finished scorings' for that source as daily totals only. No install ID, device information or IP address is stored with these counts, so we cannot tell who visited. To count each browser only once per source, a marker is kept in that browser. The app does not count anything."
       ],
       [
         "Deleting your data",
@@ -131,6 +139,10 @@
         "ランキングは任意の機能です。初めて「ランキングに登録」を押したときに同意を求め、同意した場合だけ情報を送ります。送る情報は、本アプリが最初に作ったランダムなインストールID（広告IDや端末IDではありません）、絵の名前（デザートの絵の番号と4桁の数字。例: 🍰 #4821）、日付、ケーキの種類、スコアだけです。写真、切れ目、名前、ユーザーが入力した文字は送らず、チャット機能もありません。他のユーザーに見えるのは絵の名前、スコア、順位だけです。サーバーはSupabase, Inc.のサービス（ソウルリージョン）を使い、ランキングの表示と不正防止（リクエスト回数の制限）だけに使います。回数制限用の記録は1分後に消え、ランキングの記録はユーザーが削除するまで保管します。Supabaseのプライバシーポリシー: https://supabase.com/privacy"
       ],
       [
+        "ウェブリンクの訪問数",
+        "ウェブページ（cake.mkideabox.com）を投稿のリンクから開いた場合、リンクに付いた出所名（例：threads）ごとに「訪問」と「採点完了」を1日単位の合計回数としてのみ数えます。インストールID・端末情報・IPアドレスは一緒に保存しないため、誰が訪問したかは分かりません。同じブラウザを出所ごとに1回だけ数えるため、その印をブラウザ内に保存します。アプリでは数えません。"
+      ],
+      [
         "データの削除",
         "ランキング画面の「ランキング記録を削除」を押すと、サーバーのランキング記録（インストールID・絵の名前・スコア）がすぐに削除され、参加の同意も取り消されます。アプリを削除すると端末に保存された情報はすべて消えます。先にアプリを削除した場合は、絵の名前と登録した日付を下記のメールでお知らせください。確認のうえ削除します。 広告関連のデータはGoogleが処理します。端末の設定で広告IDをリセット・削除する（Android）か、トラッキングをオフにする（iOS）ことでパーソナライズ広告を止められます。写真チャレンジは30日後に自動で削除されます。早く削除したい場合はチャレンジのリンクをメールでお送りください。"
       ],
@@ -180,6 +192,10 @@
       [
         "今日蛋糕排行榜",
         "排行榜为可选功能。第一次点击“上传到排行榜”时会征求同意，只有在同意后才发送信息。发送的信息仅包括：本应用首次生成的随机安装ID（不是广告ID或设备ID）、图案名字（甜点图案编号加4位数字，例如 🍰 #4821）、日期、蛋糕种类和分数。不会发送照片、切线、名字或用户输入的文字，也没有聊天功能。其他用户只能看到图案名字、分数和名次。服务器使用 Supabase, Inc. 的服务（首尔区域），仅用于显示排行榜和防止滥用（限制请求次数）。限制请求次数的记录在1分钟后删除，排行记录保存到用户删除为止。Supabase 隐私政策：https://supabase.com/privacy"
+      ],
+      [
+        "网页链接访问次数",
+        "通过带有来源名称（例如 threads）的链接打开网页（cake.mkideabox.com）时，我们仅按来源统计每日的“访问”和“完成评分”总次数。这些次数不会与安装 ID、设备信息或 IP 地址一起保存，因此无法知道是谁访问的。为使同一浏览器在每个来源下只计一次，会在该浏览器中保存一个标记。应用内不进行统计。"
       ],
       [
         "删除数据",
@@ -233,6 +249,10 @@
         "排行榜為選用功能。第一次點選「上傳到排行榜」時會徵求同意，只有同意後才傳送資訊。傳送的資訊只有：本應用程式首次產生的隨機安裝ID（不是廣告ID或裝置ID）、圖案名字（甜點圖案編號加4位數字，例如 🍰 #4821）、日期、蛋糕種類和分數。不會傳送照片、切線、名字或使用者輸入的文字，也沒有聊天功能。其他使用者只看得到圖案名字、分數和名次。伺服器使用 Supabase, Inc. 的服務（首爾區域），只用於顯示排行榜和防止濫用（限制請求次數）。限制請求次數的紀錄1分鐘後刪除，排行紀錄保存到使用者刪除為止。Supabase 隱私權政策：https://supabase.com/privacy"
       ],
       [
+        "網頁連結造訪次數",
+        "透過帶有來源名稱（例如 threads）的連結開啟網頁（cake.mkideabox.com）時，我們僅依來源統計每日「造訪」與「完成評分」的總次數。這些次數不會與安裝 ID、裝置資訊或 IP 位址一起儲存，因此無法得知是誰造訪。為使同一瀏覽器在每個來源下只計一次，會在該瀏覽器中儲存一個標記。App 內不進行統計。"
+      ],
+      [
         "刪除資料",
         "在排行榜畫面點選「刪除我的排行紀錄」，伺服器上的排行紀錄（安裝ID、圖案名字、分數）會立即刪除，參加同意也會撤銷。刪除應用程式後，裝置上儲存的資訊會全部清除。如果已先刪除應用程式，請把圖案名字和上傳日期寄到下方電子郵件，我們確認後刪除。 廣告相關資料由 Google 處理；你可以在裝置設定中重設或刪除廣告 ID（Android），或關閉追蹤（iOS），以停止個人化廣告。照片挑戰會在30天後自動刪除；如需更早刪除，請把挑戰連結以電子郵件寄給我們。"
       ],
@@ -282,6 +302,10 @@
       [
         "Ranking del Pastel del día",
         "El ranking es opcional. La primera vez que tocas \"Subir al ranking\", la app te pide consentimiento y solo envía información si aceptas. Envía únicamente un ID de instalación aleatorio creado por la app (no es un ID de publicidad ni del dispositivo), un nombre con dibujo (un número de dibujo de postre y 4 dígitos, por ejemplo 🍰 #4821), la fecha, el tipo de pastel y tu puntuación. Nunca se envían fotos, cortes, nombres ni nada que escribas, y no hay chat. Los demás usuarios solo ven el nombre con dibujo, la puntuación y el puesto. El servidor funciona en Supabase, Inc. (región de Seúl) y se usa solo para mostrar el ranking y evitar abusos (límite de solicitudes). Los registros del límite de solicitudes se borran al minuto; los del ranking se guardan hasta que los borres. Política de privacidad de Supabase: https://supabase.com/privacy"
+      ],
+      [
+        "Recuento de visitas por enlace web",
+        "Cuando la página web (cake.mkideabox.com) se abre desde un enlace con un nombre de origen (por ejemplo, threads), contamos las «visitas» y las «puntuaciones terminadas» de ese origen solo como totales diarios. No guardamos ningún ID de instalación, información del dispositivo ni dirección IP junto con estos recuentos, por lo que no podemos saber quién visitó la página. Para contar cada navegador una sola vez por origen, se guarda una marca en ese navegador. La app no cuenta nada."
       ],
       [
         "Borrar tus datos",
@@ -335,6 +359,10 @@
         "Le classement est facultatif. La première fois que tu touches « Publier au classement », l'app te demande ton accord et n'envoie des informations que si tu acceptes. Elle envoie uniquement un identifiant d'installation aléatoire créé par l'app (ni identifiant publicitaire ni identifiant de l'appareil), un nom illustré (un numéro de dessin de dessert et 4 chiffres, par exemple 🍰 #4821), la date, le type de gâteau et ton score. Aucune photo, aucune coupe, aucun nom ni texte saisi n'est envoyé, et il n'y a pas de chat. Les autres utilisateurs ne voient que le nom illustré, le score et le rang. Le serveur fonctionne sur Supabase, Inc. (région de Séoul) et sert uniquement à afficher le classement et à éviter les abus (limitation des requêtes). Les traces de limitation sont supprimées au bout d'une minute ; les scores du classement sont conservés jusqu'à ce que tu les supprimes. Politique de confidentialité de Supabase : https://supabase.com/privacy"
       ],
       [
+        "Comptage des visites par lien web",
+        "Lorsque la page web (cake.mkideabox.com) est ouverte depuis un lien portant un nom de source (par exemple threads), nous comptons les « visites » et les « notations terminées » de cette source uniquement sous forme de totaux quotidiens. Aucun identifiant d'installation, aucune information sur l'appareil ni adresse IP n'est enregistré avec ces totaux : nous ne pouvons donc pas savoir qui a visité la page. Pour ne compter chaque navigateur qu'une fois par source, un repère est conservé dans ce navigateur. L'application ne compte rien."
+      ],
+      [
         "Suppression des données",
         "Touche « Supprimer mes données de classement » sur l'écran du classement pour supprimer immédiatement tes données du serveur (identifiant d'installation, nom illustré, scores) ; ton accord est aussi retiré. Supprimer l'app efface toutes les informations enregistrées sur ton appareil. Si tu as déjà supprimé l'app, envoie-nous ton nom illustré et les dates de publication à l'adresse ci-dessous ; nous supprimerons les données après vérification. Les données publicitaires sont traitées par Google ; tu peux bloquer les annonces personnalisées en réinitialisant ou supprimant l'identifiant publicitaire dans les réglages de l'appareil (Android) ou en désactivant le suivi (iOS). Les défis photo sont supprimés automatiquement après 30 jours ; pour en supprimer un plus tôt, envoie-nous le lien du défi par e-mail."
       ],
@@ -384,6 +412,10 @@
       [
         "Rangliste „Kuchen des Tages“",
         "Die Rangliste ist freiwillig. Beim ersten Tippen auf „In die Rangliste“ fragt die App nach deiner Zustimmung und sendet nur dann Daten, wenn du zustimmst. Gesendet werden nur eine von der App erzeugte zufällige Installations-ID (keine Werbe-ID oder Geräte-ID), ein Bildname (eine Dessertbild-Nummer und 4 Ziffern, z. B. 🍰 #4821), das Datum, die Kuchensorte und deine Punktzahl. Fotos, Schnitte, Namen und eingegebener Text werden nie gesendet, und es gibt keinen Chat. Andere Nutzer sehen nur Bildname, Punktzahl und Platz. Der Server läuft bei Supabase, Inc. (Region Seoul) und dient nur der Anzeige der Rangliste und der Missbrauchsvermeidung (Anfragebegrenzung). Einträge für die Anfragebegrenzung werden nach einer Minute gelöscht; Ranglisteneinträge werden aufbewahrt, bis du sie löschst. Datenschutzerklärung von Supabase: https://supabase.com/privacy"
+      ],
+      [
+        "Zählung von Web-Link-Besuchen",
+        "Wird die Webseite (cake.mkideabox.com) über einen Link mit einem Quellennamen (zum Beispiel threads) geöffnet, zählen wir „Besuche“ und „abgeschlossene Bewertungen“ für diese Quelle nur als Tagessummen. Mit diesen Zahlen werden keine Installations-ID, keine Geräteinformationen und keine IP-Adresse gespeichert, daher können wir nicht erkennen, wer die Seite besucht hat. Damit jeder Browser pro Quelle nur einmal gezählt wird, wird in diesem Browser eine Markierung gespeichert. Die App zählt nichts."
       ],
       [
         "Löschen deiner Daten",
@@ -437,6 +469,10 @@
         "O ranking é opcional. Na primeira vez que você toca em \"Enviar ao ranking\", o app pede seu consentimento e só envia informações se você concordar. Envia apenas um ID de instalação aleatório criado pelo app (não é ID de publicidade nem do aparelho), um nome com desenho (um número de desenho de sobremesa e 4 dígitos, por exemplo 🍰 #4821), a data, o tipo de bolo e sua pontuação. Fotos, cortes, nomes e qualquer texto digitado nunca são enviados, e não há chat. Outros usuários veem só o nome com desenho, a pontuação e a posição. O servidor roda na Supabase, Inc. (região de Seul) e é usado só para mostrar o ranking e evitar abusos (limite de solicitações). Os registros do limite de solicitações são apagados após um minuto; os do ranking ficam guardados até você apagá-los. Política de privacidade da Supabase: https://supabase.com/privacy"
       ],
       [
+        "Contagem de visitas por link da web",
+        "Quando a página web (cake.mkideabox.com) é aberta a partir de um link com um nome de origem (por exemplo, threads), contamos as «visitas» e as «pontuações concluídas» dessa origem apenas como totais diários. Nenhum ID de instalação, informação do dispositivo ou endereço IP é guardado com essas contagens, por isso não sabemos quem visitou. Para contar cada navegador apenas uma vez por origem, uma marca é guardada nesse navegador. O app não conta nada."
+      ],
+      [
         "Apagar seus dados",
         "Toque em \"Apagar meus dados do ranking\" na tela do ranking para apagar na hora seus registros do servidor (ID de instalação, nome com desenho, pontuações); isso também retira seu consentimento. Apagar o app remove todas as informações salvas no aparelho. Se você já apagou o app, envie para o e-mail abaixo seu nome com desenho e as datas em que enviou pontuações; apagaremos após conferir. Os dados de anúncios são tratados pelo Google; você pode bloquear anúncios personalizados redefinindo ou excluindo o ID de publicidade nas configurações do aparelho (Android) ou desativando o rastreamento (iOS). Os desafios com foto são apagados automaticamente após 30 dias; para apagar um antes, envie o link do desafio por e-mail."
       ],
@@ -486,6 +522,10 @@
       [
         "Peringkat Kue hari ini",
         "Peringkat bersifat opsional. Saat pertama kali Anda mengetuk \"Kirim ke peringkat\", aplikasi meminta persetujuan dan hanya mengirim informasi jika Anda setuju. Yang dikirim hanya ID instalasi acak buatan aplikasi (bukan ID iklan atau ID perangkat), nama bergambar (nomor gambar makanan penutup dan 4 angka, misalnya 🍰 #4821), tanggal, jenis kue, dan skor Anda. Foto, potongan, nama, dan teks yang Anda ketik tidak pernah dikirim, dan tidak ada fitur obrolan. Pengguna lain hanya melihat nama bergambar, skor, dan peringkat. Server berjalan di Supabase, Inc. (wilayah Seoul) dan hanya dipakai untuk menampilkan peringkat dan mencegah penyalahgunaan (pembatasan permintaan). Catatan pembatasan permintaan dihapus setelah satu menit; catatan peringkat disimpan sampai Anda menghapusnya. Kebijakan privasi Supabase: https://supabase.com/privacy"
+      ],
+      [
+        "Jumlah kunjungan tautan web",
+        "Saat halaman web (cake.mkideabox.com) dibuka dari tautan yang membawa nama sumber (misalnya threads), kami hanya menghitung 'kunjungan' dan 'penilaian selesai' untuk sumber itu sebagai total harian. Tidak ada ID instalasi, informasi perangkat, atau alamat IP yang disimpan bersama hitungan ini, sehingga kami tidak tahu siapa yang berkunjung. Agar setiap browser hanya dihitung sekali per sumber, sebuah penanda disimpan di browser tersebut. Aplikasi tidak menghitung apa pun."
       ],
       [
         "Menghapus data Anda",
