@@ -1,0 +1,472 @@
+{
+ "ko": {
+  "name": "한국어",
+  "title": "이용약관",
+  "effective": "시행일",
+  "sections": [
+   [
+    "적용",
+    "이 약관은 mkideabox(이하 「운영자」)가 제공하는 게임 느린 오후(이하 「게임」)의 이용 조건입니다. 게임을 설치하거나 이용하면 이 약관과 개인정보처리방침(https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html)에 동의한 것으로 봅니다. App Store에서 받은 경우 Apple 표준 최종 사용자 사용권 계약(https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)도 적용되며, 이 약관과 다르면 이 약관이 우선합니다(법이 허용하는 범위에서)."
+   ],
+   [
+    "게임과 계정",
+    "게임은 무료로 받아 로그인 없이 플레이할 수 있습니다. 다른 사람 공간 방문, 내 공간 공개, 방명록, 현금 구매를 쓰려면 Apple 또는 Google 계정으로 로그인해야 합니다. 계정은 본인만 쓰고, 다른 사람의 계정을 쓰거나 계정을 팔거나 넘기지 마세요. 계정 기능은 만 14세 미만(거주 국가의 기준 나이가 더 높으면 그 나이)의 이용자를 대상으로 하지 않습니다. 계정은 게임 안의 「계정 삭제」로 언제든 지울 수 있습니다."
+   ],
+   [
+    "게임 코인과 앱 안 구매",
+    "게임 코인은 게임 안에서만 쓰는 가상 재화이며 현금 가치가 없고, 현금이나 다른 재화로 바꾸거나 게임 밖에서 사고팔 수 없습니다. 코인은 길에서 줍기, 낚시, 책 읽기, 가게 운영, 방문객 이용료로 벌거나 현금으로 코인 묶음을 사서 얻고, 지역 추가·집 개선·가구·탈것 등에 씁니다.\n\n가격과 받는 코인은 구매 화면과 스토어 결제 화면에 표시됩니다. 결제는 Apple App Store 또는 Google Play가 처리하고, 결제 승인이 끝나야 코인이 지급됩니다(승인 대기 중에는 지급되지 않습니다). 환불은 Apple 또는 Google의 절차와 관련 법령에 따르며, 환불된 결제로 받은 코인은 회수될 수 있습니다.\n\n중요: 코인과 게임 진행은 기기에만 저장되며 서버에 백업되지 않습니다. 앱을 삭제하거나 기기를 바꾸면 산 코인과 그 코인으로 산 것을 되살릴 수 없습니다. 이 약관은 법률이 보장하는 소비자의 권리를 제한하지 않습니다."
+   ],
+   [
+    "사용자 콘텐츠: 별명, 방명록, 공개한 공간",
+    "별명, 방명록 글, 공개한 공간(집 배치와 캐릭터 모습)은 다른 플레이어가 볼 수 있습니다. 다음은 금지되며, 운영자는 부적절한 콘텐츠와 그것을 올린 이용자에게 무관용으로 대응합니다.\n- 욕설, 혐오·차별, 성적인 내용, 폭력적이거나 위협하는 내용, 괴롭힘\n- 자신이나 다른 사람의 개인정보(실명, 연락처, 주소, 학교 등) 노출\n- 운영자나 다른 사람 사칭\n- 광고, 스팸, 링크, 다른 서비스로 유도하는 내용\n- 불법 행위나 다른 사람의 권리를 침해하는 내용\n\n금지어·링크·이메일·전화번호가 든 별명과 방명록 글은 서버가 받지 않습니다. 콘텐츠의 책임은 올린 사람에게 있습니다. 이용자는 게임 안에서 그 콘텐츠를 보여 주는 데 필요한 범위에서만 운영자가 저장하고 표시하는 것을 허락합니다. 이 허락은 콘텐츠나 계정을 삭제하면 끝납니다."
+   ],
+   [
+    "신고, 차단과 처리",
+    "방문 중 「신고·차단」에서 별명·공간을, 방명록에서는 글마다 신고할 수 있고, 상대를 차단할 수 있습니다. 차단하면 서로의 공간과 방명록이 보이지 않습니다. 서로 다른 세 사람이 신고하면 그 글이나 공간은 자동으로 가려지고 별명은 기본 이름으로 바뀝니다. 운영자는 신고를 24시간 안에 검토해 부적절한 콘텐츠를 지우고, 사안에 따라 작성자의 온라인 기능 이용을 제한하거나 계정을 삭제합니다. 급한 신고와 그 밖의 문의는 mkideabox@gmail.com 으로 보내 주세요."
+   ],
+   [
+    "금지 행위",
+    "게임이나 서버의 오류를 악용하는 행위, 코인·기록을 조작하거나 조작된 앱을 쓰는 행위, 자동화 도구로 서버에 반복 요청하는 행위, 서버에 무단으로 접근하거나 서비스를 방해하는 행위, 게임을 무단으로 복제·배포·역설계하는 행위는 금지됩니다. 위반하면 온라인 기능 이용 제한이나 계정 삭제 등의 조치를 할 수 있습니다."
+   ],
+   [
+    "서비스 변경과 중단",
+    "운영자는 게임 내용과 온라인 기능을 바꾸거나 점검·장애·서비스 종료 등으로 일부 기능을 멈출 수 있습니다. 중요한 변경과 온라인 서비스 종료는 미리 게임이나 스토어 안내로 알립니다. 온라인 기능이 끝나도 기기에 저장된 게임은 계속 플레이할 수 있습니다."
+   ],
+   [
+    "책임의 한계",
+    "게임은 있는 그대로 제공됩니다. 운영자는 고의 또는 중대한 과실이 없는 한 천재지변, 통신 장애, 기기 문제, 이용자의 잘못, 다른 이용자의 콘텐츠로 생긴 손해에 책임지지 않습니다. 다만 관련 법령이 이 제한을 허용하지 않는 경우에는 그 법령을 따릅니다."
+   ],
+   [
+    "준거법과 분쟁",
+    "이 약관은 대한민국 법을 따릅니다. 다만 이용자가 사는 나라의 법이 보장하는 소비자 보호 규정은 그대로 적용됩니다. 분쟁이 생기면 먼저 mkideabox@gmail.com 으로 연락해 주세요."
+   ],
+   [
+    "약관 변경과 문의",
+    "약관이 바뀌면 이 페이지에 새 시행일과 함께 게시하고, 이용자에게 불리한 중요한 변경은 시행 7일 전(현저히 불리하면 30일 전)부터 게임 또는 스토어로 알립니다. 문의: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "en": {
+  "name": "English",
+  "title": "Terms of Use",
+  "effective": "Effective date",
+  "sections": [
+   [
+    "Scope",
+    "These terms govern your use of the game Slow Afternoon (the “Game”) provided by mkideabox (the “Operator”). By installing or using the Game you agree to these terms and the Privacy Policy (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). If you got the Game from the App Store, Apple's Standard End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; where it differs from these terms, these terms prevail to the extent permitted by law."
+   ],
+   [
+    "The Game and accounts",
+    "The Game is free to download and can be played without signing in. Visiting other players' places, opening your own place, guestbooks and real-money purchases require signing in with an Apple or Google account. Use only your own account, and do not use someone else's account or sell or transfer yours. Account features are not intended for users under 14 (or the higher minimum age in your country). You can delete your account at any time with “Delete account” in the Game."
+   ],
+   [
+    "Game coins and in-app purchases",
+    "Game coins are a virtual currency for use only in the Game. They have no cash value and cannot be exchanged for money or other goods or traded outside the Game. You earn coins by picking them up on paths, fishing, reading, running shops and from visitors' fees, or get them by buying coin packs with real money, and spend them on new regions, house upgrades, furniture, vehicles and more.\n\nPrices and the coins you receive are shown on the purchase screen and the store's payment sheet. Payments are handled by the Apple App Store or Google Play, and coins are delivered only after the payment is approved (not while it is pending). Refunds follow Apple's or Google's procedures and applicable law; coins from a refunded payment may be taken back.\n\nImportant: coins and progress are stored only on your device and are not backed up to the server. If you delete the app or change devices, purchased coins and what you bought with them cannot be restored. These terms do not limit any consumer rights you have by law."
+   ],
+   [
+    "User content: nicknames, guestbooks and open places",
+    "Your nickname, guestbook lines and open places (house layout and character look) can be seen by other players. The following are prohibited, and the Operator has zero tolerance for objectionable content and the users who post it:\n- insults, hate or discrimination, sexual content, violent or threatening content, harassment\n- revealing your own or anyone else's personal information (real name, contact details, address, school, etc.)\n- impersonating the Operator or anyone else\n- advertising, spam, links or content that steers people to other services\n- illegal activity or content that infringes others' rights\n\nThe server rejects nicknames and guestbook lines containing banned words, links, email addresses or phone numbers. You are responsible for the content you post. You allow the Operator to store and display it only as needed to show it in the Game; this permission ends when you delete the content or your account."
+   ],
+   [
+    "Reporting, blocking and how reports are handled",
+    "While visiting, you can report a nickname or a place from “Report / Block”, report each guestbook line from the guestbook, and block the other player. Blocked players no longer see each other's places or guestbooks. When three different players report the same thing, the line or place is hidden automatically and the nickname is replaced with a default name. The Operator reviews reports within 24 hours, removes objectionable content and, depending on the case, restricts the author's use of online features or deletes their account. Send urgent reports and other enquiries to mkideabox@gmail.com."
+   ],
+   [
+    "Prohibited conduct",
+    "Do not exploit bugs in the Game or server, manipulate coins or records or use a modified app, send repeated requests to the server with automated tools, access the server without permission or disrupt the service, or copy, distribute or reverse-engineer the Game without permission. Violations may lead to restriction of online features or deletion of your account."
+   ],
+   [
+    "Changes to and suspension of the service",
+    "The Operator may change the Game's content and online features, or suspend some features for maintenance, outages or the end of the service. Important changes and the end of the online service will be announced in advance in the Game or on the store page. If online features end, you can keep playing the game saved on your device."
+   ],
+   [
+    "Limitation of liability",
+    "The Game is provided as is. Unless caused by its intent or gross negligence, the Operator is not liable for damage caused by natural disasters, network failures, device problems, the user's own fault or other users' content. Where applicable law does not allow this limitation, that law applies."
+   ],
+   [
+    "Governing law and disputes",
+    "These terms are governed by the laws of the Republic of Korea, without affecting the consumer protection rules of the country where you live. If a dispute arises, please contact mkideabox@gmail.com first."
+   ],
+   [
+    "Changes to these terms and contact",
+    "If these terms change, we will post them on this page with a new effective date, and announce important changes that are unfavourable to users in the Game or on the store page at least 7 days before they take effect (30 days if significantly unfavourable). Contact: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "ja": {
+  "name": "日本語",
+  "title": "利用規約",
+  "effective": "施行日",
+  "sections": [
+   [
+    "適用範囲",
+    "本規約は、mkideabox（以下「運営者」）が提供するゲーム「Slow Afternoon」（以下「本ゲーム」）の利用に適用されます。本ゲームをインストールまたは利用することにより、本規約およびプライバシーポリシー（https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html）に同意したものとみなされます。App Storeから本ゲームを入手した場合は、Appleの標準エンドユーザ使用許諾契約（https://www.apple.com/legal/internet-services/itunes/dev/stdeula/）も適用され、それが本規約と異なる場合は、法律で認められる範囲で本規約が優先します。"
+   ],
+   [
+    "本ゲームとアカウント",
+    "本ゲームは無料でダウンロードでき、ログインせずに遊ぶことができます。他のプレイヤーの空間の訪問、自分の空間の公開、ゲストブック、現金での購入には、AppleまたはGoogleアカウントでのログインが必要です。ご自身のアカウントのみを使用し、他人のアカウントを使用したり、ご自身のアカウントを販売・譲渡したりしないでください。アカウント機能は14歳未満（またはお住まいの国でそれより高い最低年齢が定められている場合はその年齢未満）の方を対象としていません。アカウントは、ゲーム内の「アカウントを削除」からいつでも削除できます。"
+   ],
+   [
+    "ゲーム内コインとアプリ内課金",
+    "ゲーム内コインは本ゲーム内でのみ使える仮想通貨です。現金としての価値はなく、現金や他の物品と交換したり、ゲーム外で取引したりすることはできません。コインは、道で拾う、釣り、読書、お店の運営、訪問者からの利用料で獲得するか、現金でコインパックを購入して入手し、新しい地域、家の改装、家具、乗り物などに使います。\n\n価格と受け取るコインの数は、購入画面とストアの決済画面に表示されます。決済はApple App StoreまたはGoogle Playが処理し、コインは決済が承認された後にのみ付与されます（保留中は付与されません）。返金はAppleまたはGoogleの手続きと関係法令に従い、返金された決済のコインは回収される場合があります。\n\n重要：コインと進行状況は端末内にのみ保存され、サーバーにはバックアップされません。アプリを削除したり端末を変更したりすると、購入したコインやそれで購入したものは復元できません。本規約は、法律上お客様に認められている消費者の権利を制限するものではありません。"
+   ],
+   [
+    "利用者のコンテンツ：ニックネーム、ゲストブック、公開した空間",
+    "ニックネーム、ゲストブックの一言、公開した空間（家の配置とキャラクターの見た目）は他のプレイヤーが見ることができます。次の行為は禁止されており、運営者は不快なコンテンツとそれを投稿する利用者を一切容認しません。\n- 侮辱、憎悪や差別、性的な内容、暴力的・脅迫的な内容、嫌がらせ\n- 自分や他人の個人情報（実名、連絡先、住所、学校など）の公開\n- 運営者や他人へのなりすまし\n- 広告、スパム、リンク、他のサービスへ誘導する内容\n- 違法行為や他人の権利を侵害する内容\n\nサーバーは、禁止語、リンク、メールアドレス、電話番号を含むニックネームとゲストブックの一言を受け付けません。投稿したコンテンツの責任は投稿者にあります。お客様は、ゲーム内に表示するために必要な範囲でのみ、運営者がそのコンテンツを保存・表示することを許諾します。この許諾は、コンテンツまたはアカウントを削除した時点で終了します。"
+   ],
+   [
+    "通報、ブロック、通報の処理",
+    "訪問中に「通報・ブロック」からニックネームや空間を通報でき、ゲストブックでは一言ごとに通報でき、相手のプレイヤーをブロックすることもできます。ブロックしたプレイヤー同士は、互いの空間やゲストブックが見えなくなります。異なる3人のプレイヤーが同じ対象を通報すると、その一言や空間は自動的に非表示になり、ニックネームは初期設定の名前に置き換えられます。運営者は24時間以内に通報を確認し、不快なコンテンツを削除し、内容に応じて投稿者のオンライン機能の利用を制限するか、アカウントを削除します。緊急の通報やその他のお問い合わせは mkideabox@gmail.com までお送りください。"
+   ],
+   [
+    "禁止行為",
+    "ゲームやサーバーのバグを悪用すること、コインや記録を改ざんしたり改造したアプリを使用したりすること、自動化ツールでサーバーに繰り返しリクエストを送ること、許可なくサーバーにアクセスしたりサービスを妨害したりすること、許可なく本ゲームを複製・配布・リバースエンジニアリングすることは禁止されています。違反した場合、オンライン機能の利用制限またはアカウントの削除を行うことがあります。"
+   ],
+   [
+    "サービスの変更と停止",
+    "運営者は、本ゲームの内容やオンライン機能を変更したり、メンテナンス、障害、サービス終了のために一部の機能を停止したりすることがあります。重要な変更やオンラインサービスの終了は、ゲーム内またはストアページで事前にお知らせします。オンライン機能が終了しても、端末に保存されたゲームは引き続き遊ぶことができます。"
+   ],
+   [
+    "責任の制限",
+    "本ゲームは現状のまま提供されます。運営者の故意または重大な過失による場合を除き、運営者は天災、ネットワーク障害、端末の問題、利用者自身の過失、他の利用者のコンテンツによって生じた損害について責任を負いません。適用される法律がこの制限を認めない場合は、その法律に従います。"
+   ],
+   [
+    "準拠法と紛争",
+    "本規約は大韓民国の法律に準拠します。ただし、お客様がお住まいの国の消費者保護規定の適用を妨げるものではありません。紛争が生じた場合は、まず mkideabox@gmail.com までご連絡ください。"
+   ],
+   [
+    "本規約の変更とお問い合わせ",
+    "本規約を変更する場合は、新しい施行日とともにこのページに掲載し、利用者にとって不利な重要な変更は、施行の7日前（著しく不利な場合は30日前）までにゲーム内またはストアページでお知らせします。お問い合わせ：mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "zh": {
+  "name": "简体中文",
+  "title": "使用条款",
+  "effective": "生效日期",
+  "sections": [
+   [
+    "适用范围",
+    "本条款适用于您使用 mkideabox（以下简称“运营者”）提供的游戏 Slow Afternoon（以下简称“本游戏”）。安装或使用本游戏即表示您同意本条款和隐私政策（https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html）。如果您从 App Store 获取本游戏，Apple 的标准最终用户许可协议（https://www.apple.com/legal/internet-services/itunes/dev/stdeula/）同样适用；如其与本条款不一致，在法律允许的范围内以本条款为准。"
+   ],
+   [
+    "本游戏与账户",
+    "本游戏可免费下载，无需登录即可游玩。拜访其他玩家的空间、公开自己的空间、留言簿和真实货币购买需要使用 Apple 或 Google 账户登录。请仅使用您本人的账户，不得使用他人的账户，也不得出售或转让您的账户。账户功能不面向未满 14 岁（或您所在国家规定的更高最低年龄）的用户。您可以随时通过游戏内的“删除账户”删除账户。"
+   ],
+   [
+    "游戏金币与应用内购买",
+    "游戏金币是仅可在本游戏内使用的虚拟货币。它没有现金价值，不能兑换为现金或其他物品，也不能在游戏外交易。金币可以通过在路上拾取、钓鱼、阅读、经营店铺以及拜访者支付的费用获得，也可以用真实货币购买金币包获得，并可用于新地区、房屋改造、家具、交通工具等。\n\n价格和获得的金币数量会显示在购买画面和商店的付款界面上。付款由 Apple App Store 或 Google Play 处理，金币仅在付款获批后发放（付款待处理期间不发放）。退款遵循 Apple 或 Google 的流程及相关法律；已退款付款对应的金币可能会被收回。\n\n重要提示：金币和游戏进度仅保存在设备上，不会备份到服务器。如果删除应用或更换设备，购买的金币以及用金币购买的物品将无法恢复。本条款不限制您依法享有的任何消费者权利。"
+   ],
+   [
+    "用户内容：昵称、留言簿与公开的空间",
+    "您的昵称、留言和公开的空间（房屋布置和角色外观）可以被其他玩家看到。以下行为被禁止，运营者对令人反感的内容及发布此类内容的用户零容忍：\n- 侮辱、仇恨或歧视、色情内容、暴力或威胁性内容、骚扰\n- 公开您本人或他人的个人信息（真实姓名、联系方式、地址、学校等）\n- 冒充运营者或他人\n- 广告、垃圾信息、链接或引导至其他服务的内容\n- 违法行为或侵犯他人权利的内容\n\n服务器会拒绝包含违禁词、链接、电子邮件地址或电话号码的昵称和留言。您需对自己发布的内容负责。您仅在游戏内显示所需的范围内，允许运营者存储和显示这些内容；当您删除内容或账户时，此许可即终止。"
+   ],
+   [
+    "举报、屏蔽与举报处理",
+    "拜访期间，您可以通过“举报 / 屏蔽”举报昵称或空间，在留言簿中逐条举报留言，并屏蔽对方玩家。相互屏蔽的玩家将无法再看到彼此的空间和留言簿。当三位不同的玩家举报同一对象时，该留言或空间将被自动隐藏，昵称将被替换为默认名称。运营者会在 24 小时内审核举报，删除令人反感的内容，并视情况限制作者使用在线功能或删除其账户。紧急举报和其他咨询请发送至 mkideabox@gmail.com。"
+   ],
+   [
+    "禁止行为",
+    "不得利用游戏或服务器的漏洞，不得篡改金币或记录或使用修改过的应用，不得使用自动化工具向服务器重复发送请求，不得未经许可访问服务器或干扰服务，不得未经许可复制、分发或逆向工程本游戏。违反者可能会被限制使用在线功能或被删除账户。"
+   ],
+   [
+    "服务的变更与中止",
+    "运营者可能会变更本游戏的内容和在线功能，或因维护、故障或服务终止而中止部分功能。重要变更和在线服务的终止将事先在游戏内或商店页面上通知。即使在线功能终止，您仍可以继续游玩保存在设备上的游戏。"
+   ],
+   [
+    "责任限制",
+    "本游戏按现状提供。除因运营者的故意或重大过失造成的情况外，运营者对因自然灾害、网络故障、设备问题、用户自身过错或其他用户的内容造成的损害不承担责任。如适用法律不允许此项限制，则以该法律为准。"
+   ],
+   [
+    "适用法律与争议",
+    "本条款受大韩民国法律管辖，但不影响您所居住国家的消费者保护规定的适用。如发生争议，请先联系 mkideabox@gmail.com。"
+   ],
+   [
+    "本条款的变更与联系方式",
+    "如果本条款发生变更，我们将连同新的生效日期一起发布在本页面；对用户不利的重要变更，将至少在生效前 7 天（如严重不利则为 30 天）在游戏内或商店页面上通知。联系方式：mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "es": {
+  "name": "Español",
+  "title": "Términos de uso",
+  "effective": "Fecha de entrada en vigor",
+  "sections": [
+   [
+    "Ámbito de aplicación",
+    "Estos términos regulan el uso del juego Slow Afternoon (el «Juego») ofrecido por mkideabox (el «Operador»). Al instalar o usar el Juego, usted acepta estos términos y la Política de privacidad (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). Si obtuvo el Juego en App Store, también se aplica el Contrato de licencia de usuario final estándar de Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/); cuando difiera de estos términos, prevalecerán estos términos en la medida en que lo permita la ley."
+   ],
+   [
+    "El Juego y las cuentas",
+    "El Juego se descarga gratis y se puede jugar sin iniciar sesión. Para visitar los lugares de otros jugadores, abrir su propio lugar, usar los libros de visitas y realizar compras con dinero real es necesario iniciar sesión con una cuenta de Apple o Google. Utilice solo su propia cuenta; no use la cuenta de otra persona ni venda o transfiera la suya. Las funciones de cuenta no están pensadas para usuarios menores de 14 años (o de la edad mínima superior que establezca su país). Puede eliminar su cuenta en cualquier momento con «Eliminar cuenta» en el Juego."
+   ],
+   [
+    "Monedas del juego y compras dentro de la app",
+    "Las monedas del juego son una moneda virtual que solo se puede usar en el Juego. No tienen valor monetario y no se pueden canjear por dinero ni por otros bienes ni intercambiar fuera del Juego. Las monedas se obtienen recogiéndolas en los caminos, pescando, leyendo, gestionando tiendas y con las tarifas de los visitantes, o comprando paquetes de monedas con dinero real, y se gastan en nuevas regiones, mejoras de la casa, muebles, vehículos y más.\n\nLos precios y las monedas que recibirá se muestran en la pantalla de compra y en la hoja de pago de la tienda. Los pagos los gestionan Apple App Store o Google Play, y las monedas solo se entregan una vez aprobado el pago (no mientras está pendiente). Los reembolsos se rigen por los procedimientos de Apple o Google y por la legislación aplicable; las monedas de un pago reembolsado pueden retirarse.\n\nImportante: las monedas y el progreso se guardan únicamente en su dispositivo y no se copian en el servidor. Si elimina la app o cambia de dispositivo, las monedas compradas y lo que haya comprado con ellas no se pueden recuperar. Estos términos no limitan ninguno de los derechos que la ley le reconoce como consumidor."
+   ],
+   [
+    "Contenido de los usuarios: apodos, libros de visitas y lugares abiertos",
+    "Otros jugadores pueden ver su apodo, las líneas de los libros de visitas y sus lugares abiertos (distribución de la casa y aspecto del personaje). Se prohíbe lo siguiente, y el Operador aplica tolerancia cero al contenido inaceptable y a los usuarios que lo publican:\n- insultos, odio o discriminación, contenido sexual, contenido violento o amenazante, acoso\n- revelar información personal propia o de otras personas (nombre real, datos de contacto, dirección, centro educativo, etc.)\n- suplantar al Operador o a cualquier otra persona\n- publicidad, spam, enlaces o contenido que dirija a otros servicios\n- actividades ilegales o contenido que vulnere los derechos de terceros\n\nEl servidor rechaza los apodos y las líneas de los libros de visitas que contengan palabras prohibidas, enlaces, direcciones de correo electrónico o números de teléfono. Usted es responsable del contenido que publica. Usted autoriza al Operador a almacenarlo y mostrarlo solo en la medida necesaria para mostrarlo en el Juego; esta autorización termina cuando elimina el contenido o su cuenta."
+   ],
+   [
+    "Denuncias, bloqueos y tramitación de denuncias",
+    "Durante una visita, puede denunciar un apodo o un lugar desde «Denunciar / Bloquear», denunciar cada línea del libro de visitas desde el propio libro y bloquear al otro jugador. Los jugadores bloqueados dejan de ver los lugares y los libros de visitas del otro. Cuando tres jugadores distintos denuncian lo mismo, la línea o el lugar se ocultan automáticamente y el apodo se sustituye por un nombre predeterminado. El Operador revisa las denuncias en un plazo de 24 horas, elimina el contenido inaceptable y, según el caso, restringe el uso de las funciones en línea por parte del autor o elimina su cuenta. Envíe las denuncias urgentes y otras consultas a mkideabox@gmail.com."
+   ],
+   [
+    "Conductas prohibidas",
+    "No aproveche errores del Juego o del servidor, no manipule monedas ni registros ni use una app modificada, no envíe solicitudes repetidas al servidor con herramientas automatizadas, no acceda al servidor sin autorización ni perturbe el servicio, y no copie, distribuya ni aplique ingeniería inversa al Juego sin autorización. Las infracciones pueden conllevar la restricción de las funciones en línea o la eliminación de su cuenta."
+   ],
+   [
+    "Cambios y suspensión del servicio",
+    "El Operador puede modificar el contenido y las funciones en línea del Juego, o suspender algunas funciones por mantenimiento, averías o el cese del servicio. Los cambios importantes y el cese del servicio en línea se anunciarán con antelación en el Juego o en la página de la tienda. Si las funciones en línea dejan de estar disponibles, podrá seguir jugando con la partida guardada en su dispositivo."
+   ],
+   [
+    "Limitación de responsabilidad",
+    "El Juego se ofrece tal cual. Salvo que se deban a dolo o negligencia grave por su parte, el Operador no es responsable de los daños causados por desastres naturales, fallos de red, problemas del dispositivo, culpa del propio usuario o contenido de otros usuarios. Cuando la legislación aplicable no permita esta limitación, se aplicará dicha legislación."
+   ],
+   [
+    "Legislación aplicable y conflictos",
+    "Estos términos se rigen por las leyes de la República de Corea, sin perjuicio de las normas de protección de los consumidores del país en el que usted reside. Si surge algún conflicto, póngase primero en contacto con mkideabox@gmail.com."
+   ],
+   [
+    "Cambios en estos términos y contacto",
+    "Si estos términos cambian, los publicaremos en esta página con una nueva fecha de entrada en vigor y anunciaremos los cambios importantes que sean desfavorables para los usuarios en el Juego o en la página de la tienda al menos 7 días antes de que entren en vigor (30 días si son significativamente desfavorables). Contacto: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "fr": {
+  "name": "Français",
+  "title": "Conditions d'utilisation",
+  "effective": "Date d'entrée en vigueur",
+  "sections": [
+   [
+    "Champ d'application",
+    "Les présentes conditions régissent votre utilisation du jeu Slow Afternoon (le « Jeu ») proposé par mkideabox (l'« Exploitant »). En installant ou en utilisant le Jeu, vous acceptez les présentes conditions et la Politique de confidentialité (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). Si vous avez obtenu le Jeu sur l'App Store, le Contrat de licence d'utilisateur final standard d'Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique également ; en cas de divergence avec les présentes conditions, ces dernières prévalent dans la mesure permise par la loi."
+   ],
+   [
+    "Le Jeu et les comptes",
+    "Le Jeu est téléchargeable gratuitement et peut être joué sans connexion. La visite des lieux d'autres joueurs, l'ouverture de votre propre lieu, les livres d'or et les achats en argent réel nécessitent une connexion avec un compte Apple ou Google. Utilisez uniquement votre propre compte : n'utilisez pas le compte d'une autre personne et ne vendez ni ne cédez le vôtre. Les fonctionnalités liées au compte ne sont pas destinées aux utilisateurs de moins de 14 ans (ou de l'âge minimum plus élevé applicable dans votre pays). Vous pouvez supprimer votre compte à tout moment avec « Supprimer le compte » dans le Jeu."
+   ],
+   [
+    "Pièces du jeu et achats intégrés",
+    "Les pièces du jeu sont une monnaie virtuelle utilisable uniquement dans le Jeu. Elles n'ont aucune valeur monétaire et ne peuvent être ni échangées contre de l'argent ou d'autres biens, ni échangées en dehors du Jeu. Vous gagnez des pièces en les ramassant sur les chemins, en pêchant, en lisant, en tenant des boutiques et grâce aux droits d'entrée des visiteurs, ou vous en obtenez en achetant des packs de pièces avec de l'argent réel, et vous les dépensez pour de nouvelles régions, des améliorations de maison, des meubles, des véhicules et plus encore.\n\nLes prix et les pièces que vous recevez sont indiqués sur l'écran d'achat et sur la fenêtre de paiement de la boutique. Les paiements sont traités par l'Apple App Store ou Google Play, et les pièces ne sont livrées qu'une fois le paiement approuvé (et non tant qu'il est en attente). Les remboursements suivent les procédures d'Apple ou de Google et la loi applicable ; les pièces issues d'un paiement remboursé peuvent être reprises.\n\nImportant : les pièces et la progression sont enregistrées uniquement sur votre appareil et ne sont pas sauvegardées sur le serveur. Si vous supprimez l'application ou changez d'appareil, les pièces achetées et ce que vous avez acheté avec elles ne peuvent pas être restaurés. Les présentes conditions ne limitent aucun des droits dont vous disposez en tant que consommateur en vertu de la loi."
+   ],
+   [
+    "Contenu des utilisateurs : pseudos, livres d'or et lieux ouverts",
+    "Votre pseudo, vos messages de livre d'or et vos lieux ouverts (agencement de la maison et apparence du personnage) peuvent être vus par les autres joueurs. Les éléments suivants sont interdits, et l'Exploitant applique une tolérance zéro envers les contenus répréhensibles et les utilisateurs qui les publient :\n- insultes, haine ou discrimination, contenu sexuel, contenu violent ou menaçant, harcèlement\n- divulgation de vos informations personnelles ou de celles d'autrui (vrai nom, coordonnées, adresse, établissement scolaire, etc.)\n- usurpation de l'identité de l'Exploitant ou de toute autre personne\n- publicité, spam, liens ou contenus incitant à se rendre sur d'autres services\n- activités illégales ou contenus portant atteinte aux droits d'autrui\n\nLe serveur refuse les pseudos et les messages de livre d'or contenant des mots interdits, des liens, des adresses e-mail ou des numéros de téléphone. Vous êtes responsable du contenu que vous publiez. Vous autorisez l'Exploitant à le stocker et à l'afficher uniquement dans la mesure nécessaire à son affichage dans le Jeu ; cette autorisation prend fin lorsque vous supprimez le contenu ou votre compte."
+   ],
+   [
+    "Signalements, blocages et traitement des signalements",
+    "Pendant une visite, vous pouvez signaler un pseudo ou un lieu depuis « Signaler / Bloquer », signaler chaque message depuis le livre d'or et bloquer l'autre joueur. Les joueurs bloqués ne voient plus les lieux ni les livres d'or l'un de l'autre. Lorsque trois joueurs différents signalent la même chose, le message ou le lieu est automatiquement masqué et le pseudo est remplacé par un nom par défaut. L'Exploitant examine les signalements dans un délai de 24 heures, supprime les contenus répréhensibles et, selon le cas, restreint l'accès de l'auteur aux fonctionnalités en ligne ou supprime son compte. Envoyez les signalements urgents et toute autre demande à mkideabox@gmail.com."
+   ],
+   [
+    "Comportements interdits",
+    "N'exploitez pas les bugs du Jeu ou du serveur, ne manipulez pas les pièces ou les données et n'utilisez pas d'application modifiée, n'envoyez pas de requêtes répétées au serveur à l'aide d'outils automatisés, n'accédez pas au serveur sans autorisation et ne perturbez pas le service, et ne copiez, ne distribuez ni ne procédez à l'ingénierie inverse du Jeu sans autorisation. Toute infraction peut entraîner la restriction des fonctionnalités en ligne ou la suppression de votre compte."
+   ],
+   [
+    "Modification et suspension du service",
+    "L'Exploitant peut modifier le contenu et les fonctionnalités en ligne du Jeu, ou suspendre certaines fonctionnalités pour cause de maintenance, de panne ou de fin du service. Les changements importants et la fin du service en ligne seront annoncés à l'avance dans le Jeu ou sur la page de la boutique. Si les fonctionnalités en ligne prennent fin, vous pourrez continuer à jouer avec la partie enregistrée sur votre appareil."
+   ],
+   [
+    "Limitation de responsabilité",
+    "Le Jeu est fourni en l'état. Sauf faute intentionnelle ou négligence grave de sa part, l'Exploitant n'est pas responsable des dommages causés par des catastrophes naturelles, des pannes de réseau, des problèmes d'appareil, la faute de l'utilisateur lui-même ou le contenu d'autres utilisateurs. Lorsque la loi applicable n'autorise pas cette limitation, cette loi s'applique."
+   ],
+   [
+    "Droit applicable et litiges",
+    "Les présentes conditions sont régies par le droit de la République de Corée, sans préjudice des règles de protection des consommateurs du pays où vous résidez. En cas de litige, veuillez d'abord contacter mkideabox@gmail.com."
+   ],
+   [
+    "Modification des présentes conditions et contact",
+    "Si les présentes conditions sont modifiées, nous les publierons sur cette page avec une nouvelle date d'entrée en vigueur et annoncerons les changements importants défavorables aux utilisateurs dans le Jeu ou sur la page de la boutique au moins 7 jours avant leur entrée en vigueur (30 jours s'ils sont nettement défavorables). Contact : mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "de": {
+  "name": "Deutsch",
+  "title": "Nutzungsbedingungen",
+  "effective": "Gültig ab",
+  "sections": [
+   [
+    "Geltungsbereich",
+    "Diese Bedingungen regeln Ihre Nutzung des Spiels Slow Afternoon (das „Spiel“), das von mkideabox (der „Betreiber“) bereitgestellt wird. Durch die Installation oder Nutzung des Spiels stimmen Sie diesen Bedingungen und der Datenschutzerklärung (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html) zu. Wenn Sie das Spiel aus dem App Store bezogen haben, gilt zusätzlich Apples Standard-Endbenutzer-Lizenzvertrag (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/); soweit er von diesen Bedingungen abweicht, haben diese Bedingungen im gesetzlich zulässigen Umfang Vorrang."
+   ],
+   [
+    "Das Spiel und Konten",
+    "Das Spiel kann kostenlos heruntergeladen und ohne Anmeldung gespielt werden. Für das Besuchen der Orte anderer Spieler, das Öffnen Ihres eigenen Ortes, Gästebücher und Käufe mit echtem Geld ist eine Anmeldung mit einem Apple- oder Google-Konto erforderlich. Verwenden Sie nur Ihr eigenes Konto; nutzen Sie nicht das Konto einer anderen Person und verkaufen oder übertragen Sie Ihr Konto nicht. Die Kontofunktionen sind nicht für Nutzer unter 14 Jahren (oder unter dem in Ihrem Land geltenden höheren Mindestalter) bestimmt. Sie können Ihr Konto jederzeit über „Konto löschen“ im Spiel löschen."
+   ],
+   [
+    "Spielmünzen und In-App-Käufe",
+    "Spielmünzen sind eine virtuelle Währung, die nur im Spiel verwendet werden kann. Sie haben keinen Geldwert und können weder in Geld oder andere Waren umgetauscht noch außerhalb des Spiels gehandelt werden. Sie verdienen Münzen, indem Sie sie auf Wegen aufsammeln, angeln, lesen, Läden betreiben und durch Gebühren von Besuchern, oder Sie erhalten sie durch den Kauf von Münzpaketen mit echtem Geld, und Sie geben sie für neue Regionen, Hausausbauten, Möbel, Fahrzeuge und mehr aus.\n\nPreise und die Anzahl der erhaltenen Münzen werden auf dem Kaufbildschirm und im Zahlungsfenster des Stores angezeigt. Zahlungen werden über den Apple App Store oder Google Play abgewickelt, und Münzen werden erst gutgeschrieben, nachdem die Zahlung genehmigt wurde (nicht, solange sie aussteht). Erstattungen richten sich nach den Verfahren von Apple bzw. Google und dem geltenden Recht; Münzen aus einer erstatteten Zahlung können wieder abgezogen werden.\n\nWichtig: Münzen und Spielfortschritt werden nur auf Ihrem Gerät gespeichert und nicht auf dem Server gesichert. Wenn Sie die App löschen oder das Gerät wechseln, können gekaufte Münzen und die damit erworbenen Inhalte nicht wiederhergestellt werden. Diese Bedingungen schränken Ihre gesetzlichen Verbraucherrechte nicht ein."
+   ],
+   [
+    "Nutzerinhalte: Spitznamen, Gästebücher und geöffnete Orte",
+    "Ihr Spitzname, Ihre Gästebucheinträge und Ihre geöffneten Orte (Hausgestaltung und Aussehen der Spielfigur) können von anderen Spielern gesehen werden. Folgendes ist verboten, und der Betreiber duldet keinerlei anstößige Inhalte und keine Nutzer, die solche Inhalte veröffentlichen:\n- Beleidigungen, Hass oder Diskriminierung, sexuelle Inhalte, gewalttätige oder bedrohliche Inhalte, Belästigung\n- Preisgabe eigener oder fremder personenbezogener Daten (echter Name, Kontaktdaten, Adresse, Schule usw.)\n- Sich als Betreiber oder als eine andere Person ausgeben\n- Werbung, Spam, Links oder Inhalte, die auf andere Dienste lenken\n- Rechtswidrige Handlungen oder Inhalte, die Rechte anderer verletzen\n\nDer Server lehnt Spitznamen und Gästebucheinträge ab, die verbotene Wörter, Links, E-Mail-Adressen oder Telefonnummern enthalten. Sie sind für die von Ihnen veröffentlichten Inhalte verantwortlich. Sie gestatten dem Betreiber, diese nur insoweit zu speichern und anzuzeigen, wie es für ihre Darstellung im Spiel erforderlich ist; diese Erlaubnis endet, wenn Sie die Inhalte oder Ihr Konto löschen."
+   ],
+   [
+    "Melden, Blockieren und Bearbeitung von Meldungen",
+    "Während eines Besuchs können Sie über „Melden / Blockieren“ einen Spitznamen oder einen Ort melden, im Gästebuch jeden einzelnen Eintrag melden und den anderen Spieler blockieren. Blockierte Spieler sehen die Orte und Gästebücher des jeweils anderen nicht mehr. Wenn drei verschiedene Spieler dasselbe melden, wird der Eintrag oder Ort automatisch ausgeblendet und der Spitzname durch einen Standardnamen ersetzt. Der Betreiber prüft Meldungen innerhalb von 24 Stunden, entfernt anstößige Inhalte und schränkt je nach Fall die Nutzung der Online-Funktionen durch den Verfasser ein oder löscht dessen Konto. Dringende Meldungen und andere Anfragen senden Sie bitte an mkideabox@gmail.com."
+   ],
+   [
+    "Verbotenes Verhalten",
+    "Nutzen Sie keine Fehler im Spiel oder auf dem Server aus, manipulieren Sie keine Münzen oder Daten und verwenden Sie keine modifizierte App, senden Sie keine wiederholten Anfragen mit automatisierten Werkzeugen an den Server, greifen Sie nicht unbefugt auf den Server zu und stören Sie den Dienst nicht, und kopieren, verbreiten oder zerlegen (Reverse Engineering) Sie das Spiel nicht ohne Erlaubnis. Verstöße können zur Einschränkung der Online-Funktionen oder zur Löschung Ihres Kontos führen."
+   ],
+   [
+    "Änderung und Aussetzung des Dienstes",
+    "Der Betreiber kann die Inhalte und Online-Funktionen des Spiels ändern oder einzelne Funktionen wegen Wartung, Störungen oder Einstellung des Dienstes aussetzen. Wichtige Änderungen und die Einstellung des Online-Dienstes werden im Voraus im Spiel oder auf der Store-Seite angekündigt. Wenn die Online-Funktionen eingestellt werden, können Sie das auf Ihrem Gerät gespeicherte Spiel weiterspielen."
+   ],
+   [
+    "Haftungsbeschränkung",
+    "Das Spiel wird so bereitgestellt, wie es ist. Sofern nicht auf Vorsatz oder grobe Fahrlässigkeit des Betreibers zurückzuführen, haftet der Betreiber nicht für Schäden durch Naturkatastrophen, Netzwerkausfälle, Geräteprobleme, eigenes Verschulden des Nutzers oder Inhalte anderer Nutzer. Soweit das anwendbare Recht diese Beschränkung nicht zulässt, gilt dieses Recht."
+   ],
+   [
+    "Anwendbares Recht und Streitigkeiten",
+    "Diese Bedingungen unterliegen dem Recht der Republik Korea, unbeschadet der verbraucherschützenden Vorschriften des Landes, in dem Sie wohnen. Bei Streitigkeiten wenden Sie sich bitte zunächst an mkideabox@gmail.com."
+   ],
+   [
+    "Änderungen dieser Bedingungen und Kontakt",
+    "Wenn sich diese Bedingungen ändern, veröffentlichen wir sie auf dieser Seite mit einem neuen Datum des Inkrafttretens und kündigen wichtige, für Nutzer nachteilige Änderungen mindestens 7 Tage vor ihrem Inkrafttreten im Spiel oder auf der Store-Seite an (30 Tage bei erheblich nachteiligen Änderungen). Kontakt: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "pt": {
+  "name": "Português (Brasil)",
+  "title": "Termos de Uso",
+  "effective": "Data de vigência",
+  "sections": [
+   [
+    "Abrangência",
+    "Estes termos regem o uso que você faz do jogo Slow Afternoon (o “Jogo”), fornecido por mkideabox (o “Operador”). Ao instalar ou usar o Jogo, você concorda com estes termos e com a Política de Privacidade (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). Se você obteve o Jogo pela App Store, o Contrato de Licença de Usuário Final Padrão da Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) também se aplica; quando ele diferir destes termos, estes termos prevalecem na medida permitida por lei."
+   ],
+   [
+    "O Jogo e as contas",
+    "O Jogo pode ser baixado gratuitamente e jogado sem fazer login. Visitar os lugares de outros jogadores, abrir o seu próprio lugar, os livros de visitas e as compras com dinheiro real exigem login com uma conta Apple ou Google. Use apenas a sua própria conta e não use a conta de outra pessoa nem venda ou transfira a sua. Os recursos de conta não se destinam a usuários menores de 14 anos (ou da idade mínima mais alta do seu país). Você pode excluir sua conta a qualquer momento em “Excluir conta” no Jogo."
+   ],
+   [
+    "Moedas do jogo e compras no app",
+    "As moedas do jogo são uma moeda virtual para uso exclusivo no Jogo. Elas não têm valor monetário e não podem ser trocadas por dinheiro ou outros bens nem negociadas fora do Jogo. Você ganha moedas recolhendo-as pelos caminhos, pescando, lendo, administrando lojas e com as taxas pagas por visitantes, ou as obtém comprando pacotes de moedas com dinheiro real, e as gasta em novas regiões, melhorias da casa, móveis, veículos e muito mais.\n\nOs preços e as moedas que você recebe são mostrados na tela de compra e na janela de pagamento da loja. Os pagamentos são processados pela Apple App Store ou pelo Google Play, e as moedas são entregues somente depois que o pagamento é aprovado (não enquanto estiver pendente). Os reembolsos seguem os procedimentos da Apple ou do Google e a legislação aplicável; as moedas de um pagamento reembolsado podem ser retiradas.\n\nImportante: as moedas e o progresso são armazenados apenas no seu dispositivo e não têm backup no servidor. Se você excluir o app ou trocar de dispositivo, as moedas compradas e o que você comprou com elas não poderão ser restaurados. Estes termos não limitam nenhum direito do consumidor que você tenha por lei."
+   ],
+   [
+    "Conteúdo do usuário: apelidos, livros de visitas e lugares abertos",
+    "Seu apelido, suas mensagens no livro de visitas e seus lugares abertos (disposição da casa e aparência do personagem) podem ser vistos por outros jogadores. O seguinte é proibido, e o Operador tem tolerância zero com conteúdo ofensivo e com os usuários que o publicam:\n- insultos, ódio ou discriminação, conteúdo sexual, conteúdo violento ou ameaçador, assédio\n- revelar informações pessoais suas ou de qualquer outra pessoa (nome real, dados de contato, endereço, escola etc.)\n- fazer-se passar pelo Operador ou por qualquer outra pessoa\n- publicidade, spam, links ou conteúdo que direcione as pessoas para outros serviços\n- atividades ilegais ou conteúdo que viole direitos de terceiros\n\nO servidor rejeita apelidos e mensagens do livro de visitas que contenham palavras proibidas, links, endereços de e-mail ou números de telefone. Você é responsável pelo conteúdo que publica. Você autoriza o Operador a armazená-lo e exibi-lo apenas na medida necessária para mostrá-lo no Jogo; essa autorização termina quando você exclui o conteúdo ou sua conta."
+   ],
+   [
+    "Denúncias, bloqueios e como as denúncias são tratadas",
+    "Durante uma visita, você pode denunciar um apelido ou um lugar em “Denunciar / Bloquear”, denunciar cada mensagem do livro de visitas no próprio livro de visitas e bloquear o outro jogador. Jogadores bloqueados deixam de ver os lugares e livros de visitas um do outro. Quando três jogadores diferentes denunciam a mesma coisa, a mensagem ou o lugar é ocultado automaticamente e o apelido é substituído por um nome padrão. O Operador analisa as denúncias em até 24 horas, remove o conteúdo ofensivo e, conforme o caso, restringe o uso dos recursos online pelo autor ou exclui a conta dele. Envie denúncias urgentes e outras solicitações para mkideabox@gmail.com."
+   ],
+   [
+    "Condutas proibidas",
+    "Não explore falhas do Jogo ou do servidor, não manipule moedas ou registros nem use um app modificado, não envie solicitações repetidas ao servidor com ferramentas automatizadas, não acesse o servidor sem permissão nem interrompa o serviço, e não copie, distribua ou faça engenharia reversa do Jogo sem permissão. Violações podem levar à restrição dos recursos online ou à exclusão da sua conta."
+   ],
+   [
+    "Alterações e suspensão do serviço",
+    "O Operador pode alterar o conteúdo e os recursos online do Jogo, ou suspender alguns recursos por manutenção, falhas ou encerramento do serviço. Alterações importantes e o encerramento do serviço online serão anunciados com antecedência no Jogo ou na página da loja. Se os recursos online forem encerrados, você poderá continuar jogando o jogo salvo no seu dispositivo."
+   ],
+   [
+    "Limitação de responsabilidade",
+    "O Jogo é fornecido no estado em que se encontra. Salvo em caso de dolo ou culpa grave de sua parte, o Operador não se responsabiliza por danos causados por desastres naturais, falhas de rede, problemas no dispositivo, culpa do próprio usuário ou conteúdo de outros usuários. Quando a legislação aplicável não permitir essa limitação, prevalecerá essa legislação."
+   ],
+   [
+    "Lei aplicável e disputas",
+    "Estes termos são regidos pelas leis da República da Coreia, sem prejuízo das normas de proteção ao consumidor do país onde você mora. Se surgir alguma disputa, entre em contato primeiro pelo e-mail mkideabox@gmail.com."
+   ],
+   [
+    "Alterações destes termos e contato",
+    "Se estes termos mudarem, nós os publicaremos nesta página com uma nova data de vigência e anunciaremos as alterações importantes desfavoráveis aos usuários no Jogo ou na página da loja pelo menos 7 dias antes de entrarem em vigor (30 dias se forem significativamente desfavoráveis). Contato: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "ru": {
+  "name": "Русский",
+  "title": "Условия использования",
+  "effective": "Дата вступления в силу",
+  "sections": [
+   [
+    "Сфера действия",
+    "Настоящие условия регулируют использование вами игры Slow Afternoon («Игра»), предоставляемой mkideabox («Оператор»). Устанавливая или используя Игру, вы соглашаетесь с настоящими условиями и Политикой конфиденциальности (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). Если вы получили Игру в App Store, также применяется Стандартное лицензионное соглашение с конечным пользователем Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/); при расхождениях с ним настоящие условия имеют преимущественную силу в той мере, в какой это допускается законом."
+   ],
+   [
+    "Игра и аккаунты",
+    "Игра распространяется бесплатно, и в неё можно играть без входа в аккаунт. Для посещения мест других игроков, открытия своего места, гостевых книг и покупок за реальные деньги требуется вход через аккаунт Apple или Google. Используйте только свой аккаунт; не пользуйтесь чужими аккаунтами и не продавайте и не передавайте свой. Функции аккаунта не предназначены для пользователей младше 14 лет (или более высокого минимального возраста, установленного в вашей стране). Вы можете в любой момент удалить свой аккаунт с помощью «Удалить аккаунт» в Игре."
+   ],
+   [
+    "Игровые монеты и покупки в приложении",
+    "Игровые монеты — это виртуальная валюта, предназначенная только для использования в Игре. Они не имеют денежной стоимости, их нельзя обменять на деньги или другие товары или продать за пределами Игры. Вы зарабатываете монеты, подбирая их на тропинках, ловя рыбу, читая, управляя магазинами и получая плату от посетителей, или получаете их, покупая наборы монет за реальные деньги, и тратите на новые регионы, улучшения дома, мебель, транспорт и многое другое.\n\nЦены и количество получаемых монет указаны на экране покупки и в окне оплаты магазина. Платежи обрабатывает Apple App Store или Google Play, а монеты начисляются только после одобрения платежа (не пока он находится в ожидании). Возвраты осуществляются в соответствии с процедурами Apple или Google и применимым законодательством; монеты, полученные по возвращённому платежу, могут быть изъяты.\n\nВажно: монеты и прогресс хранятся только на вашем устройстве и не копируются на сервер. Если вы удалите приложение или смените устройство, купленные монеты и то, что вы на них приобрели, восстановить нельзя. Настоящие условия не ограничивают права потребителя, предоставленные вам законом."
+   ],
+   [
+    "Пользовательский контент: никнеймы, гостевые книги и открытые места",
+    "Ваш никнейм, записи в гостевых книгах и открытые места (обустройство дома и внешность персонажа) могут видеть другие игроки. Запрещено следующее, и Оператор придерживается политики нулевой терпимости к недопустимому контенту и публикующим его пользователям:\n- оскорбления, ненависть или дискриминация, контент сексуального характера, насилие или угрозы, преследование\n- раскрытие своих или чужих персональных данных (настоящее имя, контактные данные, адрес, школа и т. п.)\n- выдача себя за Оператора или другое лицо\n- реклама, спам, ссылки или контент, направляющий людей в другие сервисы\n- незаконная деятельность или контент, нарушающий права других лиц\n\nСервер отклоняет никнеймы и записи в гостевых книгах, содержащие запрещённые слова, ссылки, адреса электронной почты или номера телефонов. Вы несёте ответственность за публикуемый контент. Вы разрешаете Оператору хранить и показывать его только в той мере, в какой это необходимо для отображения в Игре; это разрешение прекращается, когда вы удаляете контент или свой аккаунт."
+   ],
+   [
+    "Жалобы, блокировка и рассмотрение жалоб",
+    "Во время визита вы можете пожаловаться на никнейм или место через «Пожаловаться / Заблокировать», на каждую запись в гостевой книге — из самой гостевой книги, а также заблокировать другого игрока. Заблокированные игроки больше не видят места и гостевые книги друг друга. Когда на одно и то же жалуются три разных игрока, запись или место автоматически скрываются, а никнейм заменяется на имя по умолчанию. Оператор рассматривает жалобы в течение 24 часов, удаляет недопустимый контент и, в зависимости от ситуации, ограничивает автору доступ к онлайн-функциям или удаляет его аккаунт. Срочные жалобы и другие обращения направляйте на mkideabox@gmail.com."
+   ],
+   [
+    "Запрещённые действия",
+    "Не используйте ошибки Игры или сервера, не изменяйте монеты или записи и не используйте модифицированное приложение, не отправляйте на сервер повторяющиеся запросы с помощью автоматизированных средств, не получайте доступ к серверу без разрешения и не нарушайте работу сервиса, а также не копируйте, не распространяйте и не подвергайте Игру обратной разработке без разрешения. Нарушения могут повлечь ограничение онлайн-функций или удаление вашего аккаунта."
+   ],
+   [
+    "Изменение и приостановка сервиса",
+    "Оператор может изменять содержание Игры и онлайн-функции или приостанавливать отдельные функции для технического обслуживания, в случае сбоев или прекращения работы сервиса. О важных изменениях и прекращении работы онлайн-сервиса будет заранее объявлено в Игре или на странице в магазине. Если онлайн-функции прекратят работу, вы сможете продолжать играть в игру, сохранённую на вашем устройстве."
+   ],
+   [
+    "Ограничение ответственности",
+    "Игра предоставляется «как есть». За исключением случаев умысла или грубой неосторожности со стороны Оператора, Оператор не несёт ответственности за ущерб, вызванный стихийными бедствиями, сбоями сети, неполадками устройства, виной самого пользователя или контентом других пользователей. Если применимое законодательство не допускает такого ограничения, применяется это законодательство."
+   ],
+   [
+    "Применимое право и споры",
+    "Настоящие условия регулируются законодательством Республики Корея без ущерба для норм о защите прав потребителей страны вашего проживания. При возникновении спора сначала свяжитесь с нами по адресу mkideabox@gmail.com."
+   ],
+   [
+    "Изменение условий и контакты",
+    "Если настоящие условия изменятся, мы опубликуем их на этой странице с новой датой вступления в силу, а о важных изменениях, неблагоприятных для пользователей, сообщим в Игре или на странице в магазине не менее чем за 7 дней до их вступления в силу (за 30 дней, если изменения существенно неблагоприятны). Контакты: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ },
+ "id": {
+  "name": "Bahasa Indonesia",
+  "title": "Ketentuan Penggunaan",
+  "effective": "Tanggal berlaku",
+  "sections": [
+   [
+    "Ruang lingkup",
+    "Ketentuan ini mengatur penggunaan Anda atas game Slow Afternoon (“Game”) yang disediakan oleh mkideabox (“Operator”). Dengan memasang atau menggunakan Game, Anda menyetujui ketentuan ini dan Kebijakan Privasi (https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html). Jika Anda memperoleh Game dari App Store, Perjanjian Lisensi Pengguna Akhir Standar Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) juga berlaku; jika terdapat perbedaan dengan ketentuan ini, ketentuan ini yang berlaku sejauh diizinkan oleh hukum."
+   ],
+   [
+    "Game dan akun",
+    "Game dapat diunduh secara gratis dan dapat dimainkan tanpa masuk ke akun. Mengunjungi tempat pemain lain, membuka tempat Anda sendiri, buku tamu, dan pembelian dengan uang sungguhan memerlukan masuk dengan akun Apple atau Google. Gunakan hanya akun Anda sendiri, dan jangan menggunakan akun orang lain atau menjual atau memindahtangankan akun Anda. Fitur akun tidak ditujukan untuk pengguna di bawah 14 tahun (atau usia minimum yang lebih tinggi di negara Anda). Anda dapat menghapus akun kapan saja melalui “Hapus akun” di dalam Game."
+   ],
+   [
+    "Koin game dan pembelian dalam aplikasi",
+    "Koin game adalah mata uang virtual yang hanya dapat digunakan di dalam Game. Koin tidak memiliki nilai tunai dan tidak dapat ditukar dengan uang atau barang lain atau diperdagangkan di luar Game. Anda mendapatkan koin dengan memungutnya di jalan setapak, memancing, membaca, menjalankan toko, dan dari biaya pengunjung, atau memperolehnya dengan membeli paket koin menggunakan uang sungguhan, lalu menggunakannya untuk wilayah baru, peningkatan rumah, furnitur, kendaraan, dan lainnya.\n\nHarga dan jumlah koin yang Anda terima ditampilkan di layar pembelian dan lembar pembayaran toko. Pembayaran diproses oleh Apple App Store atau Google Play, dan koin hanya dikirimkan setelah pembayaran disetujui (tidak selama masih tertunda). Pengembalian dana mengikuti prosedur Apple atau Google dan hukum yang berlaku; koin dari pembayaran yang dikembalikan dapat ditarik kembali.\n\nPenting: koin dan progres hanya disimpan di perangkat Anda dan tidak dicadangkan ke server. Jika Anda menghapus aplikasi atau berganti perangkat, koin yang dibeli dan apa pun yang Anda beli dengannya tidak dapat dipulihkan. Ketentuan ini tidak membatasi hak konsumen apa pun yang Anda miliki menurut hukum."
+   ],
+   [
+    "Konten pengguna: nama panggilan, buku tamu, dan tempat terbuka",
+    "Nama panggilan, tulisan buku tamu, dan tempat terbuka Anda (tata letak rumah dan penampilan karakter) dapat dilihat oleh pemain lain. Hal-hal berikut dilarang, dan Operator tidak menoleransi sama sekali konten yang tidak pantas maupun pengguna yang mempostingnya:\n- hinaan, kebencian atau diskriminasi, konten seksual, konten kekerasan atau ancaman, pelecehan\n- mengungkapkan informasi pribadi Anda atau orang lain (nama asli, detail kontak, alamat, sekolah, dll.)\n- menyamar sebagai Operator atau orang lain\n- iklan, spam, tautan, atau konten yang mengarahkan orang ke layanan lain\n- aktivitas ilegal atau konten yang melanggar hak orang lain\n\nServer menolak nama panggilan dan tulisan buku tamu yang berisi kata terlarang, tautan, alamat email, atau nomor telepon. Anda bertanggung jawab atas konten yang Anda posting. Anda mengizinkan Operator untuk menyimpan dan menampilkannya hanya sejauh diperlukan untuk menampilkannya di dalam Game; izin ini berakhir saat Anda menghapus konten tersebut atau akun Anda."
+   ],
+   [
+    "Pelaporan, pemblokiran, dan cara laporan ditangani",
+    "Saat berkunjung, Anda dapat melaporkan nama panggilan atau tempat melalui “Laporkan / Blokir”, melaporkan setiap tulisan buku tamu dari buku tamu tersebut, dan memblokir pemain lain. Pemain yang saling diblokir tidak lagi melihat tempat atau buku tamu satu sama lain. Jika tiga pemain berbeda melaporkan hal yang sama, tulisan atau tempat tersebut otomatis disembunyikan dan nama panggilan diganti dengan nama default. Operator meninjau laporan dalam 24 jam, menghapus konten yang tidak pantas, dan, tergantung kasusnya, membatasi penggunaan fitur online oleh penulisnya atau menghapus akunnya. Kirim laporan mendesak dan pertanyaan lainnya ke mkideabox@gmail.com."
+   ],
+   [
+    "Perilaku yang dilarang",
+    "Jangan mengeksploitasi bug di Game atau server, memanipulasi koin atau catatan atau menggunakan aplikasi yang dimodifikasi, mengirim permintaan berulang ke server dengan alat otomatis, mengakses server tanpa izin atau mengganggu layanan, atau menyalin, mendistribusikan, atau merekayasa balik Game tanpa izin. Pelanggaran dapat mengakibatkan pembatasan fitur online atau penghapusan akun Anda."
+   ],
+   [
+    "Perubahan dan penangguhan layanan",
+    "Operator dapat mengubah konten dan fitur online Game, atau menangguhkan sebagian fitur untuk pemeliharaan, gangguan, atau berakhirnya layanan. Perubahan penting dan berakhirnya layanan online akan diumumkan terlebih dahulu di dalam Game atau di halaman toko. Jika fitur online berakhir, Anda tetap dapat memainkan game yang tersimpan di perangkat Anda."
+   ],
+   [
+    "Batasan tanggung jawab",
+    "Game disediakan “sebagaimana adanya”. Kecuali disebabkan oleh kesengajaan atau kelalaian berat Operator, Operator tidak bertanggung jawab atas kerugian yang disebabkan oleh bencana alam, gangguan jaringan, masalah perangkat, kesalahan pengguna sendiri, atau konten pengguna lain. Jika hukum yang berlaku tidak mengizinkan pembatasan ini, hukum tersebut yang berlaku."
+   ],
+   [
+    "Hukum yang berlaku dan sengketa",
+    "Ketentuan ini diatur oleh hukum Republik Korea, tanpa mengurangi ketentuan perlindungan konsumen di negara tempat Anda tinggal. Jika terjadi sengketa, silakan hubungi mkideabox@gmail.com terlebih dahulu."
+   ],
+   [
+    "Perubahan ketentuan ini dan kontak",
+    "Jika ketentuan ini berubah, kami akan memublikasikannya di halaman ini dengan tanggal berlaku yang baru, dan mengumumkan perubahan penting yang merugikan pengguna di dalam Game atau di halaman toko setidaknya 7 hari sebelum berlaku (30 hari jika sangat merugikan). Kontak: mkideabox · mkideabox@gmail.com · https://mkideabox.com"
+   ]
+  ]
+ }
+}

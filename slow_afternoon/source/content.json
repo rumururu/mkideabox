@@ -1,0 +1,632 @@
+{
+ "ko": {
+  "name": "한국어",
+  "title": "개인정보처리방침",
+  "effective": "시행일",
+  "sections": [
+   [
+    "요약",
+    "느린 오후(이하 「게임」)는 로그인 없이 시작해 혼자 즐길 수 있고, 게임 진행과 코인은 기기 안에만 저장됩니다. 게임에는 광고, 광고 ID 사용, 분석 도구, 오류 보고 도구, 다른 앱·웹사이트에 걸친 추적이 없습니다.\n\n정보가 개발자의 서버나 다른 회사로 가는 경우는 플레이어가 직접 고르는 두 가지뿐입니다.\n- 다른 사람 공간 방문·내 공간 공개·방명록을 쓰려고 Apple 또는 Google 계정으로 로그인하면, 로그인 계정 정보와 별명·공간 배치·방명록 같은 온라인 기록이 개발자의 서버(Supabase, 대한민국 서울 리전)에 저장됩니다.\n- 현금으로 코인 묶음을 사면 결제는 Apple App Store 또는 Google Play가 처리하고, 결제 확인을 위해 계정 번호와 결제 정보가 RevenueCat(미국)으로 전송됩니다.\n\n게임 안의 「계정 삭제」로 서버의 기록과 로그인 계정을 언제든 바로 지울 수 있습니다."
+   ],
+   [
+    "기기에 저장하는 정보",
+    "게임 진행(코인, 연 지역, 산 물건과 집 개선, 가구 배치, 가게 기록, 요리·책·낚시 기록, 내 모습 설정), 화면·소리 설정, 무작위 설치 ID(기기가 만드는 UUID이며 광고 ID나 기기 ID가 아님), 마지막으로 쓴 별명과 지역별 공간 공개 여부, 처리한 결제의 주문 번호는 기기 안의 앱 저장 공간에 저장됩니다. 로그인하면 로그인 유지용 토큰(리프레시 토큰)과 계정 번호, 로그인 제공자 이름을 iOS 키체인 또는 Android Keystore로 암호화한 저장소에 보관합니다.\n\n개발자는 기기에 저장된 데이터를 받거나 볼 수 없습니다. 앱을 삭제하면 모두 지워집니다. 게임 진행과 코인은 서버에 백업하지 않으므로 앱을 지우거나 기기를 바꾸면 되살릴 수 없습니다."
+   ],
+   [
+    "계정 로그인 (선택)",
+    "로그인은 지역 선택 화면의 방문 탭을 처음 열 때와 현금 구매를 처음 시작할 때만 묻습니다. 취소하면 아무것도 보내지 않으며, 로그인하지 않은 플레이어는 서버에 아무것도 보내지 않습니다.\n\n「Apple로 계속하기」(iPhone·iPad) 또는 「Google로 계속하기」를 누르면 Apple 또는 Google이 발급한 로그인 토큰을 서버의 인증 서비스(Supabase Auth)로 보내 계정을 만듭니다. 서버에 저장되는 정보:\n- 계정 번호(무작위 UUID)\n- 로그인 제공자(Apple 또는 Google)와 그 제공자의 계정 식별자\n- 이메일 주소(Apple에서 「나의 이메일 가리기」를 고르면 Apple이 만든 중계 주소)\n- Google 로그인 토큰에 들어 있는 경우 Google 계정의 표시 이름과 프로필 사진 주소\n- 가입·마지막 로그인 시각과 로그인 세션 정보(보안을 위한 IP 주소와 기기·앱 정보 포함)\n\n게임은 이메일·이름·사진을 쓰지 않으며 다른 플레이어에게도 보이지 않습니다. 다른 플레이어에게는 별명과 무작위 친구 코드만 보입니다. 이용 목적: 본인 확인, 온라인 기록과 구매를 같은 계정에 묶기, 부정 사용 방지."
+   ],
+   [
+    "다른 사람 공간 방문, 공개, 방명록",
+    "플레이어 기록: 방문 탭에서 별명을 정하면 별명(한글·영문·숫자 2~12자), 서버가 만든 8자리 친구 코드, 무작위 설치 ID, 만든 시각과 바꾼 시각이 저장됩니다.\n\n내 공간 공개(선택, 처음에는 꺼짐): 공간을 올리면 그 지역의 집 외벽·방 마감·2층 여부, 가진 물건과 지은 가게, 가구 배치, 내 캐릭터의 모습 선택값(캐릭터 성별, 키·체형, 피부·머리·눈 색 번호, 머리 모양, 얼굴 조절값)이 저장됩니다. 공개를 켜면 다른 플레이어가 별명·친구 코드와 함께 이 공간을 둘러보고 방문 수를 볼 수 있습니다. 코인 잔액, 실명, 위치, 그 밖의 게임 기록은 올리지 않습니다.\n\n방문: 다른 사람의 공간을 방문하면 방문 기록(방문한 사람, 방문받은 사람, 지역, 시각)이 저장됩니다. 방문한 가게에서 게임 코인으로 사면 구매 기록(가게, 상품, 코인 금액, 시각)과 두 사람 사이의 코인 장부가 저장되고, 주인은 다음 접속 때 그 코인을 받습니다. 주인에게는 최근 30분 동안 가게를 이용한 사람 수만 보이고 누가 왔는지는 보이지 않습니다.\n\n방명록: 방문한 공간에 80자 이내의 글을 남기면 글, 쓴 사람, 받은 사람, 시각이 저장되고, 그 공간을 찾은 다른 플레이어에게 쓴 사람의 별명·친구 코드와 함께 보입니다. 공간 주인과 쓴 사람은 글을 숨길 수 있습니다.\n\n별명과 방명록에는 금지어, 링크, 이메일 주소, 전화번호를 쓸 수 없습니다. 별명과 방명록에 실명·연락처·사는 곳을 쓰지 마세요. 남용을 막기 위해 요청의 종류와 시각을 잠깐 기록합니다(아래 「보관 기간」)."
+   ],
+   [
+    "신고와 차단",
+    "방문 중 「신고·차단」에서 별명·공간·기타 사유로, 방명록에서는 글마다 신고할 수 있습니다. 신고하면 신고한 사람, 신고 대상, 사유, 방명록 신고의 경우 그 글, 시각이 저장됩니다. 신고한 사람은 신고 대상에게 알려지지 않습니다. 서로 다른 세 사람이 신고하면 그 글이나 공간은 자동으로 가려지고, 별명은 「여행자」와 코드 4자리로 바뀝니다. 운영자는 신고를 검토해 부적절한 내용을 지우거나 이용을 제한합니다(이용약관 참고).\n\n차단하면 누가 누구를 언제 차단했는지가 저장되고, 서로의 공간과 방명록이 보이지 않습니다. 차단은 방문 탭에서 풀 수 있습니다."
+   ],
+   [
+    "앱 안 구매 (선택)",
+    "게임 코인 묶음을 현금으로 살 수 있습니다. 구매하지 않아도 게임을 즐길 수 있습니다. 결제는 Apple App Store 또는 Google Play가 처리하며, 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다.\n\n구매하려면 계정 로그인이 필요하고, 계정 번호를 결제 확인 서비스 RevenueCat의 사용자 ID로 씁니다. 구매하거나 구매를 복원할 때 계정 번호와 결제 정보(상품 ID, 거래 번호, 스토어가 발급한 구매 증빙, 가격과 통화, 시각, 스토어 이름)가 RevenueCat으로 전송되어 결제가 진짜인지 확인합니다. RevenueCat은 서비스 운영을 위해 기기·운영체제·앱 버전과 IP 주소 같은 기술 정보도 처리할 수 있습니다. 이메일과 이름은 RevenueCat에 보내지 않습니다. 받은 코인과 주문 번호는 기기에 저장되며, 개발자의 서버에는 현금 결제 기록을 저장하지 않습니다.\n\n이용 목적: 결제 확인과 코인 지급, 같은 결제의 중복 지급과 위조 결제 방지, 환불·문의 응대."
+   ],
+   [
+    "저장 위치, 처리 위탁, 국외 이전",
+    "- Supabase, Inc.: 로그인 인증과 온라인 기록 저장. 저장 위치 대한민국 서울 리전. https://supabase.com/privacy\n- RevenueCat, Inc.(미국): 결제 확인. https://www.revenuecat.com/privacy\n- Apple Inc.와 Google LLC: 각자의 정책에 따라 로그인과 결제를 처리합니다.\n- Unity Technologies: 게임 엔진이 기기 사양 통계(기기 모델, 운영체제, 그래픽 사양 같은 기술 정보)를 Unity에 보낼 수 있습니다. 계정·별명과 연결되지 않습니다. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\n모든 전송은 HTTPS로 암호화됩니다. 앱은 서버의 표에 직접 접근할 수 없고 정해진 기능으로만 처리됩니다. Supabase는 서비스 운영과 보안을 위해 접속 IP 주소 같은 요청 기록을 남길 수 있으며, 개발자는 이를 서비스 운영 외의 목적으로 쓰지 않습니다.\n\n국외 이전: 현금 구매나 구매 복원을 할 때 계정 번호와 위 결제 정보가 인터넷으로 암호화되어 RevenueCat, Inc.(미국)로 이전됩니다. 목적은 결제 확인과 환불 처리이며, 아래 보관 기간 동안 보관됩니다. 이전을 원하지 않으면 현금 구매를 하지 않으면 되고, 게임의 다른 기능은 그대로 쓸 수 있습니다.\n\n개발자는 이용자 정보를 판매하거나 광고 목적으로 제3자와 공유하지 않습니다."
+   ],
+   [
+    "보관 기간",
+    "- 로그인 계정, 플레이어 기록(별명·친구 코드·설치 ID), 공간, 방명록, 차단, 코인 장부: 계정을 삭제할 때까지\n- 방문 기록: 30일 뒤 자동 삭제\n- 요청 기록(남용 방지): 10분 뒤 자동 삭제\n- 신고 기록: 신고한 사람이나 신고된 사람이 계정을 삭제할 때까지(별명 신고는 그 별명이 자동으로 바뀔 때 삭제)\n- 방문 가게 구매 기록: 상대방이 받은 코인이 사라지지 않도록, 계정을 삭제해도 누구의 것인지 알 수 없게 계정 번호를 지운 상태로 남습니다\n- 현금 결제 기록: RevenueCat과 각 스토어가 보관합니다. RevenueCat에 남은 기록은 「전자상거래 등에서의 소비자보호에 관한 법률」의 거래 기록 보관 기간(5년)이 지나거나 삭제를 요청하면 삭제를 요청합니다\n\n60일 동안 바뀌지 않은 공간은 추천 목록에 나오지 않지만, 계정을 삭제하기 전에는 지워지지 않습니다. 온라인 서비스를 끝내면 서버의 기록을 모두 삭제합니다."
+   ],
+   [
+    "계정과 기록 삭제",
+    "게임 안에서 바로 지울 수 있습니다: 메뉴 → 계정 → 「계정 삭제」(또는 지역 선택 화면의 방문 탭 → 「계정 삭제」) → 한 번 더 확인. 서버의 별명·친구 코드·설치 ID, 공간, 내가 쓰거나 받은 방명록, 내가 하거나 받은 신고·차단, 방문 기록, 코인 장부, 요청 기록, 그리고 로그인 계정(이메일 등 제공자 정보와 세션)이 바로 삭제되고 로그아웃됩니다. 되돌릴 수 없습니다. 기기의 게임 진행과 코인은 지워지지 않으며, 앱을 삭제하면 지워집니다.\n\n앱을 이미 지웠거나 게임에서 삭제할 수 없다면 mkideabox@gmail.com 으로 요청해 주세요. 자세한 안내: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "수집하지 않는 정보",
+    "게임은 광고를 보여 주지 않고 광고 ID(IDFA, Android 광고 ID)를 쓰지 않습니다. 분석 도구, 오류 보고 도구, 다른 앱·웹사이트에 걸친 추적이 없습니다. 위치, 연락처, 사진, 카메라, 마이크에 접근하지 않습니다. 게임 안의 시계와 계절은 기기 시계로 계산하며 위치를 쓰지 않습니다. 실행 중 생성형 AI 서비스로 데이터를 보내지 않습니다. 추가 지역은 Apple App Store 또는 Google Play를 통해 내려받습니다."
+   ],
+   [
+    "아동의 개인정보",
+    "게임 내용은 모든 연령이 즐길 수 있게 만들었지만, 계정 기능(방문·공개·방명록·현금 구매)은 만 14세 미만 아동(거주 국가의 기준 나이가 더 높으면 그 나이)을 대상으로 하지 않으며, 그 아동의 개인정보를 알면서 수집하지 않습니다. 게임은 나이나 실명을 묻지 않습니다. 아이의 정보가 전달됐다고 생각되면 보호자께서 mkideabox@gmail.com 으로 알려 주세요. 확인 후 지체 없이 삭제합니다."
+   ],
+   [
+    "이용자의 권리",
+    "서버에 있는 내 정보의 열람·정정·삭제와 처리 정지를 요청할 수 있습니다. 별명은 방문 탭에서 바꿀 수 있고(처음 한 번 이후 하루 한 번), 공간 공개는 언제든 끌 수 있으며, 삭제는 「계정 삭제」로 바로 할 수 있습니다. 그 밖의 요청은 mkideabox@gmail.com 으로 보내 주세요. 확인 후 영업일 기준 7일 안에 답장드립니다. 유럽경제지역·영국 등 거주 지역의 법이 정한 권리(이동권, 이의 제기, 감독기관 민원 등)도 행사할 수 있습니다."
+   ],
+   [
+    "문의",
+    "개발자: mkideabox · 이메일: mkideabox@gmail.com · 웹사이트: https://mkideabox.com"
+   ],
+   [
+    "변경",
+    "이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시하고, 중요한 변경은 게임 또는 스토어 안내로도 알립니다."
+   ]
+  ]
+ },
+ "en": {
+  "name": "English",
+  "title": "Privacy Policy",
+  "effective": "Effective date",
+  "sections": [
+   [
+    "Summary",
+    "Slow Afternoon (the “Game”) can be started and played alone without signing in, and your progress and coins are stored only on your device. The Game has no ads, does not use advertising IDs, and has no analytics, crash reporting or tracking across other apps and websites.\n\nInformation leaves your device for the developer's server or another company only in two cases that you choose yourself:\n- If you sign in with Apple or Google to visit other players' places, open your own place or use guestbooks, your sign-in account details and online records such as your nickname, place layout and guestbook lines are stored on the developer's server (Supabase, Seoul region, Republic of Korea).\n- If you buy a coin pack with real money, the payment is handled by the Apple App Store or Google Play, and your account number and payment details are sent to RevenueCat (USA) to verify the purchase.\n\nYou can delete your server records and your sign-in account at any time with “Delete account” in the Game."
+   ],
+   [
+    "Information stored on your device",
+    "Your progress (coins, opened regions, purchased items and house upgrades, furniture layout, shop records, cooking, reading and fishing records, your character's look), display and sound settings, a random install ID (a UUID created on the device; not an advertising or device ID), the last nickname you used and whether your place is open in each region, and the order numbers of processed payments are stored in the app's storage on your device. When you sign in, the refresh token that keeps you signed in, your account number and the sign-in provider's name are kept in encrypted storage (iOS Keychain or Android Keystore).\n\nThe developer cannot receive or see data stored on your device. Deleting the app deletes all of it. Progress and coins are not backed up to the server, so they cannot be restored if you delete the app or change devices."
+   ],
+   [
+    "Account sign-in (optional)",
+    "The Game asks you to sign in only when you first open the Visit tab on the region selection screen and when you first start a real-money purchase. If you cancel, nothing is sent; players who do not sign in send nothing to the server.\n\nWhen you tap “Continue with Apple” (iPhone and iPad) or “Continue with Google”, the sign-in token issued by Apple or Google is sent to the server's authentication service (Supabase Auth) to create your account. The server stores:\n- an account number (random UUID)\n- the sign-in provider (Apple or Google) and your account identifier at that provider\n- your email address (if you choose “Hide My Email” with Apple, the relay address Apple creates)\n- if included in the Google sign-in token, your Google account's display name and profile picture URL\n- sign-up and last sign-in times and sign-in session details (including IP address and device/app information, for security)\n\nThe Game does not use your email, name or picture, and they are never shown to other players. Other players see only your nickname and a random friend code. Purposes: verifying who you are, linking your online records and purchases to one account, and preventing abuse."
+   ],
+   [
+    "Visiting, opening your place and guestbooks",
+    "Player record: when you choose a nickname in the Visit tab, the server stores the nickname (2–12 Hangul or Latin letters and digits), an 8-character friend code generated by the server, your random install ID, and when it was created and changed.\n\nOpening your place (optional, off by default): when you upload your place, the server stores that region's house exterior, room finishes and whether it has a second floor, the items you own and shops you built, your furniture layout, and your character's look settings (character gender, height and build, skin, hair and eye colour numbers, hairstyle and face sliders). When you open it, other players can walk around the place and see its visit count together with your nickname and friend code. Your coin balance, real name, location and other game records are not uploaded.\n\nVisits: when you visit someone's place, a visit record (visitor, host, region, time) is stored. When you buy something with game coins in a shop you are visiting, a purchase record (shop, item, coin amount, time) and a coin ledger between the two players are stored, and the host receives the coins the next time they connect. The host sees only how many people used their shop in the last 30 minutes, not who they were.\n\nGuestbooks: when you leave a line of up to 80 characters in a place you visited, the text, author, recipient and time are stored, and the line is shown to other players visiting that place with the author's nickname and friend code. The host and the author can hide the line.\n\nNicknames and guestbook lines cannot contain banned words, links, email addresses or phone numbers. Do not put your real name, contact details or where you live in them. To prevent abuse, the type and time of each request is recorded briefly (see “Retention”)."
+   ],
+   [
+    "Reporting and blocking",
+    "While visiting, you can report a nickname, a place or another problem from “Report / Block”, and report each guestbook line from the guestbook. A report stores the reporter, the reported player, the reason, the guestbook line for line reports, and the time. The reported player is not told who reported them. When three different players report the same thing, the line or place is hidden automatically and the nickname is replaced with “여행자” (Traveller) plus four characters of the code. The operator reviews reports and removes inappropriate content or restricts use (see the Terms of Use).\n\nBlocking stores who blocked whom and when, and the two players no longer see each other's places or guestbooks. You can unblock in the Visit tab."
+   ],
+   [
+    "In-app purchases (optional)",
+    "You can buy game coin packs with real money. You can enjoy the Game without buying anything. Payments are handled by the Apple App Store or Google Play; the developer never receives card numbers or other payment method details.\n\nPurchases require signing in, and your account number is used as your user ID at the payment verification service RevenueCat. When you buy or restore purchases, your account number and payment details (product ID, transaction ID, the purchase proof issued by the store, price and currency, time, store name) are sent to RevenueCat to verify that the payment is genuine. RevenueCat may also process technical information such as device, operating system and app version and IP address to run its service. Your email and name are not sent to RevenueCat. Received coins and order numbers are stored on your device; the developer's server does not store real-money payment records.\n\nPurposes: verifying payments and delivering coins, preventing duplicate delivery and fake payments, and handling refunds and enquiries."
+   ],
+   [
+    "Where data is stored, processors and international transfers",
+    "- Supabase, Inc.: sign-in authentication and storage of online records, stored in the Seoul region (Republic of Korea). https://supabase.com/privacy\n- RevenueCat, Inc. (USA): payment verification. https://www.revenuecat.com/privacy\n- Apple Inc. and Google LLC: handle sign-in and payments under their own policies.\n- Unity Technologies: the game engine may send hardware statistics (technical information such as device model, operating system and graphics capabilities) to Unity. This is not linked to your account or nickname. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nAll transfers are encrypted with HTTPS. The app cannot access the server's tables directly; data is handled only through fixed functions. Supabase may keep request logs such as IP addresses for operation and security, and the developer does not use them for anything other than running the service.\n\nInternational transfer: when you make or restore a real-money purchase, your account number and the payment details above are transferred, encrypted over the internet, to RevenueCat, Inc. (USA) to verify payments and handle refunds, and kept for the retention period below. If you do not want this transfer, do not make real-money purchases; all other features remain available.\n\nThe developer does not sell your information or share it with third parties for advertising."
+   ],
+   [
+    "Retention",
+    "- Sign-in account, player record (nickname, friend code, install ID), places, guestbooks, blocks and coin ledger: until you delete your account\n- Visit records: deleted automatically after 30 days\n- Request records (abuse prevention): deleted automatically after 10 minutes\n- Reports: until the reporter or the reported player deletes their account (nickname reports are deleted when the nickname is replaced automatically)\n- Purchase records from visited shops: so that the other player does not lose the coins they received, they remain after you delete your account but with your account number removed, so they can no longer be linked to you\n- Real-money payment records: kept by RevenueCat and the stores. For records at RevenueCat, the developer requests deletion after the transaction record retention period under Korean e-commerce law (5 years) or when you ask for deletion\n\nPlaces that have not changed for 60 days no longer appear in recommendations but are not deleted until you delete your account. If the online service ends, all server records will be deleted."
+   ],
+   [
+    "Deleting your account and records",
+    "You can delete everything right in the Game: Menu → Account → “Delete account” (or the Visit tab on the region selection screen → “Delete account”) → confirm. Your nickname, friend code and install ID, places, guestbook lines you wrote or received, reports and blocks you made or received, visit records, coin ledger, request records and your sign-in account (email and other provider details, sessions) are deleted from the server immediately and you are signed out. This cannot be undone. Progress and coins on your device are not deleted; they are deleted when you delete the app.\n\nIf you already deleted the app or cannot delete in the Game, email mkideabox@gmail.com. Details: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Information we do not collect",
+    "The Game shows no ads and does not use advertising IDs (IDFA, Android advertising ID). It has no analytics, crash reporting or tracking across other apps and websites. It does not access your location, contacts, photos, camera or microphone. The in-game clock and seasons are calculated from your device's clock, not your location. No data is sent to generative AI services while the Game runs. Additional regions are downloaded through the Apple App Store or Google Play."
+   ],
+   [
+    "Children",
+    "The Game's content is made for all ages, but the account features (visiting, opening your place, guestbooks and real-money purchases) are not directed at children under 14 (or the higher minimum age in your country), and we do not knowingly collect their personal information. The Game does not ask for age or real name. If you believe a child's information has been provided, a parent or guardian can tell us at mkideabox@gmail.com and we will delete it promptly after checking."
+   ],
+   [
+    "Your rights",
+    "You can ask to access, correct or delete your information on the server, or to stop its processing. You can change your nickname in the Visit tab (once a day after the first change), turn off your open place at any time, and delete everything immediately with “Delete account”. Send any other request to mkideabox@gmail.com; we reply within 7 business days after checking. You may also exercise the rights given by the law where you live (for example in the EEA or UK: portability, objection, and complaint to a supervisory authority)."
+   ],
+   [
+    "Contact",
+    "Developer: mkideabox · Email: mkideabox@gmail.com · Website: https://mkideabox.com"
+   ],
+   [
+    "Changes",
+    "If this policy changes, we will post it on this page with a new effective date and announce important changes in the Game or on the store page."
+   ]
+  ]
+ },
+ "ja": {
+  "name": "日本語",
+  "title": "プライバシーポリシー",
+  "effective": "施行日",
+  "sections": [
+   [
+    "概要",
+    "Slow Afternoon（以下「本ゲーム」）は、ログインせずに始めて一人で遊ぶことができ、ゲームの進行状況とコインは端末内にのみ保存されます。本ゲームには広告、広告IDの使用、分析ツール、クラッシュレポートツール、他のアプリやウェブサイトをまたいだトラッキングはありません。\n\n情報が開発者のサーバーや他社に送られるのは、プレイヤーご自身が選ぶ次の2つの場合だけです。\n- 他のプレイヤーの空間の訪問、自分の空間の公開、ゲストブックを利用するためにAppleまたはGoogleアカウントでログインすると、ログインアカウントの情報と、ニックネーム・空間の配置・ゲストブックなどのオンライン記録が開発者のサーバー（Supabase、大韓民国ソウルリージョン）に保存されます。\n- 現金でコインパックを購入すると、決済はApple App StoreまたはGoogle Playが処理し、決済確認のためにアカウント番号と決済情報がRevenueCat（米国）に送信されます。\n\nゲーム内の「アカウントを削除」から、サーバー上の記録とログインアカウントをいつでもすぐに削除できます。"
+   ],
+   [
+    "端末に保存する情報",
+    "ゲームの進行状況（コイン、開放した地域、購入したアイテムと家の改装、家具の配置、お店の記録、料理・読書・釣りの記録、自分の見た目の設定）、画面・サウンド設定、ランダムなインストールID（端末が生成するUUIDで、広告IDや端末IDではありません）、最後に使ったニックネームと地域ごとの空間の公開設定、処理済みの決済の注文番号は、端末内のアプリの保存領域に保存されます。ログインすると、ログイン状態を保つためのトークン（リフレッシュトークン）、アカウント番号、ログインプロバイダー名を、iOSキーチェーンまたはAndroid Keystoreで暗号化した保存領域に保管します。\n\n開発者は端末に保存されたデータを受け取ったり見たりすることはできません。アプリを削除するとすべて消去されます。ゲームの進行状況とコインはサーバーにバックアップしないため、アプリを削除したり端末を変更したりすると復元できません。"
+   ],
+   [
+    "アカウントへのログイン（任意）",
+    "ログインを求めるのは、地域選択画面の「訪問」タブを初めて開くときと、現金での購入を初めて始めるときだけです。キャンセルした場合は何も送信されず、ログインしていないプレイヤーはサーバーに何も送信しません。\n\n「Appleで続ける」（iPhone・iPad）または「Googleで続ける」をタップすると、AppleまたはGoogleが発行したログイントークンをサーバーの認証サービス（Supabase Auth）に送ってアカウントを作成します。サーバーに保存される情報：\n- アカウント番号（ランダムなUUID）\n- ログインプロバイダー（AppleまたはGoogle）と、そのプロバイダーでのアカウント識別子\n- メールアドレス（Appleで「メールを非公開」を選んだ場合は、Appleが作成した中継用アドレス）\n- Googleのログイントークンに含まれている場合、Googleアカウントの表示名とプロフィール写真のURL\n- 登録日時・最終ログイン日時とログインセッション情報（セキュリティのためのIPアドレスと端末・アプリの情報を含む）\n\n本ゲームはメールアドレス・名前・写真を使用せず、他のプレイヤーに表示されることもありません。他のプレイヤーに表示されるのは、ニックネームとランダムなフレンドコードだけです。利用目的：本人確認、オンライン記録と購入を同じアカウントに紐付けること、不正利用の防止。"
+   ],
+   [
+    "他のプレイヤーの空間の訪問、公開、ゲストブック",
+    "プレイヤー記録：「訪問」タブでニックネームを決めると、ニックネーム（ハングル・英字・数字の2～12文字）、サーバーが生成する8文字のフレンドコード、ランダムなインストールID、作成日時と変更日時が保存されます。\n\n自分の空間の公開（任意、初期設定はオフ）：空間をアップロードすると、その地域の家の外壁・部屋の内装・2階の有無、所有しているアイテムと建てたお店、家具の配置、自分のキャラクターの見た目の設定値（キャラクターの性別、身長・体型、肌・髪・目の色の番号、髪型、顔の調整値）が保存されます。公開をオンにすると、他のプレイヤーがニックネーム・フレンドコードとともにこの空間を見て回り、訪問数を見ることができます。コイン残高、実名、位置情報、その他のゲーム記録はアップロードしません。\n\n訪問：他のプレイヤーの空間を訪問すると、訪問記録（訪問者、ホスト、地域、日時）が保存されます。訪問先のお店でゲーム内コインを使って購入すると、購入記録（お店、アイテム、コインの額、日時）と2人のプレイヤー間のコイン台帳が保存され、ホストは次に接続したときにコインを受け取ります。ホストに表示されるのは、直近30分間に自分のお店を利用した人数だけで、誰が利用したかは表示されません。\n\nゲストブック：訪問した空間に80文字以内の一言を残すと、本文、投稿者、受取人、日時が保存され、その空間を訪れた他のプレイヤーに投稿者のニックネームとフレンドコードとともに表示されます。ホストと投稿者はその一言を非表示にできます。\n\nニックネームとゲストブックには、禁止語、リンク、メールアドレス、電話番号を含めることはできません。実名、連絡先、住んでいる場所を書かないでください。不正利用防止のため、各リクエストの種類と日時を短期間記録します（「保存期間」を参照）。"
+   ],
+   [
+    "通報とブロック",
+    "訪問中に「通報・ブロック」からニックネーム、空間、その他の問題を通報でき、ゲストブックでは一言ごとに通報できます。通報すると、通報者、通報されたプレイヤー、理由、一言の通報の場合はその一言、日時が保存されます。通報されたプレイヤーに、誰が通報したかは知らされません。異なる3人のプレイヤーが同じ対象を通報すると、その一言や空間は自動的に非表示になり、ニックネームは「여행자」（旅人）とコードの4文字に置き換えられます。運営者は通報を確認し、不適切な内容を削除したり利用を制限したりします（利用規約を参照）。\n\nブロックすると、誰が誰をいつブロックしたかが保存され、2人のプレイヤーは互いの空間やゲストブックが見えなくなります。ブロックは「訪問」タブで解除できます。"
+   ],
+   [
+    "アプリ内課金（任意）",
+    "現金でゲーム内コインのパックを購入できます。何も購入しなくても本ゲームを楽しめます。決済はApple App StoreまたはGoogle Playが処理し、開発者がカード番号などの支払い手段の情報を受け取ることはありません。\n\n購入にはログインが必要で、アカウント番号は決済確認サービスRevenueCatでのユーザーIDとして使われます。購入または購入の復元を行うと、決済が本物であることを確認するために、アカウント番号と決済情報（商品ID、取引ID、ストアが発行した購入証明、価格と通貨、日時、ストア名）がRevenueCatに送信されます。RevenueCatは、サービス運営のために端末、OSとアプリのバージョン、IPアドレスなどの技術情報も処理する場合があります。メールアドレスと名前はRevenueCatに送信されません。受け取ったコインと注文番号は端末に保存され、開発者のサーバーは現金決済の記録を保存しません。\n\n利用目的：決済の確認とコインの付与、重複付与や偽の決済の防止、返金と問い合わせへの対応。"
+   ],
+   [
+    "データの保存場所、委託先、国外移転",
+    "- Supabase, Inc.：ログイン認証とオンライン記録の保存。ソウルリージョン（大韓民国）に保存されます。https://supabase.com/privacy\n- RevenueCat, Inc.（米国）：決済の確認。https://www.revenuecat.com/privacy\n- Apple Inc.およびGoogle LLC：各社のポリシーに基づきログインと決済を処理します。\n- Unity Technologies：ゲームエンジンがハードウェア統計（端末の機種、OS、グラフィックス性能などの技術情報）をUnityに送信する場合があります。これはアカウントやニックネームとは紐付けられません。https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nすべての通信はHTTPSで暗号化されます。アプリはサーバーのテーブルに直接アクセスできず、データは決められた関数を通じてのみ扱われます。Supabaseは運用とセキュリティのためにIPアドレスなどのリクエストログを保持する場合があり、開発者はそれをサービス運営以外の目的には使用しません。\n\n国外移転：現金での購入または購入の復元を行うと、決済の確認と返金対応のために、アカウント番号と上記の決済情報がインターネット経由で暗号化されてRevenueCat, Inc.（米国）に移転され、下記の保存期間のあいだ保管されます。この移転を望まない場合は、現金での購入を行わないでください。それ以外の機能はすべて引き続き利用できます。\n\n開発者はお客様の情報を販売したり、広告目的で第三者と共有したりしません。"
+   ],
+   [
+    "保存期間",
+    "- ログインアカウント、プレイヤー記録（ニックネーム、フレンドコード、インストールID）、空間、ゲストブック、ブロック、コイン台帳：アカウントを削除するまで\n- 訪問記録：30日後に自動削除\n- リクエスト記録（不正利用防止）：10分後に自動削除\n- 通報：通報者または通報されたプレイヤーがアカウントを削除するまで（ニックネームの通報は、ニックネームが自動で置き換えられた時点で削除）\n- 訪問先のお店での購入記録：相手のプレイヤーが受け取ったコインを失わないよう、アカウント削除後も残りますが、アカウント番号は削除され、お客様と結び付けられなくなります\n- 現金決済の記録：RevenueCatと各ストアが保管します。RevenueCatにある記録については、韓国の電子商取引法に基づく取引記録の保存期間（5年）の経過後、またはお客様から削除の要請があった時点で、開発者が削除を依頼します\n\n60日間変更のない空間はおすすめに表示されなくなりますが、アカウントを削除するまで削除されません。オンラインサービスを終了する場合は、サーバー上の記録をすべて削除します。"
+   ],
+   [
+    "アカウントと記録の削除",
+    "ゲーム内ですぐにすべて削除できます：メニュー →「アカウント」→「アカウントを削除」（または地域選択画面の「訪問」タブ →「アカウントを削除」）→ 確認。ニックネーム・フレンドコード・インストールID、空間、書いた・受け取ったゲストブックの一言、行った・受けた通報とブロック、訪問記録、コイン台帳、リクエスト記録、ログインアカウント（メールアドレスなどのプロバイダー情報、セッション）がサーバーから直ちに削除され、ログアウトされます。元に戻すことはできません。端末内の進行状況とコインは削除されず、アプリを削除したときに消去されます。\n\nすでにアプリを削除した場合やゲーム内で削除できない場合は、mkideabox@gmail.com までメールでご連絡ください。詳細：https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "収集しない情報",
+    "本ゲームは広告を表示せず、広告ID（IDFA、Android広告ID）を使用しません。分析ツール、クラッシュレポートツール、他のアプリやウェブサイトをまたいだトラッキングはありません。位置情報、連絡先、写真、カメラ、マイクにはアクセスしません。ゲーム内の時刻と季節は、位置情報ではなく端末の時計から計算します。ゲームの実行中に生成AIサービスへデータを送信することはありません。追加の地域はApple App StoreまたはGoogle Playを通じてダウンロードされます。"
+   ],
+   [
+    "子どもについて",
+    "本ゲームの内容は全年齢向けに作られていますが、アカウント機能（訪問、空間の公開、ゲストブック、現金での購入）は14歳未満（またはお住まいの国でそれより高い最低年齢が定められている場合はその年齢未満）の子どもを対象としておらず、その個人情報を意図的に収集することはありません。本ゲームは年齢や実名を尋ねません。子どもの情報が提供されたと思われる場合は、保護者の方が mkideabox@gmail.com までお知らせください。確認のうえ速やかに削除します。"
+   ],
+   [
+    "お客様の権利",
+    "サーバー上のご自身の情報について、閲覧、訂正、削除、処理の停止を求めることができます。ニックネームは「訪問」タブで変更でき（初回変更後は1日1回）、空間の公開はいつでもオフにでき、「アカウントを削除」ですべてを直ちに削除できます。その他のご要望は mkideabox@gmail.com までお送りください。確認のうえ7営業日以内に返信します。また、お住まいの地域の法律が認める権利（例：EEA・英国では、データポータビリティ、異議申し立て、監督機関への苦情申し立て）を行使することもできます。"
+   ],
+   [
+    "お問い合わせ",
+    "開発者：mkideabox · メール：mkideabox@gmail.com · ウェブサイト：https://mkideabox.com"
+   ],
+   [
+    "変更",
+    "本ポリシーを変更する場合は、新しい施行日とともにこのページに掲載し、重要な変更はゲーム内またはストアページでお知らせします。"
+   ]
+  ]
+ },
+ "zh": {
+  "name": "简体中文",
+  "title": "隐私政策",
+  "effective": "生效日期",
+  "sections": [
+   [
+    "概要",
+    "Slow Afternoon（以下简称“本游戏”）无需登录即可开始，可以独自游玩，游戏进度和金币仅保存在设备上。本游戏没有广告，不使用广告标识符，没有分析工具、崩溃报告工具，也不进行跨其他应用和网站的追踪。\n\n信息只会在以下两种由玩家自行选择的情况下发送到开发者的服务器或其他公司：\n- 如果为了拜访其他玩家的空间、公开自己的空间或使用留言簿而用 Apple 或 Google 账户登录，登录账户信息以及昵称、空间布置、留言簿等在线记录将保存在开发者的服务器（Supabase，大韩民国首尔区域）上。\n- 如果用真实货币购买金币包，付款由 Apple App Store 或 Google Play 处理，并且为确认付款，账户编号和付款信息将发送至 RevenueCat（美国）。\n\n您可以随时通过游戏内的“删除账户”立即删除服务器上的记录和登录账户。"
+   ],
+   [
+    "保存在设备上的信息",
+    "游戏进度（金币、已开放的地区、购买的物品和房屋改造、家具布置、店铺记录、烹饪·阅读·钓鱼记录、角色外观设置）、画面·声音设置、随机安装 ID（由设备生成的 UUID，不是广告标识符或设备 ID）、最近使用的昵称和各地区空间的公开状态，以及已处理付款的订单号，都保存在设备上的应用存储空间中。登录后，用于保持登录状态的令牌（刷新令牌）、账户编号和登录提供方名称将保存在经 iOS 钥匙串或 Android Keystore 加密的存储空间中。\n\n开发者无法接收或查看保存在设备上的数据。删除应用后，这些数据将全部清除。游戏进度和金币不会备份到服务器，因此删除应用或更换设备后将无法恢复。"
+   ],
+   [
+    "账户登录（可选）",
+    "本游戏仅在您首次打开地区选择画面中的“拜访”标签页，以及首次开始真实货币购买时请求登录。如果取消，则不会发送任何内容；未登录的玩家不会向服务器发送任何内容。\n\n点击“通过 Apple 继续”（iPhone·iPad）或“通过 Google 继续”后，Apple 或 Google 签发的登录令牌将发送至服务器的身份验证服务（Supabase Auth）以创建账户。服务器保存的信息：\n- 账户编号（随机 UUID）\n- 登录提供方（Apple 或 Google）及您在该提供方的账户标识符\n- 电子邮件地址（如果在 Apple 中选择“隐藏邮件地址”，则为 Apple 生成的中转地址）\n- 如果 Google 登录令牌中包含，则为 Google 账户的显示名称和头像网址\n- 注册时间、最近登录时间和登录会话信息（包括出于安全目的的 IP 地址以及设备·应用信息）\n\n本游戏不使用您的电子邮件、姓名或照片，也不会向其他玩家显示。其他玩家只能看到您的昵称和随机好友码。使用目的：确认本人身份、将在线记录和购买关联到同一账户、防止不当使用。"
+   ],
+   [
+    "拜访他人空间、公开与留言簿",
+    "玩家记录：在“拜访”标签页中设定昵称后，将保存昵称（2～12 个韩文字母、英文字母或数字）、服务器生成的 8 位好友码、随机安装 ID，以及创建时间和修改时间。\n\n公开自己的空间（可选，默认关闭）：上传空间后，将保存该地区房屋的外墙、房间装修和是否有二楼，拥有的物品和建造的店铺，家具布置，以及角色的外观设置值（角色性别、身高·体型、皮肤·头发·眼睛颜色编号、发型、面部调整值）。开启公开后，其他玩家可以连同您的昵称和好友码一起参观该空间，并查看拜访次数。金币余额、真实姓名、位置和其他游戏记录不会上传。\n\n拜访：拜访他人的空间时，将保存拜访记录（拜访者、主人、地区、时间）。在拜访的店铺中用游戏金币购买物品时，将保存购买记录（店铺、物品、金币数额、时间）和两位玩家之间的金币账目，主人会在下次联网时收到金币。主人只能看到最近 30 分钟内使用其店铺的人数，看不到具体是谁。\n\n留言簿：在拜访的空间留下 80 字以内的留言后，将保存留言内容、作者、接收者和时间，该留言会连同作者的昵称和好友码一起显示给拜访该空间的其他玩家。主人和作者可以隐藏该留言。\n\n昵称和留言中不能包含违禁词、链接、电子邮件地址或电话号码。请勿在其中填写真实姓名、联系方式或居住地。为防止不当使用，每次请求的类型和时间会被短暂记录（参见“保存期限”）。"
+   ],
+   [
+    "举报与屏蔽",
+    "拜访期间，您可以通过“举报 / 屏蔽”举报昵称、空间或其他问题，也可以在留言簿中逐条举报留言。举报时将保存举报者、被举报的玩家、理由、留言举报时的该条留言以及时间。被举报的玩家不会得知是谁举报的。当三位不同的玩家举报同一对象时，该留言或空间将被自动隐藏，昵称将被替换为“여행자”（旅人）加上代码中的 4 个字符。运营者会审核举报，删除不当内容或限制使用（参见使用条款）。\n\n屏蔽时将保存谁在何时屏蔽了谁，两位玩家将无法再看到彼此的空间和留言簿。您可以在“拜访”标签页中解除屏蔽。"
+   ],
+   [
+    "应用内购买（可选）",
+    "您可以用真实货币购买游戏金币包。即使不购买任何东西，也可以享受本游戏。付款由 Apple App Store 或 Google Play 处理，开发者不会收到银行卡号或其他支付方式信息。\n\n购买需要登录，账户编号将用作付款确认服务 RevenueCat 中的用户 ID。购买或恢复购买时，为确认付款真实有效，账户编号和付款信息（商品 ID、交易 ID、商店签发的购买凭证、价格和币种、时间、商店名称）将发送至 RevenueCat。RevenueCat 为运营其服务，还可能处理设备、操作系统和应用版本、IP 地址等技术信息。电子邮件和姓名不会发送至 RevenueCat。获得的金币和订单号保存在设备上，开发者的服务器不保存真实货币付款记录。\n\n使用目的：确认付款并发放金币、防止重复发放和虚假付款、处理退款和咨询。"
+   ],
+   [
+    "数据存储位置、受托方与跨境传输",
+    "- Supabase, Inc.：登录身份验证和在线记录存储，保存在首尔区域（大韩民国）。https://supabase.com/privacy\n- RevenueCat, Inc.（美国）：付款确认。https://www.revenuecat.com/privacy\n- Apple Inc. 和 Google LLC：根据各自的政策处理登录和付款。\n- Unity Technologies：游戏引擎可能会向 Unity 发送硬件统计信息（设备型号、操作系统、图形性能等技术信息）。这些信息不会与您的账户或昵称关联。https://unity.com/legal/game-player-and-app-user-privacy-policy\n\n所有传输均通过 HTTPS 加密。应用无法直接访问服务器的数据表，数据只通过固定的函数处理。Supabase 可能会出于运营和安全目的保留 IP 地址等请求日志，开发者不会将其用于运营服务以外的目的。\n\n跨境传输：进行真实货币购买或恢复购买时，为确认付款和处理退款，账户编号和上述付款信息将通过互联网加密传输至 RevenueCat, Inc.（美国），并在下述保存期限内保存。如果您不希望进行此传输，请勿进行真实货币购买；其他所有功能仍可照常使用。\n\n开发者不会出售您的信息，也不会为广告目的与第三方共享。"
+   ],
+   [
+    "保存期限",
+    "- 登录账户、玩家记录（昵称、好友码、安装 ID）、空间、留言簿、屏蔽、金币账目：保存至您删除账户为止\n- 拜访记录：30 天后自动删除\n- 请求记录（防止不当使用）：10 分钟后自动删除\n- 举报：保存至举报者或被举报的玩家删除账户为止（昵称举报在昵称被自动替换时删除）\n- 在拜访店铺中的购买记录：为避免对方玩家失去已收到的金币，删除账户后仍会保留，但会删除您的账户编号，无法再与您关联\n- 真实货币付款记录：由 RevenueCat 和各商店保存。对于 RevenueCat 中的记录，开发者会在韩国电子商务法规定的交易记录保存期限（5 年）届满后，或在您要求删除时，请求删除\n\n60 天内没有变化的空间将不再出现在推荐中，但在您删除账户之前不会被删除。如果在线服务终止，服务器上的所有记录都将被删除。"
+   ],
+   [
+    "删除账户和记录",
+    "您可以在游戏内立即删除全部内容：菜单 → “账户” → “删除账户”（或地区选择画面的“拜访”标签页 → “删除账户”）→ 确认。昵称、好友码和安装 ID，空间，您写下的和收到的留言，您发出的和收到的举报与屏蔽，拜访记录，金币账目，请求记录，以及登录账户（电子邮件等提供方信息、会话）将立即从服务器删除，并退出登录。此操作无法撤销。设备上的游戏进度和金币不会被删除，将在删除应用时清除。\n\n如果您已删除应用或无法在游戏内删除，请发送电子邮件至 mkideabox@gmail.com。详情：https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "我们不收集的信息",
+    "本游戏不显示广告，不使用广告标识符（IDFA、Android 广告 ID）。没有分析工具、崩溃报告工具，也不进行跨其他应用和网站的追踪。本游戏不访问位置、通讯录、照片、相机或麦克风。游戏内的时间和季节根据设备的时钟计算，而非根据位置。游戏运行期间不会向生成式 AI 服务发送任何数据。追加地区通过 Apple App Store 或 Google Play 下载。"
+   ],
+   [
+    "儿童",
+    "本游戏的内容适合所有年龄段，但账户功能（拜访、公开空间、留言簿和真实货币购买）并非面向未满 14 岁（或您所在国家规定的更高最低年龄）的儿童，我们不会有意收集其个人信息。本游戏不询问年龄或真实姓名。如果您认为提供了儿童的信息，父母或监护人可以发送电子邮件至 mkideabox@gmail.com 告知我们，我们将在核实后尽快删除。"
+   ],
+   [
+    "您的权利",
+    "您可以要求查阅、更正或删除服务器上您的信息，或要求停止处理。您可以在“拜访”标签页中修改昵称（首次修改后每天一次），随时关闭空间公开，并通过“删除账户”立即删除全部内容。其他请求请发送至 mkideabox@gmail.com，我们将在核实后 7 个工作日内回复。您还可以行使您居住地法律赋予的权利（例如在欧洲经济区和英国：数据可携带权、反对权以及向监管机构投诉的权利）。"
+   ],
+   [
+    "联系方式",
+    "开发者：mkideabox · 电子邮件：mkideabox@gmail.com · 网站：https://mkideabox.com"
+   ],
+   [
+    "变更",
+    "如果本政策发生变更，我们将连同新的生效日期一起发布在本页面，并在游戏内或商店页面上通知重要变更。"
+   ]
+  ]
+ },
+ "es": {
+  "name": "Español",
+  "title": "Política de privacidad",
+  "effective": "Fecha de entrada en vigor",
+  "sections": [
+   [
+    "Resumen",
+    "Slow Afternoon (el «Juego») se puede empezar y jugar en solitario sin iniciar sesión, y su progreso y sus monedas se guardan únicamente en su dispositivo. El Juego no tiene anuncios, no utiliza identificadores publicitarios y no incluye análisis, informes de fallos ni seguimiento a través de otras apps y sitios web.\n\nLa información solo sale de su dispositivo hacia el servidor del desarrollador o hacia otra empresa en dos casos que usted elige:\n- Si inicia sesión con Apple o Google para visitar los lugares de otros jugadores, abrir su propio lugar o usar los libros de visitas, los datos de su cuenta de inicio de sesión y sus registros en línea, como su apodo, la distribución de su lugar y las líneas de los libros de visitas, se guardan en el servidor del desarrollador (Supabase, región de Seúl, República de Corea).\n- Si compra un paquete de monedas con dinero real, el pago lo gestiona Apple App Store o Google Play, y su número de cuenta y los datos del pago se envían a RevenueCat (EE. UU.) para verificar la compra.\n\nPuede eliminar en cualquier momento sus registros del servidor y su cuenta de inicio de sesión con «Eliminar cuenta» en el Juego."
+   ],
+   [
+    "Información guardada en su dispositivo",
+    "Su progreso (monedas, regiones desbloqueadas, objetos y mejoras de la casa comprados, distribución de los muebles, registros de las tiendas, registros de cocina, lectura y pesca, y el aspecto de su personaje), la configuración de pantalla y sonido, un identificador de instalación aleatorio (un UUID creado en el dispositivo; no es un identificador publicitario ni del dispositivo), el último apodo que utilizó y si su lugar está abierto en cada región, así como los números de pedido de los pagos procesados, se guardan en el almacenamiento de la app en su dispositivo. Cuando inicia sesión, el token de actualización que mantiene su sesión iniciada, su número de cuenta y el nombre del proveedor de inicio de sesión se guardan en un almacenamiento cifrado (iOS Keychain o Android Keystore).\n\nEl desarrollador no puede recibir ni ver los datos guardados en su dispositivo. Al eliminar la app se eliminan todos ellos. El progreso y las monedas no se copian en el servidor, por lo que no se pueden recuperar si elimina la app o cambia de dispositivo."
+   ],
+   [
+    "Inicio de sesión (opcional)",
+    "El Juego solo le pide iniciar sesión la primera vez que abre la pestaña «Visitar» en la pantalla de selección de región y la primera vez que inicia una compra con dinero real. Si cancela, no se envía nada; los jugadores que no inician sesión no envían nada al servidor.\n\nCuando toca «Continuar con Apple» (iPhone y iPad) o «Continuar con Google», el token de inicio de sesión emitido por Apple o Google se envía al servicio de autenticación del servidor (Supabase Auth) para crear su cuenta. El servidor guarda:\n- un número de cuenta (UUID aleatorio)\n- el proveedor de inicio de sesión (Apple o Google) y el identificador de su cuenta en ese proveedor\n- su dirección de correo electrónico (si elige «Ocultar mi correo electrónico» con Apple, la dirección de reenvío que crea Apple)\n- si se incluyen en el token de inicio de sesión de Google, el nombre visible y la URL de la foto de perfil de su cuenta de Google\n- las horas de registro y del último inicio de sesión, y los datos de las sesiones (incluidos la dirección IP y la información del dispositivo y la app, por motivos de seguridad)\n\nEl Juego no utiliza su correo electrónico, su nombre ni su foto, y nunca se muestran a otros jugadores. Los demás jugadores solo ven su apodo y un código de amigo aleatorio. Finalidades: verificar su identidad, vincular sus registros en línea y sus compras a una sola cuenta y evitar abusos."
+   ],
+   [
+    "Visitas, apertura de su lugar y libros de visitas",
+    "Registro de jugador: cuando elige un apodo en la pestaña «Visitar», el servidor guarda el apodo (de 2 a 12 letras hangul o latinas y dígitos), un código de amigo de 8 caracteres generado por el servidor, su identificador de instalación aleatorio y las fechas de creación y modificación.\n\nApertura de su lugar (opcional, desactivada por defecto): cuando sube su lugar, el servidor guarda el exterior de la casa de esa región, los acabados de las habitaciones y si tiene segundo piso, los objetos que posee y las tiendas que ha construido, la distribución de los muebles y la configuración del aspecto de su personaje (sexo, estatura y complexión del personaje, números de color de piel, pelo y ojos, peinado y controles deslizantes del rostro). Cuando lo abre, otros jugadores pueden recorrer el lugar y ver su número de visitas junto con su apodo y su código de amigo. No se suben su saldo de monedas, su nombre real, su ubicación ni otros registros del juego.\n\nVisitas: cuando visita el lugar de alguien, se guarda un registro de la visita (visitante, anfitrión, región, hora). Cuando compra algo con monedas del juego en una tienda que está visitando, se guardan un registro de la compra (tienda, objeto, cantidad de monedas, hora) y un libro de monedas entre ambos jugadores, y el anfitrión recibe las monedas la próxima vez que se conecta. El anfitrión solo ve cuántas personas usaron su tienda en los últimos 30 minutos, no quiénes fueron.\n\nLibros de visitas: cuando deja una línea de hasta 80 caracteres en un lugar que ha visitado, se guardan el texto, el autor, el destinatario y la hora, y la línea se muestra a los demás jugadores que visitan ese lugar junto con el apodo y el código de amigo del autor. El anfitrión y el autor pueden ocultar la línea.\n\nLos apodos y las líneas de los libros de visitas no pueden contener palabras prohibidas, enlaces, direcciones de correo electrónico ni números de teléfono. No incluya en ellos su nombre real, sus datos de contacto ni el lugar donde vive. Para evitar abusos, se registran brevemente el tipo y la hora de cada solicitud (consulte «Plazos de conservación»)."
+   ],
+   [
+    "Denuncias y bloqueos",
+    "Durante una visita, puede denunciar un apodo, un lugar u otro problema desde «Denunciar / Bloquear», y denunciar cada línea del libro de visitas desde el propio libro. Una denuncia guarda al denunciante, al jugador denunciado, el motivo, la línea del libro de visitas en el caso de denuncias de líneas, y la hora. Al jugador denunciado no se le informa de quién lo denunció. Cuando tres jugadores distintos denuncian lo mismo, la línea o el lugar se ocultan automáticamente y el apodo se sustituye por «여행자» (Viajero) seguido de cuatro caracteres del código. El operador revisa las denuncias y elimina el contenido inapropiado o restringe el uso (consulte los Términos de uso).\n\nUn bloqueo guarda quién bloqueó a quién y cuándo, y los dos jugadores dejan de ver los lugares y los libros de visitas del otro. Puede desbloquear en la pestaña «Visitar»."
+   ],
+   [
+    "Compras dentro de la app (opcional)",
+    "Puede comprar paquetes de monedas del juego con dinero real. Puede disfrutar del Juego sin comprar nada. Los pagos los gestionan Apple App Store o Google Play; el desarrollador nunca recibe números de tarjeta ni otros datos del método de pago.\n\nLas compras requieren iniciar sesión, y su número de cuenta se utiliza como su ID de usuario en el servicio de verificación de pagos RevenueCat. Cuando compra o restaura compras, su número de cuenta y los datos del pago (ID del producto, ID de la transacción, el comprobante de compra emitido por la tienda, precio y moneda, hora, nombre de la tienda) se envían a RevenueCat para verificar que el pago es auténtico. RevenueCat también puede tratar información técnica, como el dispositivo, el sistema operativo, la versión de la app y la dirección IP, para prestar su servicio. Su correo electrónico y su nombre no se envían a RevenueCat. Las monedas recibidas y los números de pedido se guardan en su dispositivo; el servidor del desarrollador no guarda registros de pagos con dinero real.\n\nFinalidades: verificar los pagos y entregar las monedas, evitar entregas duplicadas y pagos falsos, y gestionar reembolsos y consultas."
+   ],
+   [
+    "Lugar de almacenamiento, encargados del tratamiento y transferencias internacionales",
+    "- Supabase, Inc.: autenticación del inicio de sesión y almacenamiento de los registros en línea, guardados en la región de Seúl (República de Corea). https://supabase.com/privacy\n- RevenueCat, Inc. (EE. UU.): verificación de pagos. https://www.revenuecat.com/privacy\n- Apple Inc. y Google LLC: gestionan el inicio de sesión y los pagos conforme a sus propias políticas.\n- Unity Technologies: el motor del juego puede enviar a Unity estadísticas de hardware (información técnica como el modelo del dispositivo, el sistema operativo y las capacidades gráficas). Esta información no se vincula a su cuenta ni a su apodo. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nTodas las transferencias se cifran con HTTPS. La app no puede acceder directamente a las tablas del servidor; los datos solo se tratan mediante funciones fijas. Supabase puede conservar registros de solicitudes, como direcciones IP, para el funcionamiento y la seguridad, y el desarrollador no los utiliza para nada más que prestar el servicio.\n\nTransferencia internacional: cuando realiza o restaura una compra con dinero real, su número de cuenta y los datos del pago indicados arriba se transfieren, cifrados a través de internet, a RevenueCat, Inc. (EE. UU.) para verificar los pagos y gestionar los reembolsos, y se conservan durante el plazo indicado más abajo. Si no desea esta transferencia, no realice compras con dinero real; todas las demás funciones siguen disponibles.\n\nEl desarrollador no vende su información ni la comparte con terceros con fines publicitarios."
+   ],
+   [
+    "Plazos de conservación",
+    "- Cuenta de inicio de sesión, registro de jugador (apodo, código de amigo, identificador de instalación), lugares, libros de visitas, bloqueos y libro de monedas: hasta que elimine su cuenta\n- Registros de visitas: se eliminan automáticamente a los 30 días\n- Registros de solicitudes (prevención de abusos): se eliminan automáticamente a los 10 minutos\n- Denuncias: hasta que el denunciante o el jugador denunciado eliminen su cuenta (las denuncias de apodos se eliminan cuando el apodo se sustituye automáticamente)\n- Registros de compras en tiendas visitadas: para que el otro jugador no pierda las monedas que recibió, se conservan después de que elimine su cuenta, pero sin su número de cuenta, por lo que ya no se pueden vincular a usted\n- Registros de pagos con dinero real: los conservan RevenueCat y las tiendas. Para los registros en RevenueCat, el desarrollador solicita su eliminación una vez transcurrido el plazo de conservación de registros de transacciones exigido por la ley coreana de comercio electrónico (5 años) o cuando usted solicite su eliminación\n\nLos lugares que no cambian durante 60 días dejan de aparecer en las recomendaciones, pero no se eliminan hasta que elimine su cuenta. Si el servicio en línea finaliza, se eliminarán todos los registros del servidor."
+   ],
+   [
+    "Eliminación de su cuenta y sus registros",
+    "Puede eliminarlo todo directamente en el Juego: «Menú» → «Cuenta» → «Eliminar cuenta» (o la pestaña «Visitar» de la pantalla de selección de región → «Eliminar cuenta») → confirmar. Su apodo, código de amigo e identificador de instalación, sus lugares, las líneas de los libros de visitas que escribió o recibió, las denuncias y los bloqueos que hizo o recibió, los registros de visitas, el libro de monedas, los registros de solicitudes y su cuenta de inicio de sesión (correo electrónico y otros datos del proveedor, sesiones) se eliminan del servidor de inmediato y se cierra su sesión. Esta acción no se puede deshacer. El progreso y las monedas de su dispositivo no se eliminan; se eliminan al eliminar la app.\n\nSi ya eliminó la app o no puede eliminar la cuenta en el Juego, escriba a mkideabox@gmail.com. Más información: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Información que no recopilamos",
+    "El Juego no muestra anuncios ni utiliza identificadores publicitarios (IDFA, ID de publicidad de Android). No incluye análisis, informes de fallos ni seguimiento a través de otras apps y sitios web. No accede a su ubicación, contactos, fotos, cámara ni micrófono. El reloj y las estaciones del juego se calculan a partir del reloj de su dispositivo, no de su ubicación. No se envía ningún dato a servicios de IA generativa mientras se ejecuta el Juego. Las regiones adicionales se descargan a través de Apple App Store o Google Play."
+   ],
+   [
+    "Menores",
+    "El contenido del Juego es apto para todas las edades, pero las funciones de cuenta (visitas, apertura de su lugar, libros de visitas y compras con dinero real) no están dirigidas a menores de 14 años (o de la edad mínima superior que establezca su país), y no recopilamos a sabiendas su información personal. El Juego no pide la edad ni el nombre real. Si cree que se ha facilitado información de un menor, su padre, madre o tutor puede comunicárnoslo en mkideabox@gmail.com y la eliminaremos sin demora tras comprobarlo."
+   ],
+   [
+    "Sus derechos",
+    "Puede solicitar el acceso, la rectificación o la eliminación de su información en el servidor, o la interrupción de su tratamiento. Puede cambiar su apodo en la pestaña «Visitar» (una vez al día después del primer cambio), desactivar su lugar abierto en cualquier momento y eliminarlo todo de inmediato con «Eliminar cuenta». Envíe cualquier otra solicitud a mkideabox@gmail.com; responderemos en un plazo de 7 días hábiles tras comprobarla. También puede ejercer los derechos que le reconozca la legislación de su lugar de residencia (por ejemplo, en el EEE o el Reino Unido: portabilidad, oposición y reclamación ante una autoridad de control)."
+   ],
+   [
+    "Contacto",
+    "Desarrollador: mkideabox · Correo electrónico: mkideabox@gmail.com · Sitio web: https://mkideabox.com"
+   ],
+   [
+    "Cambios",
+    "Si esta política cambia, la publicaremos en esta página con una nueva fecha de entrada en vigor y anunciaremos los cambios importantes en el Juego o en la página de la tienda."
+   ]
+  ]
+ },
+ "fr": {
+  "name": "Français",
+  "title": "Politique de confidentialité",
+  "effective": "Date d'entrée en vigueur",
+  "sections": [
+   [
+    "Résumé",
+    "Slow Afternoon (le « Jeu ») peut être lancé et joué seul sans connexion, et votre progression et vos pièces sont enregistrées uniquement sur votre appareil. Le Jeu ne contient aucune publicité, n'utilise aucun identifiant publicitaire et ne comporte ni outil d'analyse, ni rapport de plantage, ni suivi à travers d'autres applications et sites web.\n\nDes informations ne quittent votre appareil vers le serveur du développeur ou une autre société que dans deux cas, que vous choisissez vous-même :\n- Si vous vous connectez avec Apple ou Google pour visiter les lieux d'autres joueurs, ouvrir votre propre lieu ou utiliser les livres d'or, les informations de votre compte de connexion et vos données en ligne, comme votre pseudo, l'agencement de votre lieu et les messages des livres d'or, sont enregistrées sur le serveur du développeur (Supabase, région de Séoul, République de Corée).\n- Si vous achetez un pack de pièces avec de l'argent réel, le paiement est traité par l'Apple App Store ou Google Play, et votre numéro de compte ainsi que les informations de paiement sont envoyés à RevenueCat (États-Unis) pour vérifier l'achat.\n\nVous pouvez supprimer à tout moment vos données sur le serveur et votre compte de connexion avec « Supprimer le compte » dans le Jeu."
+   ],
+   [
+    "Informations enregistrées sur votre appareil",
+    "Votre progression (pièces, régions débloquées, objets et améliorations de maison achetés, agencement des meubles, historique des boutiques, historique de cuisine, de lecture et de pêche, apparence de votre personnage), vos réglages d'affichage et de son, un identifiant d'installation aléatoire (un UUID créé sur l'appareil ; ce n'est ni un identifiant publicitaire ni un identifiant d'appareil), le dernier pseudo que vous avez utilisé et l'ouverture ou non de votre lieu dans chaque région, ainsi que les numéros de commande des paiements traités, sont enregistrés dans le stockage de l'application sur votre appareil. Lorsque vous vous connectez, le jeton d'actualisation qui maintient votre connexion, votre numéro de compte et le nom du fournisseur de connexion sont conservés dans un stockage chiffré (trousseau iOS ou Android Keystore).\n\nLe développeur ne peut ni recevoir ni consulter les données enregistrées sur votre appareil. Supprimer l'application les supprime toutes. La progression et les pièces ne sont pas sauvegardées sur le serveur ; elles ne peuvent donc pas être restaurées si vous supprimez l'application ou changez d'appareil."
+   ],
+   [
+    "Connexion au compte (facultative)",
+    "Le Jeu ne vous demande de vous connecter que la première fois que vous ouvrez l'onglet « Visiter » sur l'écran de sélection de la région et la première fois que vous lancez un achat avec de l'argent réel. Si vous annulez, rien n'est envoyé ; les joueurs qui ne se connectent pas n'envoient rien au serveur.\n\nLorsque vous touchez « Continuer avec Apple » (iPhone et iPad) ou « Continuer avec Google », le jeton de connexion émis par Apple ou Google est envoyé au service d'authentification du serveur (Supabase Auth) pour créer votre compte. Le serveur enregistre :\n- un numéro de compte (UUID aléatoire)\n- le fournisseur de connexion (Apple ou Google) et l'identifiant de votre compte chez ce fournisseur\n- votre adresse e-mail (si vous choisissez « Masquer mon adresse e-mail » avec Apple, l'adresse relais créée par Apple)\n- s'ils figurent dans le jeton de connexion Google, le nom affiché et l'URL de la photo de profil de votre compte Google\n- les dates d'inscription et de dernière connexion ainsi que les informations de session (y compris l'adresse IP et les informations sur l'appareil et l'application, à des fins de sécurité)\n\nLe Jeu n'utilise ni votre adresse e-mail, ni votre nom, ni votre photo, et ceux-ci ne sont jamais montrés aux autres joueurs. Les autres joueurs ne voient que votre pseudo et un code ami aléatoire. Finalités : vérifier votre identité, rattacher vos données en ligne et vos achats à un seul compte, et prévenir les abus."
+   ],
+   [
+    "Visites, ouverture de votre lieu et livres d'or",
+    "Fiche joueur : lorsque vous choisissez un pseudo dans l'onglet « Visiter », le serveur enregistre le pseudo (2 à 12 lettres hangeul ou latines et chiffres), un code ami de 8 caractères généré par le serveur, votre identifiant d'installation aléatoire, ainsi que ses dates de création et de modification.\n\nOuverture de votre lieu (facultative, désactivée par défaut) : lorsque vous mettez en ligne votre lieu, le serveur enregistre l'extérieur de la maison de cette région, les finitions des pièces et la présence éventuelle d'un étage, les objets que vous possédez et les boutiques que vous avez construites, l'agencement de vos meubles et les réglages d'apparence de votre personnage (genre, taille et corpulence du personnage, numéros de couleur de peau, de cheveux et d'yeux, coiffure et curseurs du visage). Lorsque vous l'ouvrez, les autres joueurs peuvent se promener dans le lieu et voir son nombre de visites, ainsi que votre pseudo et votre code ami. Votre solde de pièces, votre vrai nom, votre position et vos autres données de jeu ne sont pas mis en ligne.\n\nVisites : lorsque vous visitez le lieu de quelqu'un, un enregistrement de visite (visiteur, hôte, région, heure) est conservé. Lorsque vous achetez quelque chose avec des pièces du jeu dans une boutique que vous visitez, un enregistrement d'achat (boutique, objet, montant en pièces, heure) et un registre de pièces entre les deux joueurs sont conservés, et l'hôte reçoit les pièces à sa prochaine connexion. L'hôte voit seulement combien de personnes ont utilisé sa boutique au cours des 30 dernières minutes, et non qui elles étaient.\n\nLivres d'or : lorsque vous laissez un message de 80 caractères maximum dans un lieu que vous avez visité, le texte, l'auteur, le destinataire et l'heure sont enregistrés, et le message est affiché aux autres joueurs qui visitent ce lieu avec le pseudo et le code ami de l'auteur. L'hôte et l'auteur peuvent masquer le message.\n\nLes pseudos et les messages des livres d'or ne peuvent contenir ni mots interdits, ni liens, ni adresses e-mail, ni numéros de téléphone. N'y indiquez pas votre vrai nom, vos coordonnées ni votre lieu de résidence. Pour prévenir les abus, le type et l'heure de chaque requête sont brièvement enregistrés (voir « Durée de conservation »)."
+   ],
+   [
+    "Signalements et blocages",
+    "Pendant une visite, vous pouvez signaler un pseudo, un lieu ou un autre problème depuis « Signaler / Bloquer », et signaler chaque message depuis le livre d'or. Un signalement enregistre l'auteur du signalement, le joueur signalé, le motif, le message du livre d'or s'il s'agit d'un signalement de message, ainsi que l'heure. Le joueur signalé n'est pas informé de l'identité de l'auteur du signalement. Lorsque trois joueurs différents signalent la même chose, le message ou le lieu est automatiquement masqué et le pseudo est remplacé par « 여행자 » (Voyageur) suivi de quatre caractères du code. L'exploitant examine les signalements et supprime les contenus inappropriés ou restreint l'utilisation (voir les Conditions d'utilisation).\n\nUn blocage enregistre qui a bloqué qui et quand, et les deux joueurs ne voient plus les lieux ni les livres d'or l'un de l'autre. Vous pouvez débloquer dans l'onglet « Visiter »."
+   ],
+   [
+    "Achats intégrés (facultatifs)",
+    "Vous pouvez acheter des packs de pièces du jeu avec de l'argent réel. Vous pouvez profiter du Jeu sans rien acheter. Les paiements sont traités par l'Apple App Store ou Google Play ; le développeur ne reçoit jamais de numéros de carte ni d'autres informations sur le moyen de paiement.\n\nLes achats nécessitent une connexion, et votre numéro de compte sert d'identifiant utilisateur auprès du service de vérification des paiements RevenueCat. Lorsque vous effectuez ou restaurez des achats, votre numéro de compte et les informations de paiement (identifiant du produit, identifiant de transaction, preuve d'achat émise par la boutique, prix et devise, heure, nom de la boutique) sont envoyés à RevenueCat pour vérifier que le paiement est authentique. RevenueCat peut également traiter des informations techniques telles que l'appareil, le système d'exploitation, la version de l'application et l'adresse IP pour assurer son service. Votre adresse e-mail et votre nom ne sont pas envoyés à RevenueCat. Les pièces reçues et les numéros de commande sont enregistrés sur votre appareil ; le serveur du développeur ne conserve aucun enregistrement des paiements en argent réel.\n\nFinalités : vérifier les paiements et livrer les pièces, empêcher les livraisons en double et les faux paiements, et traiter les remboursements et les demandes."
+   ],
+   [
+    "Lieu de stockage, sous-traitants et transferts internationaux",
+    "- Supabase, Inc. : authentification de la connexion et stockage des données en ligne, hébergés dans la région de Séoul (République de Corée). https://supabase.com/privacy\n- RevenueCat, Inc. (États-Unis) : vérification des paiements. https://www.revenuecat.com/privacy\n- Apple Inc. et Google LLC : traitent la connexion et les paiements selon leurs propres politiques.\n- Unity Technologies : le moteur de jeu peut envoyer à Unity des statistiques matérielles (informations techniques telles que le modèle de l'appareil, le système d'exploitation et les capacités graphiques). Ces informations ne sont pas associées à votre compte ni à votre pseudo. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nTous les transferts sont chiffrés en HTTPS. L'application ne peut pas accéder directement aux tables du serveur ; les données ne sont traitées que par des fonctions prédéfinies. Supabase peut conserver des journaux de requêtes, comme les adresses IP, pour le fonctionnement et la sécurité, et le développeur ne les utilise à aucune autre fin que l'exploitation du service.\n\nTransfert international : lorsque vous effectuez ou restaurez un achat en argent réel, votre numéro de compte et les informations de paiement ci-dessus sont transférés, chiffrés via Internet, à RevenueCat, Inc. (États-Unis) pour vérifier les paiements et traiter les remboursements, et conservés pendant la durée indiquée ci-dessous. Si vous ne souhaitez pas ce transfert, n'effectuez pas d'achats en argent réel ; toutes les autres fonctionnalités restent disponibles.\n\nLe développeur ne vend pas vos informations et ne les partage pas avec des tiers à des fins publicitaires."
+   ],
+   [
+    "Durée de conservation",
+    "- Compte de connexion, fiche joueur (pseudo, code ami, identifiant d'installation), lieux, livres d'or, blocages et registre de pièces : jusqu'à la suppression de votre compte\n- Enregistrements de visites : supprimés automatiquement après 30 jours\n- Enregistrements de requêtes (prévention des abus) : supprimés automatiquement après 10 minutes\n- Signalements : jusqu'à ce que l'auteur du signalement ou le joueur signalé supprime son compte (les signalements de pseudo sont supprimés lorsque le pseudo est remplacé automatiquement)\n- Enregistrements d'achats dans les boutiques visitées : afin que l'autre joueur ne perde pas les pièces reçues, ils sont conservés après la suppression de votre compte, mais sans votre numéro de compte, de sorte qu'ils ne peuvent plus vous être associés\n- Enregistrements des paiements en argent réel : conservés par RevenueCat et les boutiques. Pour les enregistrements détenus par RevenueCat, le développeur en demande la suppression à l'issue de la durée de conservation des enregistrements de transactions prévue par la loi coréenne sur le commerce électronique (5 ans) ou lorsque vous en demandez la suppression\n\nLes lieux qui n'ont pas changé depuis 60 jours n'apparaissent plus dans les recommandations, mais ne sont pas supprimés tant que vous ne supprimez pas votre compte. Si le service en ligne prend fin, toutes les données du serveur seront supprimées."
+   ],
+   [
+    "Suppression de votre compte et de vos données",
+    "Vous pouvez tout supprimer directement dans le Jeu : « Menu » → « Compte » → « Supprimer le compte » (ou l'onglet « Visiter » sur l'écran de sélection de la région → « Supprimer le compte ») → confirmer. Votre pseudo, votre code ami et votre identifiant d'installation, vos lieux, les messages de livre d'or que vous avez écrits ou reçus, les signalements et blocages que vous avez effectués ou reçus, les enregistrements de visites, le registre de pièces, les enregistrements de requêtes et votre compte de connexion (adresse e-mail et autres informations du fournisseur, sessions) sont immédiatement supprimés du serveur et vous êtes déconnecté. Cette action est irréversible. La progression et les pièces présentes sur votre appareil ne sont pas supprimées ; elles le sont lorsque vous supprimez l'application.\n\nSi vous avez déjà supprimé l'application ou ne pouvez pas effectuer la suppression dans le Jeu, écrivez à mkideabox@gmail.com. Détails : https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Informations que nous ne collectons pas",
+    "Le Jeu n'affiche aucune publicité et n'utilise aucun identifiant publicitaire (IDFA, identifiant publicitaire Android). Il ne comporte ni outil d'analyse, ni rapport de plantage, ni suivi à travers d'autres applications et sites web. Il n'accède ni à votre position, ni à vos contacts, ni à vos photos, ni à votre appareil photo, ni à votre micro. L'heure et les saisons du jeu sont calculées à partir de l'horloge de votre appareil, et non de votre position. Aucune donnée n'est envoyée à des services d'IA générative pendant l'exécution du Jeu. Les régions supplémentaires sont téléchargées via l'Apple App Store ou Google Play."
+   ],
+   [
+    "Enfants",
+    "Le contenu du Jeu convient à tous les âges, mais les fonctionnalités liées au compte (visites, ouverture de votre lieu, livres d'or et achats en argent réel) ne s'adressent pas aux enfants de moins de 14 ans (ou de l'âge minimum plus élevé applicable dans votre pays), et nous ne collectons pas sciemment leurs informations personnelles. Le Jeu ne demande ni l'âge ni le vrai nom. Si vous pensez que des informations concernant un enfant ont été fournies, un parent ou tuteur peut nous en informer à mkideabox@gmail.com et nous les supprimerons rapidement après vérification."
+   ],
+   [
+    "Vos droits",
+    "Vous pouvez demander l'accès à vos informations sur le serveur, leur rectification ou leur suppression, ou l'arrêt de leur traitement. Vous pouvez changer de pseudo dans l'onglet « Visiter » (une fois par jour après le premier changement), fermer votre lieu ouvert à tout moment et tout supprimer immédiatement avec « Supprimer le compte ». Envoyez toute autre demande à mkideabox@gmail.com ; nous répondrons dans un délai de 7 jours ouvrés après vérification. Vous pouvez également exercer les droits que vous confère la loi de votre lieu de résidence (par exemple dans l'EEE ou au Royaume-Uni : portabilité, opposition et réclamation auprès d'une autorité de contrôle)."
+   ],
+   [
+    "Contact",
+    "Développeur : mkideabox · E-mail : mkideabox@gmail.com · Site web : https://mkideabox.com"
+   ],
+   [
+    "Modifications",
+    "Si cette politique est modifiée, nous la publierons sur cette page avec une nouvelle date d'entrée en vigueur et annoncerons les changements importants dans le Jeu ou sur la page de la boutique."
+   ]
+  ]
+ },
+ "de": {
+  "name": "Deutsch",
+  "title": "Datenschutzerklärung",
+  "effective": "Gültig ab",
+  "sections": [
+   [
+    "Zusammenfassung",
+    "Slow Afternoon (das „Spiel“) kann ohne Anmeldung gestartet und allein gespielt werden; Ihr Spielfortschritt und Ihre Münzen werden nur auf Ihrem Gerät gespeichert. Das Spiel enthält keine Werbung, verwendet keine Werbe-IDs und nutzt weder Analysedienste noch Absturzberichte noch Tracking über andere Apps und Websites hinweg.\n\nInformationen verlassen Ihr Gerät in Richtung des Servers des Entwicklers oder eines anderen Unternehmens nur in zwei Fällen, für die Sie sich selbst entscheiden:\n- Wenn Sie sich mit Apple oder Google anmelden, um die Orte anderer Spieler zu besuchen, Ihren eigenen Ort zu öffnen oder Gästebücher zu nutzen, werden Ihre Anmeldekontodaten und Online-Daten wie Ihr Spitzname, die Gestaltung Ihres Ortes und Gästebucheinträge auf dem Server des Entwicklers gespeichert (Supabase, Region Seoul, Republik Korea).\n- Wenn Sie ein Münzpaket mit echtem Geld kaufen, wird die Zahlung über den Apple App Store oder Google Play abgewickelt, und Ihre Kontonummer sowie die Zahlungsdetails werden zur Überprüfung des Kaufs an RevenueCat (USA) übermittelt.\n\nSie können Ihre Serverdaten und Ihr Anmeldekonto jederzeit über „Konto löschen“ im Spiel löschen."
+   ],
+   [
+    "Auf Ihrem Gerät gespeicherte Informationen",
+    "Ihr Spielfortschritt (Münzen, freigeschaltete Regionen, gekaufte Gegenstände und Hausausbauten, Möbelanordnung, Ladenaufzeichnungen, Aufzeichnungen zu Kochen, Lesen und Angeln, das Aussehen Ihrer Spielfigur), Anzeige- und Toneinstellungen, eine zufällige Installations-ID (eine auf dem Gerät erzeugte UUID; keine Werbe- oder Geräte-ID), der zuletzt verwendete Spitzname und ob Ihr Ort in der jeweiligen Region geöffnet ist sowie die Bestellnummern verarbeiteter Zahlungen werden im App-Speicher auf Ihrem Gerät abgelegt. Wenn Sie sich anmelden, werden das Aktualisierungstoken, das Sie angemeldet hält, Ihre Kontonummer und der Name des Anmeldeanbieters in verschlüsseltem Speicher aufbewahrt (iOS-Schlüsselbund oder Android Keystore).\n\nDer Entwickler kann auf Ihrem Gerät gespeicherte Daten weder empfangen noch einsehen. Wenn Sie die App löschen, werden all diese Daten gelöscht. Spielfortschritt und Münzen werden nicht auf dem Server gesichert und können daher nicht wiederhergestellt werden, wenn Sie die App löschen oder das Gerät wechseln."
+   ],
+   [
+    "Kontoanmeldung (optional)",
+    "Das Spiel fordert Sie nur dann zur Anmeldung auf, wenn Sie den Tab „Besuchen“ auf dem Regionsauswahlbildschirm zum ersten Mal öffnen und wenn Sie zum ersten Mal einen Kauf mit echtem Geld starten. Wenn Sie abbrechen, wird nichts übermittelt; Spieler, die sich nicht anmelden, übermitteln nichts an den Server.\n\nWenn Sie auf „Mit Apple fortfahren“ (iPhone und iPad) oder „Mit Google fortfahren“ tippen, wird das von Apple oder Google ausgestellte Anmeldetoken an den Authentifizierungsdienst des Servers (Supabase Auth) gesendet, um Ihr Konto zu erstellen. Der Server speichert:\n- eine Kontonummer (zufällige UUID)\n- den Anmeldeanbieter (Apple oder Google) und Ihre Kontokennung bei diesem Anbieter\n- Ihre E-Mail-Adresse (wenn Sie bei Apple „E-Mail-Adresse verbergen“ wählen, die von Apple erstellte Weiterleitungsadresse)\n- sofern im Google-Anmeldetoken enthalten, den Anzeigenamen und die URL des Profilbilds Ihres Google-Kontos\n- Zeitpunkte der Registrierung und der letzten Anmeldung sowie Details zur Anmeldesitzung (einschließlich IP-Adresse und Geräte-/App-Informationen, aus Sicherheitsgründen)\n\nDas Spiel verwendet Ihre E-Mail-Adresse, Ihren Namen und Ihr Bild nicht, und sie werden anderen Spielern niemals angezeigt. Andere Spieler sehen nur Ihren Spitznamen und einen zufälligen Freundescode. Zwecke: Überprüfung Ihrer Identität, Verknüpfung Ihrer Online-Daten und Käufe mit einem Konto sowie Verhinderung von Missbrauch."
+   ],
+   [
+    "Besuche, Öffnen Ihres Ortes und Gästebücher",
+    "Spielerdatensatz: Wenn Sie im Tab „Besuchen“ einen Spitznamen wählen, speichert der Server den Spitznamen (2–12 Hangul- oder lateinische Buchstaben und Ziffern), einen vom Server erzeugten 8-stelligen Freundescode, Ihre zufällige Installations-ID sowie den Zeitpunkt der Erstellung und Änderung.\n\nÖffnen Ihres Ortes (optional, standardmäßig aus): Wenn Sie Ihren Ort hochladen, speichert der Server für die betreffende Region das Hausäußere, die Raumausstattung und ob es ein Obergeschoss gibt, die Gegenstände in Ihrem Besitz und die von Ihnen errichteten Läden, Ihre Möbelanordnung sowie die Einstellungen zum Aussehen Ihrer Spielfigur (Geschlecht, Größe und Statur der Figur, Nummern für Haut-, Haar- und Augenfarbe, Frisur und Gesichtsregler). Wenn Sie ihn öffnen, können andere Spieler sich an dem Ort umsehen und die Anzahl der Besuche zusammen mit Ihrem Spitznamen und Freundescode sehen. Ihr Münzguthaben, Ihr echter Name, Ihr Standort und andere Spieldaten werden nicht hochgeladen.\n\nBesuche: Wenn Sie den Ort eines anderen Spielers besuchen, wird ein Besuchsdatensatz (Besucher, Gastgeber, Region, Zeitpunkt) gespeichert. Wenn Sie in einem besuchten Laden etwas mit Spielmünzen kaufen, werden ein Kaufdatensatz (Laden, Gegenstand, Münzbetrag, Zeitpunkt) und ein Münzbuch zwischen den beiden Spielern gespeichert, und der Gastgeber erhält die Münzen bei seiner nächsten Verbindung. Der Gastgeber sieht nur, wie viele Personen seinen Laden in den letzten 30 Minuten genutzt haben, nicht aber, wer sie waren.\n\nGästebücher: Wenn Sie an einem besuchten Ort einen Eintrag mit bis zu 80 Zeichen hinterlassen, werden der Text, der Verfasser, der Empfänger und der Zeitpunkt gespeichert, und der Eintrag wird anderen Spielern, die diesen Ort besuchen, mit dem Spitznamen und Freundescode des Verfassers angezeigt. Gastgeber und Verfasser können den Eintrag ausblenden.\n\nSpitznamen und Gästebucheinträge dürfen keine verbotenen Wörter, Links, E-Mail-Adressen oder Telefonnummern enthalten. Geben Sie darin weder Ihren echten Namen noch Kontaktdaten oder Ihren Wohnort an. Um Missbrauch zu verhindern, werden Art und Zeitpunkt jeder Anfrage kurzzeitig aufgezeichnet (siehe „Speicherdauer“)."
+   ],
+   [
+    "Melden und Blockieren",
+    "Während eines Besuchs können Sie über „Melden / Blockieren“ einen Spitznamen, einen Ort oder ein anderes Problem melden und im Gästebuch jeden einzelnen Eintrag melden. Bei einer Meldung werden der meldende Spieler, der gemeldete Spieler, der Grund, bei Eintragsmeldungen der betreffende Gästebucheintrag sowie der Zeitpunkt gespeichert. Dem gemeldeten Spieler wird nicht mitgeteilt, wer ihn gemeldet hat. Wenn drei verschiedene Spieler dasselbe melden, wird der Eintrag oder Ort automatisch ausgeblendet und der Spitzname durch „여행자“ (Reisender) plus vier Zeichen des Codes ersetzt. Der Betreiber prüft Meldungen und entfernt unangemessene Inhalte oder schränkt die Nutzung ein (siehe Nutzungsbedingungen).\n\nBeim Blockieren wird gespeichert, wer wen wann blockiert hat, und die beiden Spieler sehen die Orte und Gästebücher des jeweils anderen nicht mehr. Sie können die Blockierung im Tab „Besuchen“ aufheben."
+   ],
+   [
+    "In-App-Käufe (optional)",
+    "Sie können Spielmünzpakete mit echtem Geld kaufen. Sie können das Spiel genießen, ohne etwas zu kaufen. Zahlungen werden über den Apple App Store oder Google Play abgewickelt; der Entwickler erhält niemals Kartennummern oder andere Angaben zu Zahlungsmitteln.\n\nFür Käufe ist eine Anmeldung erforderlich, und Ihre Kontonummer wird beim Zahlungsprüfungsdienst RevenueCat als Ihre Nutzer-ID verwendet. Wenn Sie Käufe tätigen oder wiederherstellen, werden Ihre Kontonummer und die Zahlungsdetails (Produkt-ID, Transaktions-ID, der vom Store ausgestellte Kaufnachweis, Preis und Währung, Zeitpunkt, Name des Stores) an RevenueCat gesendet, um die Echtheit der Zahlung zu überprüfen. RevenueCat kann zum Betrieb seines Dienstes auch technische Informationen wie Gerät, Betriebssystem und App-Version sowie die IP-Adresse verarbeiten. Ihre E-Mail-Adresse und Ihr Name werden nicht an RevenueCat gesendet. Erhaltene Münzen und Bestellnummern werden auf Ihrem Gerät gespeichert; der Server des Entwicklers speichert keine Daten zu Zahlungen mit echtem Geld.\n\nZwecke: Überprüfung von Zahlungen und Gutschrift von Münzen, Verhinderung doppelter Gutschriften und gefälschter Zahlungen sowie Bearbeitung von Erstattungen und Anfragen."
+   ],
+   [
+    "Speicherort der Daten, Auftragsverarbeiter und internationale Übermittlungen",
+    "- Supabase, Inc.: Anmeldeauthentifizierung und Speicherung der Online-Daten, gespeichert in der Region Seoul (Republik Korea). https://supabase.com/privacy\n- RevenueCat, Inc. (USA): Zahlungsprüfung. https://www.revenuecat.com/privacy\n- Apple Inc. und Google LLC: wickeln Anmeldung und Zahlungen gemäß ihren eigenen Richtlinien ab.\n- Unity Technologies: Die Spiel-Engine kann Hardwarestatistiken (technische Informationen wie Gerätemodell, Betriebssystem und Grafikfähigkeiten) an Unity senden. Diese sind nicht mit Ihrem Konto oder Spitznamen verknüpft. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nAlle Übertragungen sind per HTTPS verschlüsselt. Die App kann nicht direkt auf die Tabellen des Servers zugreifen; Daten werden ausschließlich über festgelegte Funktionen verarbeitet. Supabase kann für Betrieb und Sicherheit Anfrageprotokolle wie IP-Adressen speichern, und der Entwickler verwendet diese ausschließlich für den Betrieb des Dienstes.\n\nInternationale Übermittlung: Wenn Sie einen Kauf mit echtem Geld tätigen oder wiederherstellen, werden Ihre Kontonummer und die oben genannten Zahlungsdetails verschlüsselt über das Internet an RevenueCat, Inc. (USA) übermittelt, um Zahlungen zu überprüfen und Erstattungen zu bearbeiten, und für die unten genannte Speicherdauer aufbewahrt. Wenn Sie diese Übermittlung nicht wünschen, tätigen Sie keine Käufe mit echtem Geld; alle anderen Funktionen bleiben verfügbar.\n\nDer Entwickler verkauft Ihre Informationen nicht und gibt sie nicht zu Werbezwecken an Dritte weiter."
+   ],
+   [
+    "Speicherdauer",
+    "- Anmeldekonto, Spielerdatensatz (Spitzname, Freundescode, Installations-ID), Orte, Gästebücher, Blockierungen und Münzbuch: bis Sie Ihr Konto löschen\n- Besuchsdatensätze: werden nach 30 Tagen automatisch gelöscht\n- Anfragedatensätze (Missbrauchsverhinderung): werden nach 10 Minuten automatisch gelöscht\n- Meldungen: bis der meldende oder der gemeldete Spieler sein Konto löscht (Meldungen zu Spitznamen werden gelöscht, wenn der Spitzname automatisch ersetzt wird)\n- Kaufdatensätze aus besuchten Läden: Damit der andere Spieler die erhaltenen Münzen nicht verliert, bleiben sie nach der Löschung Ihres Kontos erhalten, jedoch ohne Ihre Kontonummer, sodass sie Ihnen nicht mehr zugeordnet werden können\n- Daten zu Zahlungen mit echtem Geld: werden von RevenueCat und den Stores aufbewahrt. Für Daten bei RevenueCat beantragt der Entwickler die Löschung nach Ablauf der Aufbewahrungsfrist für Transaktionsdaten nach koreanischem E-Commerce-Recht (5 Jahre) oder wenn Sie die Löschung verlangen\n\nOrte, die sich 60 Tage lang nicht verändert haben, erscheinen nicht mehr in den Empfehlungen, werden aber erst gelöscht, wenn Sie Ihr Konto löschen. Wird der Online-Dienst eingestellt, werden alle Serverdaten gelöscht."
+   ],
+   [
+    "Löschen Ihres Kontos und Ihrer Daten",
+    "Sie können alles direkt im Spiel löschen: Menü → Konto → „Konto löschen“ (oder Tab „Besuchen“ auf dem Regionsauswahlbildschirm → „Konto löschen“) → bestätigen. Ihr Spitzname, Freundescode und Ihre Installations-ID, Ihre Orte, von Ihnen verfasste oder erhaltene Gästebucheinträge, von Ihnen erstellte oder Sie betreffende Meldungen und Blockierungen, Besuchsdatensätze, das Münzbuch, Anfragedatensätze und Ihr Anmeldekonto (E-Mail-Adresse und andere Anbieterdaten, Sitzungen) werden sofort vom Server gelöscht, und Sie werden abgemeldet. Dies kann nicht rückgängig gemacht werden. Spielfortschritt und Münzen auf Ihrem Gerät werden nicht gelöscht; sie werden gelöscht, wenn Sie die App löschen.\n\nWenn Sie die App bereits gelöscht haben oder die Löschung im Spiel nicht möglich ist, schreiben Sie eine E-Mail an mkideabox@gmail.com. Einzelheiten: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Informationen, die wir nicht erheben",
+    "Das Spiel zeigt keine Werbung und verwendet keine Werbe-IDs (IDFA, Android-Werbe-ID). Es nutzt weder Analysedienste noch Absturzberichte noch Tracking über andere Apps und Websites hinweg. Es greift nicht auf Ihren Standort, Ihre Kontakte, Fotos, Kamera oder Ihr Mikrofon zu. Die Uhrzeit und die Jahreszeiten im Spiel werden anhand der Uhr Ihres Geräts berechnet, nicht anhand Ihres Standorts. Während das Spiel läuft, werden keine Daten an Dienste für generative KI gesendet. Zusätzliche Regionen werden über den Apple App Store oder Google Play heruntergeladen."
+   ],
+   [
+    "Kinder",
+    "Die Inhalte des Spiels sind für alle Altersgruppen geeignet, die Kontofunktionen (Besuche, Öffnen Ihres Ortes, Gästebücher und Käufe mit echtem Geld) richten sich jedoch nicht an Kinder unter 14 Jahren (oder unter dem in Ihrem Land geltenden höheren Mindestalter), und wir erheben wissentlich keine personenbezogenen Daten von ihnen. Das Spiel fragt weder nach Alter noch nach echtem Namen. Wenn Sie glauben, dass Daten eines Kindes übermittelt wurden, kann ein Elternteil oder Erziehungsberechtigter uns unter mkideabox@gmail.com informieren, und wir löschen sie nach Prüfung umgehend."
+   ],
+   [
+    "Ihre Rechte",
+    "Sie können Auskunft über Ihre Daten auf dem Server sowie deren Berichtigung oder Löschung verlangen oder verlangen, dass ihre Verarbeitung eingestellt wird. Sie können Ihren Spitznamen im Tab „Besuchen“ ändern (nach der ersten Änderung einmal pro Tag), Ihren geöffneten Ort jederzeit schließen und mit „Konto löschen“ sofort alles löschen. Alle anderen Anfragen senden Sie bitte an mkideabox@gmail.com; wir antworten nach Prüfung innerhalb von 7 Werktagen. Sie können außerdem die Rechte ausüben, die Ihnen das Recht Ihres Wohnorts gewährt (zum Beispiel im EWR oder im Vereinigten Königreich: Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde)."
+   ],
+   [
+    "Kontakt",
+    "Entwickler: mkideabox · E-Mail: mkideabox@gmail.com · Website: https://mkideabox.com"
+   ],
+   [
+    "Änderungen",
+    "Wenn sich diese Datenschutzerklärung ändert, veröffentlichen wir sie auf dieser Seite mit einem neuen Datum des Inkrafttretens und weisen im Spiel oder auf der Store-Seite auf wichtige Änderungen hin."
+   ]
+  ]
+ },
+ "pt": {
+  "name": "Português (Brasil)",
+  "title": "Política de Privacidade",
+  "effective": "Data de vigência",
+  "sections": [
+   [
+    "Resumo",
+    "Slow Afternoon (o “Jogo”) pode ser iniciado e jogado sozinho sem fazer login, e seu progresso e suas moedas são armazenados apenas no seu dispositivo. O Jogo não tem anúncios, não usa IDs de publicidade e não tem análises, relatórios de falhas nem rastreamento em outros apps e sites.\n\nAs informações saem do seu dispositivo para o servidor do desenvolvedor ou para outra empresa apenas em dois casos que você mesmo escolhe:\n- Se você fizer login com a Apple ou o Google para visitar os lugares de outros jogadores, abrir o seu próprio lugar ou usar livros de visitas, os dados da sua conta de login e registros online, como seu apelido, a disposição do seu lugar e as mensagens do livro de visitas, são armazenados no servidor do desenvolvedor (Supabase, região de Seul, República da Coreia).\n- Se você comprar um pacote de moedas com dinheiro real, o pagamento é processado pela Apple App Store ou pelo Google Play, e o número da sua conta e os detalhes do pagamento são enviados à RevenueCat (EUA) para verificar a compra.\n\nVocê pode excluir seus registros no servidor e sua conta de login a qualquer momento em “Excluir conta” no Jogo."
+   ],
+   [
+    "Informações armazenadas no seu dispositivo",
+    "Seu progresso (moedas, regiões desbloqueadas, itens comprados e melhorias da casa, disposição dos móveis, registros das lojas, registros de culinária, leitura e pesca, a aparência do seu personagem), as configurações de tela e som, um ID de instalação aleatório (um UUID criado no dispositivo; não é um ID de publicidade nem do dispositivo), o último apelido que você usou e se o seu lugar está aberto em cada região, e os números de pedido dos pagamentos processados são armazenados no armazenamento do app no seu dispositivo. Quando você faz login, o token de atualização que mantém você conectado, o número da sua conta e o nome do provedor de login são guardados em armazenamento criptografado (Keychain do iOS ou Android Keystore).\n\nO desenvolvedor não pode receber nem ver os dados armazenados no seu dispositivo. Excluir o app exclui todos eles. O progresso e as moedas não têm backup no servidor, por isso não podem ser restaurados se você excluir o app ou trocar de dispositivo."
+   ],
+   [
+    "Login na conta (opcional)",
+    "O Jogo pede que você faça login apenas quando você abre pela primeira vez a aba “Visitar” na tela de seleção de região e quando inicia pela primeira vez uma compra com dinheiro real. Se você cancelar, nada é enviado; jogadores que não fazem login não enviam nada ao servidor.\n\nQuando você toca em “Continuar com a Apple” (iPhone e iPad) ou “Continuar com o Google”, o token de login emitido pela Apple ou pelo Google é enviado ao serviço de autenticação do servidor (Supabase Auth) para criar sua conta. O servidor armazena:\n- um número de conta (UUID aleatório)\n- o provedor de login (Apple ou Google) e o identificador da sua conta nesse provedor\n- seu endereço de e-mail (se você escolher “Ocultar Meu E-mail” com a Apple, o endereço de retransmissão criado pela Apple)\n- se incluídos no token de login do Google, o nome de exibição e o URL da foto de perfil da sua conta Google\n- os horários de cadastro e do último login e os detalhes da sessão de login (incluindo endereço IP e informações do dispositivo/app, por segurança)\n\nO Jogo não usa seu e-mail, nome ou foto, e eles nunca são mostrados a outros jogadores. Outros jogadores veem apenas seu apelido e um código de amigo aleatório. Finalidades: verificar sua identidade, vincular seus registros online e compras a uma única conta e evitar abusos."
+   ],
+   [
+    "Visitas, abertura do seu lugar e livros de visitas",
+    "Registro do jogador: quando você escolhe um apelido na aba “Visitar”, o servidor armazena o apelido (2 a 12 letras do hangul ou latinas e dígitos), um código de amigo de 8 caracteres gerado pelo servidor, seu ID de instalação aleatório e quando ele foi criado e alterado.\n\nAbertura do seu lugar (opcional, desativada por padrão): quando você envia o seu lugar, o servidor armazena, para aquela região, o exterior da casa, os acabamentos dos cômodos e se há um segundo andar, os itens que você possui e as lojas que construiu, a disposição dos seus móveis e as configurações de aparência do seu personagem (gênero, altura e porte do personagem, números das cores de pele, cabelo e olhos, penteado e controles deslizantes do rosto). Quando você o abre, outros jogadores podem passear pelo lugar e ver o número de visitas junto com seu apelido e código de amigo. Seu saldo de moedas, nome real, localização e outros registros do jogo não são enviados.\n\nVisitas: quando você visita o lugar de alguém, é armazenado um registro de visita (visitante, anfitrião, região, horário). Quando você compra algo com moedas do jogo em uma loja que está visitando, são armazenados um registro de compra (loja, item, quantidade de moedas, horário) e um livro-razão de moedas entre os dois jogadores, e o anfitrião recebe as moedas na próxima vez que se conectar. O anfitrião vê apenas quantas pessoas usaram sua loja nos últimos 30 minutos, não quem foram.\n\nLivros de visitas: quando você deixa uma mensagem de até 80 caracteres em um lugar que visitou, o texto, o autor, o destinatário e o horário são armazenados, e a mensagem é mostrada aos outros jogadores que visitam aquele lugar com o apelido e o código de amigo do autor. O anfitrião e o autor podem ocultar a mensagem.\n\nApelidos e mensagens do livro de visitas não podem conter palavras proibidas, links, endereços de e-mail ou números de telefone. Não inclua neles seu nome real, seus dados de contato ou onde você mora. Para evitar abusos, o tipo e o horário de cada solicitação são registrados por um curto período (consulte “Retenção”)."
+   ],
+   [
+    "Denúncias e bloqueios",
+    "Durante uma visita, você pode denunciar um apelido, um lugar ou outro problema em “Denunciar / Bloquear”, e denunciar cada mensagem do livro de visitas no próprio livro de visitas. Uma denúncia armazena quem denunciou, o jogador denunciado, o motivo, a mensagem do livro de visitas no caso de denúncias de mensagens, e o horário. O jogador denunciado não é informado de quem o denunciou. Quando três jogadores diferentes denunciam a mesma coisa, a mensagem ou o lugar é ocultado automaticamente e o apelido é substituído por “여행자” (Viajante) mais quatro caracteres do código. O operador analisa as denúncias e remove conteúdo inadequado ou restringe o uso (consulte os Termos de Uso).\n\nO bloqueio armazena quem bloqueou quem e quando, e os dois jogadores deixam de ver os lugares e livros de visitas um do outro. Você pode desbloquear na aba “Visitar”."
+   ],
+   [
+    "Compras no app (opcional)",
+    "Você pode comprar pacotes de moedas do jogo com dinheiro real. Você pode aproveitar o Jogo sem comprar nada. Os pagamentos são processados pela Apple App Store ou pelo Google Play; o desenvolvedor nunca recebe números de cartão nem outros dados de meios de pagamento.\n\nAs compras exigem login, e o número da sua conta é usado como seu ID de usuário no serviço de verificação de pagamentos RevenueCat. Quando você compra ou restaura compras, o número da sua conta e os detalhes do pagamento (ID do produto, ID da transação, o comprovante de compra emitido pela loja, preço e moeda, horário, nome da loja) são enviados à RevenueCat para verificar se o pagamento é legítimo. A RevenueCat também pode processar informações técnicas, como dispositivo, sistema operacional e versão do app, e endereço IP, para operar seu serviço. Seu e-mail e seu nome não são enviados à RevenueCat. As moedas recebidas e os números de pedido são armazenados no seu dispositivo; o servidor do desenvolvedor não armazena registros de pagamentos com dinheiro real.\n\nFinalidades: verificar pagamentos e entregar moedas, evitar entregas duplicadas e pagamentos falsos, e tratar reembolsos e solicitações."
+   ],
+   [
+    "Onde os dados são armazenados, operadores e transferências internacionais",
+    "- Supabase, Inc.: autenticação de login e armazenamento dos registros online, armazenados na região de Seul (República da Coreia). https://supabase.com/privacy\n- RevenueCat, Inc. (EUA): verificação de pagamentos. https://www.revenuecat.com/privacy\n- Apple Inc. e Google LLC: processam o login e os pagamentos de acordo com suas próprias políticas.\n- Unity Technologies: o motor do jogo pode enviar estatísticas de hardware (informações técnicas como modelo do dispositivo, sistema operacional e recursos gráficos) à Unity. Elas não são vinculadas à sua conta nem ao seu apelido. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nTodas as transferências são criptografadas com HTTPS. O app não pode acessar diretamente as tabelas do servidor; os dados são tratados apenas por meio de funções fixas. A Supabase pode manter registros de solicitações, como endereços IP, para operação e segurança, e o desenvolvedor não os utiliza para nada além de operar o serviço.\n\nTransferência internacional: quando você faz ou restaura uma compra com dinheiro real, o número da sua conta e os detalhes do pagamento acima são transferidos, criptografados pela internet, para a RevenueCat, Inc. (EUA) para verificar pagamentos e tratar reembolsos, e mantidos pelo período de retenção abaixo. Se você não quiser essa transferência, não faça compras com dinheiro real; todos os outros recursos continuam disponíveis.\n\nO desenvolvedor não vende suas informações nem as compartilha com terceiros para fins de publicidade."
+   ],
+   [
+    "Retenção",
+    "- Conta de login, registro do jogador (apelido, código de amigo, ID de instalação), lugares, livros de visitas, bloqueios e livro-razão de moedas: até você excluir sua conta\n- Registros de visitas: excluídos automaticamente após 30 dias\n- Registros de solicitações (prevenção de abusos): excluídos automaticamente após 10 minutos\n- Denúncias: até que quem denunciou ou o jogador denunciado exclua a conta (denúncias de apelido são excluídas quando o apelido é substituído automaticamente)\n- Registros de compras em lojas visitadas: para que o outro jogador não perca as moedas que recebeu, eles permanecem após a exclusão da sua conta, mas sem o número da sua conta, de modo que não possam mais ser vinculados a você\n- Registros de pagamentos com dinheiro real: mantidos pela RevenueCat e pelas lojas. Para os registros na RevenueCat, o desenvolvedor solicita a exclusão após o prazo de retenção de registros de transações previsto na legislação coreana de comércio eletrônico (5 anos) ou quando você pedir a exclusão\n\nLugares que não mudaram por 60 dias deixam de aparecer nas recomendações, mas não são excluídos até você excluir sua conta. Se o serviço online for encerrado, todos os registros do servidor serão excluídos."
+   ],
+   [
+    "Exclusão da sua conta e dos seus registros",
+    "Você pode excluir tudo diretamente no Jogo: Menu → Conta → “Excluir conta” (ou a aba “Visitar” na tela de seleção de região → “Excluir conta”) → confirmar. Seu apelido, código de amigo e ID de instalação, seus lugares, as mensagens do livro de visitas que você escreveu ou recebeu, as denúncias e bloqueios que você fez ou recebeu, os registros de visitas, o livro-razão de moedas, os registros de solicitações e sua conta de login (e-mail e outros dados do provedor, sessões) são excluídos do servidor imediatamente, e você é desconectado. Isso não pode ser desfeito. O progresso e as moedas no seu dispositivo não são excluídos; eles são excluídos quando você exclui o app.\n\nSe você já excluiu o app ou não consegue excluir no Jogo, envie um e-mail para mkideabox@gmail.com. Detalhes: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Informações que não coletamos",
+    "O Jogo não exibe anúncios e não usa IDs de publicidade (IDFA, ID de publicidade do Android). Ele não tem análises, relatórios de falhas nem rastreamento em outros apps e sites. Ele não acessa sua localização, contatos, fotos, câmera ou microfone. O relógio e as estações do jogo são calculados a partir do relógio do seu dispositivo, não da sua localização. Nenhum dado é enviado a serviços de IA generativa enquanto o Jogo está em execução. Regiões adicionais são baixadas pela Apple App Store ou pelo Google Play."
+   ],
+   [
+    "Crianças",
+    "O conteúdo do Jogo é feito para todas as idades, mas os recursos de conta (visitas, abertura do seu lugar, livros de visitas e compras com dinheiro real) não são direcionados a crianças menores de 14 anos (ou da idade mínima mais alta do seu país), e não coletamos intencionalmente informações pessoais delas. O Jogo não pede idade nem nome real. Se você acredita que informações de uma criança foram fornecidas, um dos pais ou responsável pode nos avisar em mkideabox@gmail.com, e nós as excluiremos prontamente após a verificação."
+   ],
+   [
+    "Seus direitos",
+    "Você pode solicitar acesso, correção ou exclusão das suas informações no servidor, ou a interrupção do seu tratamento. Você pode alterar seu apelido na aba “Visitar” (uma vez por dia após a primeira alteração), desativar seu lugar aberto a qualquer momento e excluir tudo imediatamente com “Excluir conta”. Envie qualquer outra solicitação para mkideabox@gmail.com; respondemos em até 7 dias úteis após a verificação. Você também pode exercer os direitos garantidos pela lei do local onde mora (por exemplo, no EEE ou no Reino Unido: portabilidade, oposição e reclamação a uma autoridade de supervisão)."
+   ],
+   [
+    "Contato",
+    "Desenvolvedor: mkideabox · E-mail: mkideabox@gmail.com · Site: https://mkideabox.com"
+   ],
+   [
+    "Alterações",
+    "Se esta política mudar, nós a publicaremos nesta página com uma nova data de vigência e avisaremos sobre alterações importantes no Jogo ou na página da loja."
+   ]
+  ]
+ },
+ "ru": {
+  "name": "Русский",
+  "title": "Политика конфиденциальности",
+  "effective": "Дата вступления в силу",
+  "sections": [
+   [
+    "Кратко",
+    "Slow Afternoon («Игра») можно запустить и играть в одиночку без входа в аккаунт, а ваш прогресс и монеты хранятся только на вашем устройстве. В Игре нет рекламы, не используются рекламные идентификаторы, нет аналитики, отчётов о сбоях и отслеживания в других приложениях и на сайтах.\n\nИнформация покидает ваше устройство и передаётся на сервер разработчика или другой компании только в двух случаях, которые вы выбираете сами:\n- Если вы входите через Apple или Google, чтобы посещать места других игроков, открыть своё место или пользоваться гостевыми книгами, данные вашего аккаунта для входа и онлайн-записи, такие как никнейм, обустройство места и записи в гостевых книгах, хранятся на сервере разработчика (Supabase, регион Сеул, Республика Корея).\n- Если вы покупаете набор монет за реальные деньги, платёж обрабатывает Apple App Store или Google Play, а номер вашего аккаунта и данные платежа передаются в RevenueCat (США) для проверки покупки.\n\nВы можете в любой момент удалить свои записи на сервере и аккаунт для входа с помощью кнопки «Удалить аккаунт» в Игре."
+   ],
+   [
+    "Информация, хранящаяся на вашем устройстве",
+    "Ваш прогресс (монеты, открытые регионы, купленные предметы и улучшения дома, расстановка мебели, данные о магазинах, записи о готовке, чтении и рыбалке, внешность вашего персонажа), настройки экрана и звука, случайный идентификатор установки (UUID, созданный на устройстве; это не рекламный идентификатор и не идентификатор устройства), последний использованный никнейм и то, открыто ли ваше место в каждом регионе, а также номера заказов обработанных платежей хранятся в хранилище приложения на вашем устройстве. При входе токен обновления, который сохраняет вход, номер вашего аккаунта и название поставщика входа хранятся в зашифрованном хранилище (iOS Keychain или Android Keystore).\n\nРазработчик не может получить или просмотреть данные, хранящиеся на вашем устройстве. При удалении приложения все они удаляются. Прогресс и монеты не копируются на сервер, поэтому их нельзя восстановить, если вы удалите приложение или смените устройство."
+   ],
+   [
+    "Вход в аккаунт (по желанию)",
+    "Игра предлагает войти в аккаунт только при первом открытии вкладки «Визиты» на экране выбора региона и при первой попытке покупки за реальные деньги. Если вы отмените вход, ничего не отправляется; игроки, которые не входят в аккаунт, ничего не отправляют на сервер.\n\nКогда вы нажимаете «Продолжить с Apple» (iPhone и iPad) или «Продолжить с Google», токен входа, выданный Apple или Google, отправляется в службу аутентификации сервера (Supabase Auth) для создания аккаунта. Сервер хранит:\n- номер аккаунта (случайный UUID)\n- поставщика входа (Apple или Google) и идентификатор вашего аккаунта у этого поставщика\n- ваш адрес электронной почты (если вы выбрали «Скрыть e-mail» в Apple — адрес для пересылки, созданный Apple)\n- если они содержатся в токене входа Google, отображаемое имя и URL фотографии профиля вашего аккаунта Google\n- время регистрации и последнего входа, а также данные сеансов входа (включая IP-адрес и информацию об устройстве и приложении — в целях безопасности)\n\nИгра не использует ваш адрес электронной почты, имя или фотографию, и они никогда не показываются другим игрокам. Другие игроки видят только ваш никнейм и случайный код друга. Цели: подтверждение вашей личности, привязка ваших онлайн-записей и покупок к одному аккаунту и предотвращение злоупотреблений."
+   ],
+   [
+    "Визиты, открытие своего места и гостевые книги",
+    "Запись игрока: когда вы выбираете никнейм во вкладке «Визиты», сервер хранит никнейм (от 2 до 12 символов: буквы хангыля или латиницы и цифры), 8-значный код друга, созданный сервером, ваш случайный идентификатор установки, а также время создания и изменения.\n\nОткрытие своего места (по желанию, по умолчанию выключено): когда вы загружаете своё место, сервер хранит внешний вид дома в этом регионе, отделку комнат и наличие второго этажа, принадлежащие вам предметы и построенные вами магазины, расстановку мебели и настройки внешности персонажа (пол, рост и телосложение персонажа, номера цвета кожи, волос и глаз, причёску и ползунки лица). Когда место открыто, другие игроки могут гулять по нему и видеть число его посещений вместе с вашим никнеймом и кодом друга. Баланс монет, настоящее имя, местоположение и другие игровые записи не загружаются.\n\nВизиты: когда вы посещаете чьё-то место, сохраняется запись о визите (гость, хозяин, регион, время). Когда вы покупаете что-то за игровые монеты в магазине, который посещаете, сохраняются запись о покупке (магазин, предмет, количество монет, время) и учёт монет между двумя игроками, а хозяин получает монеты при следующем подключении. Хозяин видит только, сколько человек воспользовались его магазином за последние 30 минут, но не кто именно.\n\nГостевые книги: когда вы оставляете запись длиной до 80 символов в посещённом месте, сохраняются текст, автор, получатель и время, а запись показывается другим игрокам, посещающим это место, вместе с никнеймом и кодом друга автора. Хозяин и автор могут скрыть запись.\n\nНикнеймы и записи в гостевых книгах не могут содержать запрещённые слова, ссылки, адреса электронной почты или номера телефонов. Не указывайте в них своё настоящее имя, контактные данные или место проживания. Для предотвращения злоупотреблений тип и время каждого запроса ненадолго сохраняются (см. раздел «Сроки хранения»)."
+   ],
+   [
+    "Жалобы и блокировка",
+    "Во время визита вы можете пожаловаться на никнейм, место или другую проблему через «Пожаловаться / Заблокировать», а на каждую запись в гостевой книге — из самой гостевой книги. Жалоба сохраняет отправителя, игрока, на которого подана жалоба, причину, запись в гостевой книге (для жалоб на записи) и время. Игроку, на которого подана жалоба, не сообщают, кто её подал. Когда на одно и то же жалуются три разных игрока, запись или место автоматически скрываются, а никнейм заменяется на «여행자» (Путешественник) с четырьмя символами кода. Оператор рассматривает жалобы и удаляет неприемлемый контент или ограничивает использование (см. Условия использования).\n\nПри блокировке сохраняется, кто кого заблокировал и когда, и два игрока больше не видят места и гостевые книги друг друга. Снять блокировку можно во вкладке «Визиты»."
+   ],
+   [
+    "Покупки в приложении (по желанию)",
+    "Вы можете покупать наборы игровых монет за реальные деньги. Играть можно и без покупок. Платежи обрабатывает Apple App Store или Google Play; разработчик никогда не получает номера карт или другие данные способов оплаты.\n\nДля покупок нужен вход в аккаунт, и номер вашего аккаунта используется как идентификатор пользователя в сервисе проверки платежей RevenueCat. Когда вы совершаете или восстанавливаете покупки, номер вашего аккаунта и данные платежа (идентификатор продукта, идентификатор транзакции, подтверждение покупки, выданное магазином, цена и валюта, время, название магазина) отправляются в RevenueCat для проверки подлинности платежа. RevenueCat также может обрабатывать техническую информацию, такую как устройство, операционная система, версия приложения и IP-адрес, для работы своего сервиса. Ваш адрес электронной почты и имя в RevenueCat не отправляются. Полученные монеты и номера заказов хранятся на вашем устройстве; сервер разработчика не хранит записи о платежах реальными деньгами.\n\nЦели: проверка платежей и начисление монет, предотвращение повторного начисления и поддельных платежей, обработка возвратов и обращений."
+   ],
+   [
+    "Где хранятся данные, обработчики и трансграничная передача",
+    "- Supabase, Inc.: аутентификация при входе и хранение онлайн-записей; данные хранятся в регионе Сеул (Республика Корея). https://supabase.com/privacy\n- RevenueCat, Inc. (США): проверка платежей. https://www.revenuecat.com/privacy\n- Apple Inc. и Google LLC: обрабатывают вход и платежи в соответствии со своими политиками.\n- Unity Technologies: игровой движок может отправлять в Unity статистику оборудования (техническую информацию, такую как модель устройства, операционная система и графические возможности). Она не связана с вашим аккаунтом или никнеймом. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nВсе передачи шифруются по HTTPS. Приложение не может напрямую обращаться к таблицам сервера; данные обрабатываются только через фиксированные функции. Supabase может хранить журналы запросов, например IP-адреса, для работы и безопасности, и разработчик использует их только для работы сервиса.\n\nТрансграничная передача: когда вы совершаете или восстанавливаете покупку за реальные деньги, номер вашего аккаунта и указанные выше данные платежа передаются в зашифрованном виде через интернет в RevenueCat, Inc. (США) для проверки платежей и обработки возвратов и хранятся в течение указанного ниже срока. Если вы не хотите такой передачи, не совершайте покупок за реальные деньги; все остальные функции остаются доступными.\n\nРазработчик не продаёт вашу информацию и не передаёт её третьим лицам в рекламных целях."
+   ],
+   [
+    "Сроки хранения",
+    "- Аккаунт для входа, запись игрока (никнейм, код друга, идентификатор установки), места, гостевые книги, блокировки и учёт монет: до удаления вашего аккаунта\n- Записи о визитах: автоматически удаляются через 30 дней\n- Записи запросов (предотвращение злоупотреблений): автоматически удаляются через 10 минут\n- Жалобы: до удаления аккаунта отправителем жалобы или игроком, на которого она подана (жалобы на никнейм удаляются при автоматической замене никнейма)\n- Записи о покупках в посещённых магазинах: чтобы другой игрок не лишился полученных монет, они сохраняются после удаления вашего аккаунта, но без номера вашего аккаунта, поэтому их больше нельзя связать с вами\n- Записи о платежах реальными деньгами: хранятся у RevenueCat и магазинов. В отношении записей в RevenueCat разработчик запрашивает удаление по истечении срока хранения записей о транзакциях согласно корейскому законодательству об электронной коммерции (5 лет) или по вашему запросу на удаление\n\nМеста, которые не менялись 60 дней, перестают появляться в рекомендациях, но не удаляются до удаления вашего аккаунта. В случае прекращения работы онлайн-сервиса все записи на сервере будут удалены."
+   ],
+   [
+    "Удаление аккаунта и записей",
+    "Вы можете удалить всё прямо в Игре: «Меню» → «Аккаунт» → «Удалить аккаунт» (или вкладка «Визиты» на экране выбора региона → «Удалить аккаунт») → подтверждение. Ваш никнейм, код друга и идентификатор установки, места, записи в гостевых книгах, которые вы оставили или получили, жалобы и блокировки, которые вы сделали или получили, записи о визитах, учёт монет, записи запросов и ваш аккаунт для входа (адрес электронной почты и другие данные поставщика, сеансы) немедленно удаляются с сервера, и выполняется выход из аккаунта. Это действие нельзя отменить. Прогресс и монеты на вашем устройстве не удаляются; они удаляются при удалении приложения.\n\nЕсли вы уже удалили приложение или не можете выполнить удаление в Игре, напишите на mkideabox@gmail.com. Подробнее: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Информация, которую мы не собираем",
+    "Игра не показывает рекламу и не использует рекламные идентификаторы (IDFA, рекламный идентификатор Android). В ней нет аналитики, отчётов о сбоях и отслеживания в других приложениях и на сайтах. Она не обращается к вашему местоположению, контактам, фотографиям, камере или микрофону. Внутриигровое время и времена года рассчитываются по часам вашего устройства, а не по местоположению. Во время работы Игры никакие данные не отправляются в сервисы генеративного ИИ. Дополнительные регионы загружаются через Apple App Store или Google Play."
+   ],
+   [
+    "Дети",
+    "Содержание Игры подходит для всех возрастов, но функции аккаунта (визиты, открытие своего места, гостевые книги и покупки за реальные деньги) не предназначены для детей младше 14 лет (или более высокого минимального возраста, установленного в вашей стране), и мы сознательно не собираем их персональные данные. Игра не запрашивает возраст или настоящее имя. Если вы считаете, что были предоставлены данные ребёнка, родитель или законный представитель может сообщить нам об этом по адресу mkideabox@gmail.com, и после проверки мы оперативно их удалим."
+   ],
+   [
+    "Ваши права",
+    "Вы можете запросить доступ к своей информации на сервере, её исправление или удаление, а также прекращение её обработки. Вы можете изменить никнейм во вкладке «Визиты» (после первого изменения — раз в день), в любой момент закрыть своё место и немедленно удалить всё с помощью «Удалить аккаунт». Любые другие запросы отправляйте на mkideabox@gmail.com; после проверки мы ответим в течение 7 рабочих дней. Вы также можете воспользоваться правами, предоставленными законодательством страны вашего проживания (например, в ЕЭЗ или Великобритании: право на переносимость данных, право на возражение и право на подачу жалобы в надзорный орган)."
+   ],
+   [
+    "Контакты",
+    "Разработчик: mkideabox · Эл. почта: mkideabox@gmail.com · Сайт: https://mkideabox.com"
+   ],
+   [
+    "Изменения",
+    "Если эта политика изменится, мы опубликуем её на этой странице с новой датой вступления в силу и сообщим о важных изменениях в Игре или на странице в магазине."
+   ]
+  ]
+ },
+ "id": {
+  "name": "Bahasa Indonesia",
+  "title": "Kebijakan Privasi",
+  "effective": "Tanggal berlaku",
+  "sections": [
+   [
+    "Ringkasan",
+    "Slow Afternoon (“Game”) dapat dimulai dan dimainkan sendiri tanpa masuk ke akun, dan progres serta koin Anda hanya disimpan di perangkat Anda. Game ini tidak memiliki iklan, tidak menggunakan ID iklan, serta tidak memiliki analitik, pelaporan kerusakan (crash), atau pelacakan di aplikasi dan situs web lain.\n\nInformasi hanya keluar dari perangkat Anda ke server pengembang atau perusahaan lain dalam dua kasus yang Anda pilih sendiri:\n- Jika Anda masuk dengan Apple atau Google untuk mengunjungi tempat pemain lain, membuka tempat Anda sendiri, atau menggunakan buku tamu, detail akun masuk Anda dan catatan online seperti nama panggilan, tata letak tempat, dan tulisan di buku tamu disimpan di server pengembang (Supabase, wilayah Seoul, Republik Korea).\n- Jika Anda membeli paket koin dengan uang sungguhan, pembayaran diproses oleh Apple App Store atau Google Play, dan nomor akun serta detail pembayaran Anda dikirim ke RevenueCat (AS) untuk memverifikasi pembelian.\n\nAnda dapat menghapus catatan Anda di server dan akun masuk Anda kapan saja melalui “Hapus akun” di dalam Game."
+   ],
+   [
+    "Informasi yang disimpan di perangkat Anda",
+    "Progres Anda (koin, wilayah yang telah dibuka, item dan peningkatan rumah yang dibeli, tata letak furnitur, catatan toko, catatan memasak, membaca, dan memancing, penampilan karakter Anda), pengaturan tampilan dan suara, ID instalasi acak (UUID yang dibuat di perangkat; bukan ID iklan atau ID perangkat), nama panggilan terakhir yang Anda gunakan dan apakah tempat Anda dibuka di setiap wilayah, serta nomor pesanan pembayaran yang telah diproses disimpan di penyimpanan aplikasi pada perangkat Anda. Saat Anda masuk, token penyegaran yang menjaga Anda tetap masuk, nomor akun Anda, dan nama penyedia masuk disimpan di penyimpanan terenkripsi (iOS Keychain atau Android Keystore).\n\nPengembang tidak dapat menerima atau melihat data yang disimpan di perangkat Anda. Menghapus aplikasi akan menghapus seluruh data tersebut. Progres dan koin tidak dicadangkan ke server, sehingga tidak dapat dipulihkan jika Anda menghapus aplikasi atau berganti perangkat."
+   ],
+   [
+    "Masuk ke akun (opsional)",
+    "Game hanya meminta Anda masuk saat Anda pertama kali membuka tab Kunjungan di layar pemilihan wilayah dan saat Anda pertama kali memulai pembelian dengan uang sungguhan. Jika Anda membatalkan, tidak ada yang dikirim; pemain yang tidak masuk tidak mengirim apa pun ke server.\n\nSaat Anda mengetuk “Lanjutkan dengan Apple” (iPhone dan iPad) atau “Lanjutkan dengan Google”, token masuk yang diterbitkan oleh Apple atau Google dikirim ke layanan autentikasi server (Supabase Auth) untuk membuat akun Anda. Server menyimpan:\n- nomor akun (UUID acak)\n- penyedia masuk (Apple atau Google) dan pengenal akun Anda di penyedia tersebut\n- alamat email Anda (jika Anda memilih “Sembunyikan Email Saya” di Apple, alamat relai yang dibuat Apple)\n- jika disertakan dalam token masuk Google, nama tampilan dan URL foto profil akun Google Anda\n- waktu pendaftaran dan waktu masuk terakhir serta detail sesi masuk (termasuk alamat IP dan informasi perangkat/aplikasi, untuk keamanan)\n\nGame tidak menggunakan email, nama, atau foto Anda, dan informasi tersebut tidak pernah ditampilkan kepada pemain lain. Pemain lain hanya melihat nama panggilan Anda dan kode teman acak. Tujuan: memverifikasi identitas Anda, menautkan catatan online dan pembelian Anda ke satu akun, dan mencegah penyalahgunaan."
+   ],
+   [
+    "Kunjungan, membuka tempat Anda, dan buku tamu",
+    "Catatan pemain: saat Anda memilih nama panggilan di tab Kunjungan, server menyimpan nama panggilan tersebut (2–12 huruf Hangul atau Latin dan angka), kode teman 8 karakter yang dibuat oleh server, ID instalasi acak Anda, serta waktu pembuatan dan perubahannya.\n\nMembuka tempat Anda (opsional, nonaktif secara default): saat Anda mengunggah tempat Anda, server menyimpan tampilan luar rumah di wilayah tersebut, interior kamar dan ada tidaknya lantai dua, item yang Anda miliki dan toko yang Anda bangun, tata letak furnitur Anda, serta pengaturan penampilan karakter Anda (jenis kelamin, tinggi dan bentuk tubuh karakter, nomor warna kulit, rambut, dan mata, gaya rambut, dan penggeser wajah). Saat Anda membukanya, pemain lain dapat berjalan-jalan di tempat tersebut dan melihat jumlah kunjungannya beserta nama panggilan dan kode teman Anda. Saldo koin, nama asli, lokasi, dan catatan game lainnya tidak diunggah.\n\nKunjungan: saat Anda mengunjungi tempat seseorang, catatan kunjungan (pengunjung, tuan rumah, wilayah, waktu) disimpan. Saat Anda membeli sesuatu dengan koin game di toko yang Anda kunjungi, catatan pembelian (toko, item, jumlah koin, waktu) dan buku besar koin antara kedua pemain disimpan, dan tuan rumah menerima koin tersebut saat terhubung berikutnya. Tuan rumah hanya melihat berapa banyak orang yang menggunakan tokonya dalam 30 menit terakhir, bukan siapa mereka.\n\nBuku tamu: saat Anda meninggalkan tulisan hingga 80 karakter di tempat yang Anda kunjungi, teks, penulis, penerima, dan waktunya disimpan, dan tulisan tersebut ditampilkan kepada pemain lain yang mengunjungi tempat itu beserta nama panggilan dan kode teman penulis. Tuan rumah dan penulis dapat menyembunyikan tulisan tersebut.\n\nNama panggilan dan tulisan di buku tamu tidak boleh berisi kata terlarang, tautan, alamat email, atau nomor telepon. Jangan cantumkan nama asli, detail kontak, atau tempat tinggal Anda di dalamnya. Untuk mencegah penyalahgunaan, jenis dan waktu setiap permintaan dicatat untuk sementara (lihat “Masa penyimpanan”)."
+   ],
+   [
+    "Melaporkan dan memblokir",
+    "Saat berkunjung, Anda dapat melaporkan nama panggilan, tempat, atau masalah lain melalui “Laporkan / Blokir”, dan melaporkan setiap tulisan di buku tamu dari buku tamu tersebut. Laporan menyimpan pelapor, pemain yang dilaporkan, alasan, tulisan buku tamu (untuk laporan atas tulisan), dan waktu. Pemain yang dilaporkan tidak diberi tahu siapa yang melaporkannya. Jika tiga pemain berbeda melaporkan hal yang sama, tulisan atau tempat tersebut otomatis disembunyikan dan nama panggilan diganti dengan “여행자” (Pelancong) ditambah empat karakter dari kode. Operator meninjau laporan dan menghapus konten yang tidak pantas atau membatasi penggunaan (lihat Ketentuan Penggunaan).\n\nPemblokiran menyimpan siapa yang memblokir siapa dan kapan, dan kedua pemain tidak lagi melihat tempat atau buku tamu satu sama lain. Anda dapat membuka blokir di tab Kunjungan."
+   ],
+   [
+    "Pembelian dalam aplikasi (opsional)",
+    "Anda dapat membeli paket koin game dengan uang sungguhan. Anda dapat menikmati Game tanpa membeli apa pun. Pembayaran diproses oleh Apple App Store atau Google Play; pengembang tidak pernah menerima nomor kartu atau detail metode pembayaran lainnya.\n\nPembelian memerlukan masuk ke akun, dan nomor akun Anda digunakan sebagai ID pengguna Anda di layanan verifikasi pembayaran RevenueCat. Saat Anda membeli atau memulihkan pembelian, nomor akun dan detail pembayaran Anda (ID produk, ID transaksi, bukti pembelian yang diterbitkan toko, harga dan mata uang, waktu, nama toko) dikirim ke RevenueCat untuk memverifikasi bahwa pembayaran tersebut asli. RevenueCat juga dapat memproses informasi teknis seperti perangkat, sistem operasi dan versi aplikasi, serta alamat IP untuk menjalankan layanannya. Email dan nama Anda tidak dikirim ke RevenueCat. Koin yang diterima dan nomor pesanan disimpan di perangkat Anda; server pengembang tidak menyimpan catatan pembayaran dengan uang sungguhan.\n\nTujuan: memverifikasi pembayaran dan mengirimkan koin, mencegah pengiriman ganda dan pembayaran palsu, serta menangani pengembalian dana dan pertanyaan."
+   ],
+   [
+    "Lokasi penyimpanan data, pemroses, dan transfer internasional",
+    "- Supabase, Inc.: autentikasi masuk dan penyimpanan catatan online, disimpan di wilayah Seoul (Republik Korea). https://supabase.com/privacy\n- RevenueCat, Inc. (AS): verifikasi pembayaran. https://www.revenuecat.com/privacy\n- Apple Inc. dan Google LLC: menangani proses masuk dan pembayaran berdasarkan kebijakan mereka sendiri.\n- Unity Technologies: mesin game dapat mengirimkan statistik perangkat keras (informasi teknis seperti model perangkat, sistem operasi, dan kemampuan grafis) ke Unity. Informasi ini tidak ditautkan ke akun atau nama panggilan Anda. https://unity.com/legal/game-player-and-app-user-privacy-policy\n\nSemua transfer dienkripsi dengan HTTPS. Aplikasi tidak dapat mengakses tabel server secara langsung; data hanya ditangani melalui fungsi yang telah ditetapkan. Supabase dapat menyimpan log permintaan seperti alamat IP untuk operasional dan keamanan, dan pengembang tidak menggunakannya untuk hal lain selain menjalankan layanan.\n\nTransfer internasional: saat Anda melakukan atau memulihkan pembelian dengan uang sungguhan, nomor akun Anda dan detail pembayaran di atas ditransfer secara terenkripsi melalui internet ke RevenueCat, Inc. (AS) untuk memverifikasi pembayaran dan menangani pengembalian dana, dan disimpan selama masa penyimpanan di bawah ini. Jika Anda tidak menginginkan transfer ini, jangan melakukan pembelian dengan uang sungguhan; semua fitur lainnya tetap dapat digunakan.\n\nPengembang tidak menjual informasi Anda atau membagikannya kepada pihak ketiga untuk keperluan iklan."
+   ],
+   [
+    "Masa penyimpanan",
+    "- Akun masuk, catatan pemain (nama panggilan, kode teman, ID instalasi), tempat, buku tamu, pemblokiran, dan buku besar koin: sampai Anda menghapus akun\n- Catatan kunjungan: dihapus otomatis setelah 30 hari\n- Catatan permintaan (pencegahan penyalahgunaan): dihapus otomatis setelah 10 menit\n- Laporan: sampai pelapor atau pemain yang dilaporkan menghapus akunnya (laporan nama panggilan dihapus saat nama panggilan diganti secara otomatis)\n- Catatan pembelian dari toko yang dikunjungi: agar pemain lain tidak kehilangan koin yang telah diterimanya, catatan ini tetap ada setelah Anda menghapus akun, tetapi nomor akun Anda dihapus sehingga tidak dapat lagi ditautkan kepada Anda\n- Catatan pembayaran dengan uang sungguhan: disimpan oleh RevenueCat dan toko aplikasi. Untuk catatan di RevenueCat, pengembang meminta penghapusan setelah masa penyimpanan catatan transaksi berdasarkan undang-undang perdagangan elektronik Korea (5 tahun) atau saat Anda meminta penghapusan\n\nTempat yang tidak berubah selama 60 hari tidak lagi muncul di rekomendasi, tetapi tidak dihapus sampai Anda menghapus akun. Jika layanan online berakhir, semua catatan di server akan dihapus."
+   ],
+   [
+    "Menghapus akun dan catatan Anda",
+    "Anda dapat menghapus semuanya langsung di dalam Game: “Menu” → “Akun” → “Hapus akun” (atau tab “Kunjungan” di layar pemilihan wilayah → “Hapus akun”) → konfirmasi. Nama panggilan, kode teman, dan ID instalasi Anda, tempat, tulisan buku tamu yang Anda tulis atau terima, laporan dan pemblokiran yang Anda buat atau terima, catatan kunjungan, buku besar koin, catatan permintaan, dan akun masuk Anda (email dan detail penyedia lainnya, sesi) segera dihapus dari server dan Anda akan dikeluarkan dari akun. Tindakan ini tidak dapat dibatalkan. Progres dan koin di perangkat Anda tidak dihapus; keduanya terhapus saat Anda menghapus aplikasi.\n\nJika Anda sudah menghapus aplikasi atau tidak dapat menghapus di dalam Game, kirim email ke mkideabox@gmail.com. Detail: https://rumururu.github.io/mkideabox/slow_afternoon/account-delete.html"
+   ],
+   [
+    "Informasi yang tidak kami kumpulkan",
+    "Game tidak menampilkan iklan dan tidak menggunakan ID iklan (IDFA, ID iklan Android). Game tidak memiliki analitik, pelaporan kerusakan (crash), atau pelacakan di aplikasi dan situs web lain. Game tidak mengakses lokasi, kontak, foto, kamera, atau mikrofon Anda. Jam dan musim di dalam game dihitung dari jam perangkat Anda, bukan dari lokasi Anda. Tidak ada data yang dikirim ke layanan AI generatif selama Game berjalan. Wilayah tambahan diunduh melalui Apple App Store atau Google Play."
+   ],
+   [
+    "Anak-anak",
+    "Konten Game dibuat untuk semua usia, tetapi fitur akun (kunjungan, membuka tempat Anda, buku tamu, dan pembelian dengan uang sungguhan) tidak ditujukan untuk anak di bawah 14 tahun (atau usia minimum yang lebih tinggi di negara Anda), dan kami tidak dengan sengaja mengumpulkan informasi pribadi mereka. Game tidak menanyakan usia atau nama asli. Jika Anda yakin informasi seorang anak telah diberikan, orang tua atau wali dapat memberi tahu kami di mkideabox@gmail.com dan kami akan segera menghapusnya setelah memeriksanya."
+   ],
+   [
+    "Hak-hak Anda",
+    "Anda dapat meminta untuk mengakses, memperbaiki, atau menghapus informasi Anda di server, atau menghentikan pemrosesannya. Anda dapat mengubah nama panggilan di tab Kunjungan (sekali sehari setelah perubahan pertama), menutup tempat Anda yang terbuka kapan saja, dan segera menghapus semuanya melalui “Hapus akun”. Kirim permintaan lainnya ke mkideabox@gmail.com; kami akan membalas dalam 7 hari kerja setelah memeriksanya. Anda juga dapat menggunakan hak yang diberikan oleh hukum di tempat tinggal Anda (misalnya di EEA atau Inggris: portabilitas data, keberatan, dan pengaduan kepada otoritas pengawas)."
+   ],
+   [
+    "Kontak",
+    "Pengembang: mkideabox · Email: mkideabox@gmail.com · Situs web: https://mkideabox.com"
+   ],
+   [
+    "Perubahan",
+    "Jika kebijakan ini berubah, kami akan memublikasikannya di halaman ini dengan tanggal berlaku yang baru dan mengumumkan perubahan penting di dalam Game atau di halaman toko."
+   ]
+  ]
+ }
+}

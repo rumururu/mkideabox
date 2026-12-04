@@ -1,0 +1,312 @@
+{
+ "ko": {
+  "name": "한국어",
+  "title": "계정 삭제 안내",
+  "effective": "최종 업데이트",
+  "sections": [
+   [
+    "안내",
+    "느린 오후는 로그인 없이 플레이할 수 있습니다. 계정은 다른 사람 공간 방문·내 공간 공개·방명록·현금 구매를 위해 Apple 또는 Google로 로그인한 경우에만 만들어집니다. 로그인한 적이 없다면 서버에 저장된 정보가 없으며, 기기의 데이터는 앱을 삭제하면 모두 지워집니다."
+   ],
+   [
+    "게임 안에서 삭제 (권장 · 즉시)",
+    "1. 게임 화면 오른쪽 위의 「메뉴」를 누릅니다.\n2. 「계정」 칸에서 「계정 삭제」를 누릅니다. (지역 선택 화면의 「방문」 탭 → 「계정 삭제」에서도 할 수 있습니다.)\n3. 안내를 확인하고 한 번 더 「계정 삭제」를 누릅니다.\n\n서버의 기록과 로그인 계정이 바로 삭제되고 로그아웃됩니다. 되돌릴 수 없습니다. 인터넷에 연결되어 있어야 합니다."
+   ],
+   [
+    "삭제되는 정보",
+    "- 로그인 계정: 계정 번호, 이메일 주소, Apple·Google 계정 식별자와 그 밖의 제공자 정보, 로그인 세션\n- 별명, 친구 코드, 무작위 설치 ID\n- 올린 공간(집·가구 배치·가게·캐릭터 모습)\n- 내가 쓴 방명록 글과 내 공간에 받은 방명록 글\n- 내가 한 신고와 나에 대한 신고, 차단 목록(양쪽 모두)\n- 방문 기록, 코인 장부, 요청 기록"
+   ],
+   [
+    "남는 정보",
+    "- 다른 플레이어의 가게에서 코인으로 산 기록과 내 가게에서 다른 플레이어가 산 기록은, 상대방이 받은 코인이 사라지지 않도록 계정 번호를 지운 상태(누구의 것인지 알 수 없는 상태)로 남습니다.\n- 현금 결제 기록은 Apple·Google과 결제 확인 서비스 RevenueCat이 보관합니다. RevenueCat에 남은 기록의 삭제는 아래 메일로 요청할 수 있으며, 법령상 보관해야 하는 거래 기록은 보관 기간(5년)이 지난 뒤 삭제를 요청합니다.\n- 기기의 게임 진행과 코인은 계정 삭제로 지워지지 않습니다. 앱을 삭제하면 지워집니다. 서버에 백업되지 않으므로 되살릴 수 없습니다."
+   ],
+   [
+    "앱을 이미 지웠다면 메일로 요청",
+    "mkideabox@gmail.com 으로 아래 내용을 적어 보내 주세요. 가능하면 로그인에 쓴 계정의 이메일 주소에서 보내 주세요.\n- 「계정 삭제 요청」이라는 제목\n- 로그인 방법(Apple 또는 Google)과 그 계정의 이메일 주소(Apple 「나의 이메일 가리기」를 썼다면 Apple 중계 주소)\n- 알고 있다면 별명과 8자리 친구 코드\n\n본인 확인 후 영업일 기준 7일 안에 위의 정보를 삭제하고 답장드립니다."
+   ],
+   [
+    "문의",
+    "개발자: mkideabox · 이메일: mkideabox@gmail.com · 개인정보처리방침: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "en": {
+  "name": "English",
+  "title": "Account Deletion",
+  "effective": "Last updated",
+  "sections": [
+   [
+    "Overview",
+    "Slow Afternoon can be played without signing in. An account is created only if you sign in with Apple or Google to visit other players' places, open your own place, use guestbooks or make real-money purchases. If you have never signed in, nothing about you is stored on the server, and deleting the app removes all data on your device."
+   ],
+   [
+    "Delete in the Game (recommended, immediate)",
+    "1. Tap “Menu” at the top right of the game screen.\n2. In the “Account” area, tap “Delete account”. (You can also use the “Visit” tab on the region selection screen → “Delete account”.)\n3. Read the notice and tap “Delete account” once more.\n\nYour server records and sign-in account are deleted immediately and you are signed out. This cannot be undone. An internet connection is required."
+   ],
+   [
+    "What is deleted",
+    "- Sign-in account: account number, email address, Apple or Google account identifier and other provider details, sign-in sessions\n- Nickname, friend code, random install ID\n- Your uploaded places (house, furniture layout, shops, character look)\n- Guestbook lines you wrote and lines left in your place\n- Reports you made and reports about you, and block lists (both directions)\n- Visit records, coin ledger, request records"
+   ],
+   [
+    "What remains",
+    "- Records of coin purchases you made in other players' shops, and that other players made in yours, remain with your account number removed (so they cannot be linked to you), so that the other player does not lose the coins they received.\n- Real-money payment records are kept by Apple or Google and by the payment verification service RevenueCat. You can request deletion of records at RevenueCat by email below; transaction records that must be kept by law are requested for deletion after the retention period (5 years).\n- Progress and coins on your device are not deleted by account deletion. They are deleted when you delete the app. They are not backed up to the server and cannot be restored."
+   ],
+   [
+    "Already deleted the app? Request by email",
+    "Email mkideabox@gmail.com with the following, preferably from the email address of the account you signed in with:\n- the subject “Account deletion request”\n- how you signed in (Apple or Google) and that account's email address (the Apple relay address if you used “Hide My Email”)\n- your nickname and 8-character friend code, if you know them\n\nAfter confirming it is you, we delete the information above and reply within 7 business days."
+   ],
+   [
+    "Contact",
+    "Developer: mkideabox · Email: mkideabox@gmail.com · Privacy Policy: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "ja": {
+  "name": "日本語",
+  "title": "アカウントの削除",
+  "effective": "最終更新日",
+  "sections": [
+   [
+    "概要",
+    "Slow Afternoonはログインせずに遊ぶことができます。アカウントが作成されるのは、他のプレイヤーの空間の訪問、自分の空間の公開、ゲストブック、現金での購入を利用するためにAppleまたはGoogleでログインした場合だけです。一度もログインしたことがなければ、お客様に関する情報はサーバーに一切保存されておらず、アプリを削除すると端末内のデータもすべて消去されます。"
+   ],
+   [
+    "ゲーム内で削除する（推奨、即時）",
+    "1. ゲーム画面右上の「メニュー」をタップします。\n2. 「アカウント」欄で「アカウントを削除」をタップします。（地域選択画面の「訪問」タブ →「アカウントを削除」からも行えます。）\n3. 案内を読み、もう一度「アカウントを削除」をタップします。\n\nサーバー上の記録とログインアカウントが直ちに削除され、ログアウトされます。元に戻すことはできません。インターネット接続が必要です。"
+   ],
+   [
+    "削除される情報",
+    "- ログインアカウント：アカウント番号、メールアドレス、AppleまたはGoogleのアカウント識別子などのプロバイダー情報、ログインセッション\n- ニックネーム、フレンドコード、ランダムなインストールID\n- アップロードした空間（家、家具の配置、お店、キャラクターの見た目）\n- 自分が書いたゲストブックの一言と、自分の空間に残された一言\n- 自分が行った通報と自分に対する通報、ブロックリスト（双方向）\n- 訪問記録、コイン台帳、リクエスト記録"
+   ],
+   [
+    "残る情報",
+    "- 他のプレイヤーのお店で自分がコインで購入した記録と、自分のお店で他のプレイヤーが購入した記録は、相手が受け取ったコインを失わないよう、アカウント番号を削除した状態で残ります（お客様と結び付けることはできません）。\n- 現金決済の記録は、AppleまたはGoogle、および決済確認サービスRevenueCatが保管します。RevenueCatにある記録は下記のメールで削除を要請でき、法律で保存が義務付けられている取引記録は、保存期間（5年）の経過後に削除を依頼します。\n- 端末内の進行状況とコインは、アカウントを削除しても消去されません。アプリを削除したときに消去されます。サーバーにはバックアップされないため、復元できません。"
+   ],
+   [
+    "アプリを削除済みの場合はメールで依頼",
+    "次の内容を記載して mkideabox@gmail.com までメールをお送りください。できればログインに使ったアカウントのメールアドレスから送信してください。\n- 件名「アカウント削除依頼」\n- ログイン方法（AppleまたはGoogle）とそのアカウントのメールアドレス（「メールを非公開」を使った場合はAppleの中継用アドレス）\n- わかる場合は、ニックネームと8文字のフレンドコード\n\nご本人であることを確認したうえで上記の情報を削除し、7営業日以内に返信します。"
+   ],
+   [
+    "お問い合わせ",
+    "開発者：mkideabox · メール：mkideabox@gmail.com · プライバシーポリシー：https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "zh": {
+  "name": "简体中文",
+  "title": "删除账户",
+  "effective": "最后更新",
+  "sections": [
+   [
+    "概述",
+    "Slow Afternoon 无需登录即可游玩。只有在为了拜访其他玩家的空间、公开自己的空间、使用留言簿或进行真实货币购买而通过 Apple 或 Google 登录时，才会创建账户。如果您从未登录过，服务器上不会保存任何关于您的信息，删除应用后设备上的数据也会全部清除。"
+   ],
+   [
+    "在游戏内删除（推荐，立即生效）",
+    "1. 点击游戏画面右上角的“菜单”。\n2. 在“账户”区域点击“删除账户”。（也可以通过地区选择画面的“拜访”标签页 → “删除账户”进行。）\n3. 阅读说明后，再次点击“删除账户”。\n\n服务器上的记录和登录账户将立即删除，并退出登录。此操作无法撤销。需要连接互联网。"
+   ],
+   [
+    "将被删除的信息",
+    "- 登录账户：账户编号、电子邮件地址、Apple 或 Google 账户标识符等提供方信息、登录会话\n- 昵称、好友码、随机安装 ID\n- 您上传的空间（房屋、家具布置、店铺、角色外观）\n- 您写下的留言以及他人在您空间中留下的留言\n- 您发出的举报和针对您的举报，以及屏蔽列表（双向）\n- 拜访记录、金币账目、请求记录"
+   ],
+   [
+    "将保留的信息",
+    "- 您在其他玩家店铺中用金币购买的记录，以及其他玩家在您店铺中购买的记录，会在删除账户编号后保留（无法与您关联），以免对方玩家失去已收到的金币。\n- 真实货币付款记录由 Apple 或 Google 以及付款确认服务 RevenueCat 保存。您可以通过下方的电子邮件请求删除 RevenueCat 中的记录；依法必须保存的交易记录将在保存期限（5 年）届满后请求删除。\n- 删除账户不会清除设备上的游戏进度和金币。它们将在删除应用时清除。这些数据不会备份到服务器，无法恢复。"
+   ],
+   [
+    "已删除应用？请通过电子邮件申请",
+    "请附上以下信息发送电子邮件至 mkideabox@gmail.com，最好使用您登录时所用账户的电子邮件地址发送：\n- 主题“账户删除申请”\n- 登录方式（Apple 或 Google）及该账户的电子邮件地址（如果使用了“隐藏邮件地址”，则为 Apple 的中转地址）\n- 如果知道，请提供昵称和 8 位好友码\n\n确认是您本人后，我们将删除上述信息，并在 7 个工作日内回复。"
+   ],
+   [
+    "联系方式",
+    "开发者：mkideabox · 电子邮件：mkideabox@gmail.com · 隐私政策：https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "es": {
+  "name": "Español",
+  "title": "Eliminación de la cuenta",
+  "effective": "Última actualización",
+  "sections": [
+   [
+    "Información general",
+    "Slow Afternoon se puede jugar sin iniciar sesión. Solo se crea una cuenta si inicia sesión con Apple o Google para visitar los lugares de otros jugadores, abrir su propio lugar, usar los libros de visitas o realizar compras con dinero real. Si nunca ha iniciado sesión, no se guarda nada sobre usted en el servidor, y al eliminar la app se borran todos los datos de su dispositivo."
+   ],
+   [
+    "Eliminar en el Juego (recomendado, inmediato)",
+    "1. Toque «Menú» en la esquina superior derecha de la pantalla del juego.\n2. En el apartado «Cuenta», toque «Eliminar cuenta». (También puede usar la pestaña «Visitar» de la pantalla de selección de región → «Eliminar cuenta».)\n3. Lea el aviso y vuelva a tocar «Eliminar cuenta».\n\nSus registros del servidor y su cuenta de inicio de sesión se eliminan de inmediato y se cierra su sesión. Esta acción no se puede deshacer. Se necesita conexión a internet."
+   ],
+   [
+    "Qué se elimina",
+    "- Cuenta de inicio de sesión: número de cuenta, dirección de correo electrónico, identificador de la cuenta de Apple o Google y otros datos del proveedor, sesiones iniciadas\n- Apodo, código de amigo, identificador de instalación aleatorio\n- Los lugares que ha subido (casa, distribución de los muebles, tiendas, aspecto del personaje)\n- Las líneas de los libros de visitas que escribió y las que dejaron en su lugar\n- Las denuncias que hizo y las denuncias sobre usted, y las listas de bloqueo (en ambos sentidos)\n- Registros de visitas, libro de monedas, registros de solicitudes"
+   ],
+   [
+    "Qué se conserva",
+    "- Los registros de las compras con monedas que hizo en las tiendas de otros jugadores, y de las que otros jugadores hicieron en las suyas, se conservan sin su número de cuenta (por lo que no se pueden vincular a usted), para que el otro jugador no pierda las monedas que recibió.\n- Los registros de pagos con dinero real los conservan Apple o Google y el servicio de verificación de pagos RevenueCat. Puede solicitar la eliminación de los registros en RevenueCat por correo electrónico (ver más abajo); la eliminación de los registros de transacciones que deben conservarse por ley se solicita una vez transcurrido el plazo de conservación (5 años).\n- La eliminación de la cuenta no borra el progreso ni las monedas de su dispositivo. Se borran al eliminar la app. No se copian en el servidor y no se pueden recuperar."
+   ],
+   [
+    "¿Ya eliminó la app? Solicítelo por correo electrónico",
+    "Escriba a mkideabox@gmail.com con la siguiente información, preferiblemente desde la dirección de correo electrónico de la cuenta con la que inició sesión:\n- el asunto «Solicitud de eliminación de cuenta»\n- cómo inició sesión (Apple o Google) y la dirección de correo electrónico de esa cuenta (la dirección de reenvío de Apple si usó «Ocultar mi correo electrónico»)\n- su apodo y su código de amigo de 8 caracteres, si los conoce\n\nTras confirmar su identidad, eliminaremos la información indicada arriba y le responderemos en un plazo de 7 días hábiles."
+   ],
+   [
+    "Contacto",
+    "Desarrollador: mkideabox · Correo electrónico: mkideabox@gmail.com · Política de privacidad: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "fr": {
+  "name": "Français",
+  "title": "Suppression du compte",
+  "effective": "Dernière mise à jour",
+  "sections": [
+   [
+    "Présentation",
+    "Slow Afternoon peut être joué sans connexion. Un compte n'est créé que si vous vous connectez avec Apple ou Google pour visiter les lieux d'autres joueurs, ouvrir votre propre lieu, utiliser les livres d'or ou effectuer des achats en argent réel. Si vous ne vous êtes jamais connecté, aucune information vous concernant n'est enregistrée sur le serveur, et supprimer l'application efface toutes les données présentes sur votre appareil."
+   ],
+   [
+    "Supprimer dans le Jeu (recommandé, immédiat)",
+    "1. Touchez « Menu » en haut à droite de l'écran de jeu.\n2. Dans la section « Compte », touchez « Supprimer le compte ». (Vous pouvez aussi passer par l'onglet « Visiter » sur l'écran de sélection de la région → « Supprimer le compte ».)\n3. Lisez l'avertissement et touchez à nouveau « Supprimer le compte ».\n\nVos données sur le serveur et votre compte de connexion sont immédiatement supprimés et vous êtes déconnecté. Cette action est irréversible. Une connexion Internet est nécessaire."
+   ],
+   [
+    "Ce qui est supprimé",
+    "- Compte de connexion : numéro de compte, adresse e-mail, identifiant du compte Apple ou Google et autres informations du fournisseur, sessions de connexion\n- Pseudo, code ami, identifiant d'installation aléatoire\n- Les lieux que vous avez mis en ligne (maison, agencement des meubles, boutiques, apparence du personnage)\n- Les messages de livre d'or que vous avez écrits et ceux laissés dans votre lieu\n- Les signalements que vous avez effectués et ceux vous concernant, ainsi que les listes de blocage (dans les deux sens)\n- Enregistrements de visites, registre de pièces, enregistrements de requêtes"
+   ],
+   [
+    "Ce qui est conservé",
+    "- Les enregistrements des achats en pièces que vous avez effectués dans les boutiques d'autres joueurs, et que d'autres joueurs ont effectués dans les vôtres, sont conservés sans votre numéro de compte (ils ne peuvent donc pas vous être associés), afin que l'autre joueur ne perde pas les pièces reçues.\n- Les enregistrements des paiements en argent réel sont conservés par Apple ou Google et par le service de vérification des paiements RevenueCat. Vous pouvez demander la suppression des enregistrements détenus par RevenueCat par e-mail (voir ci-dessous) ; pour les enregistrements de transactions qui doivent être conservés en vertu de la loi, la suppression est demandée à l'issue de la durée de conservation (5 ans).\n- La suppression du compte n'efface pas la progression ni les pièces présentes sur votre appareil. Elles sont effacées lorsque vous supprimez l'application. Elles ne sont pas sauvegardées sur le serveur et ne peuvent pas être restaurées."
+   ],
+   [
+    "Application déjà supprimée ? Faites la demande par e-mail",
+    "Écrivez à mkideabox@gmail.com en indiquant les éléments suivants, de préférence depuis l'adresse e-mail du compte avec lequel vous vous êtes connecté :\n- l'objet « Demande de suppression de compte »\n- votre mode de connexion (Apple ou Google) et l'adresse e-mail de ce compte (l'adresse relais Apple si vous avez utilisé « Masquer mon adresse e-mail »)\n- votre pseudo et votre code ami de 8 caractères, si vous les connaissez\n\nAprès avoir vérifié votre identité, nous supprimerons les informations ci-dessus et vous répondrons dans un délai de 7 jours ouvrés."
+   ],
+   [
+    "Contact",
+    "Développeur : mkideabox · E-mail : mkideabox@gmail.com · Politique de confidentialité : https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "de": {
+  "name": "Deutsch",
+  "title": "Kontolöschung",
+  "effective": "Zuletzt aktualisiert",
+  "sections": [
+   [
+    "Überblick",
+    "Slow Afternoon kann ohne Anmeldung gespielt werden. Ein Konto wird nur erstellt, wenn Sie sich mit Apple oder Google anmelden, um die Orte anderer Spieler zu besuchen, Ihren eigenen Ort zu öffnen, Gästebücher zu nutzen oder Käufe mit echtem Geld zu tätigen. Wenn Sie sich nie angemeldet haben, sind keine Daten über Sie auf dem Server gespeichert, und mit dem Löschen der App werden alle Daten auf Ihrem Gerät entfernt."
+   ],
+   [
+    "Löschen im Spiel (empfohlen, sofort)",
+    "1. Tippen Sie oben rechts auf dem Spielbildschirm auf „Menü“.\n2. Tippen Sie im Bereich „Konto“ auf „Konto löschen“. (Sie können auch den Tab „Besuchen“ auf dem Regionsauswahlbildschirm → „Konto löschen“ verwenden.)\n3. Lesen Sie den Hinweis und tippen Sie noch einmal auf „Konto löschen“.\n\nIhre Serverdaten und Ihr Anmeldekonto werden sofort gelöscht, und Sie werden abgemeldet. Dies kann nicht rückgängig gemacht werden. Eine Internetverbindung ist erforderlich."
+   ],
+   [
+    "Was gelöscht wird",
+    "- Anmeldekonto: Kontonummer, E-Mail-Adresse, Apple- oder Google-Kontokennung und andere Anbieterdaten, Anmeldesitzungen\n- Spitzname, Freundescode, zufällige Installations-ID\n- Ihre hochgeladenen Orte (Haus, Möbelanordnung, Läden, Aussehen der Spielfigur)\n- Von Ihnen verfasste Gästebucheinträge und an Ihrem Ort hinterlassene Einträge\n- Von Ihnen erstellte Meldungen und Meldungen über Sie sowie Blockierlisten (in beide Richtungen)\n- Besuchsdatensätze, Münzbuch, Anfragedatensätze"
+   ],
+   [
+    "Was erhalten bleibt",
+    "- Datensätze über Münzkäufe, die Sie in den Läden anderer Spieler getätigt haben oder die andere Spieler in Ihren Läden getätigt haben, bleiben ohne Ihre Kontonummer erhalten (sodass sie Ihnen nicht zugeordnet werden können), damit der andere Spieler die erhaltenen Münzen nicht verliert.\n- Daten zu Zahlungen mit echtem Geld werden von Apple oder Google sowie vom Zahlungsprüfungsdienst RevenueCat aufbewahrt. Sie können die Löschung der Daten bei RevenueCat per E-Mail (siehe unten) beantragen; für Transaktionsdaten, die gesetzlich aufbewahrt werden müssen, wird die Löschung nach Ablauf der Aufbewahrungsfrist (5 Jahre) beantragt.\n- Spielfortschritt und Münzen auf Ihrem Gerät werden durch die Kontolöschung nicht gelöscht. Sie werden gelöscht, wenn Sie die App löschen. Sie werden nicht auf dem Server gesichert und können nicht wiederhergestellt werden."
+   ],
+   [
+    "App bereits gelöscht? Antrag per E-Mail",
+    "Senden Sie eine E-Mail mit den folgenden Angaben an mkideabox@gmail.com, möglichst von der E-Mail-Adresse des Kontos, mit dem Sie sich angemeldet haben:\n- den Betreff „Antrag auf Kontolöschung“\n- wie Sie sich angemeldet haben (Apple oder Google) und die E-Mail-Adresse dieses Kontos (die Apple-Weiterleitungsadresse, falls Sie „E-Mail-Adresse verbergen“ verwendet haben)\n- Ihren Spitznamen und Ihren 8-stelligen Freundescode, sofern bekannt\n\nNachdem wir Ihre Identität bestätigt haben, löschen wir die oben genannten Informationen und antworten innerhalb von 7 Werktagen."
+   ],
+   [
+    "Kontakt",
+    "Entwickler: mkideabox · E-Mail: mkideabox@gmail.com · Datenschutzerklärung: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "pt": {
+  "name": "Português (Brasil)",
+  "title": "Exclusão de Conta",
+  "effective": "Última atualização",
+  "sections": [
+   [
+    "Visão geral",
+    "Slow Afternoon pode ser jogado sem fazer login. Uma conta só é criada se você fizer login com a Apple ou o Google para visitar os lugares de outros jogadores, abrir o seu próprio lugar, usar livros de visitas ou fazer compras com dinheiro real. Se você nunca fez login, nada sobre você está armazenado no servidor, e excluir o app remove todos os dados do seu dispositivo."
+   ],
+   [
+    "Excluir no Jogo (recomendado, imediato)",
+    "1. Toque em “Menu” no canto superior direito da tela do jogo.\n2. Na área “Conta”, toque em “Excluir conta”. (Você também pode usar a aba “Visitar” na tela de seleção de região → “Excluir conta”.)\n3. Leia o aviso e toque em “Excluir conta” mais uma vez.\n\nSeus registros no servidor e sua conta de login são excluídos imediatamente, e você é desconectado. Isso não pode ser desfeito. É necessária uma conexão com a internet."
+   ],
+   [
+    "O que é excluído",
+    "- Conta de login: número da conta, endereço de e-mail, identificador da conta Apple ou Google e outros dados do provedor, sessões de login\n- Apelido, código de amigo, ID de instalação aleatório\n- Os lugares que você enviou (casa, disposição dos móveis, lojas, aparência do personagem)\n- As mensagens do livro de visitas que você escreveu e as mensagens deixadas no seu lugar\n- As denúncias que você fez e as denúncias sobre você, e as listas de bloqueio (nos dois sentidos)\n- Registros de visitas, livro-razão de moedas, registros de solicitações"
+   ],
+   [
+    "O que permanece",
+    "- Os registros de compras com moedas que você fez nas lojas de outros jogadores, e que outros jogadores fizeram nas suas, permanecem sem o número da sua conta (para que não possam ser vinculados a você), para que o outro jogador não perca as moedas que recebeu.\n- Os registros de pagamentos com dinheiro real são mantidos pela Apple ou pelo Google e pelo serviço de verificação de pagamentos RevenueCat. Você pode solicitar a exclusão dos registros na RevenueCat pelo e-mail abaixo; para os registros de transações que devem ser mantidos por lei, a exclusão é solicitada após o prazo de retenção (5 anos).\n- O progresso e as moedas no seu dispositivo não são excluídos com a exclusão da conta. Eles são excluídos quando você exclui o app. Eles não têm backup no servidor e não podem ser restaurados."
+   ],
+   [
+    "Já excluiu o app? Solicite por e-mail",
+    "Envie um e-mail para mkideabox@gmail.com com as informações a seguir, de preferência a partir do endereço de e-mail da conta com a qual você fez login:\n- o assunto “Solicitação de exclusão de conta”\n- como você fez login (Apple ou Google) e o endereço de e-mail dessa conta (o endereço de retransmissão da Apple, se você usou “Ocultar Meu E-mail”)\n- seu apelido e seu código de amigo de 8 caracteres, se você souber\n\nApós confirmar sua identidade, excluímos as informações acima e respondemos em até 7 dias úteis."
+   ],
+   [
+    "Contato",
+    "Desenvolvedor: mkideabox · E-mail: mkideabox@gmail.com · Política de Privacidade: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "ru": {
+  "name": "Русский",
+  "title": "Удаление аккаунта",
+  "effective": "Последнее обновление",
+  "sections": [
+   [
+    "Общие сведения",
+    "В Slow Afternoon можно играть без входа в аккаунт. Аккаунт создаётся, только если вы входите через Apple или Google, чтобы посещать места других игроков, открыть своё место, пользоваться гостевыми книгами или совершать покупки за реальные деньги. Если вы ни разу не входили, на сервере нет никаких сведений о вас, а при удалении приложения удаляются все данные на вашем устройстве."
+   ],
+   [
+    "Удаление в Игре (рекомендуется, сразу)",
+    "1. Нажмите «Меню» в правом верхнем углу игрового экрана.\n2. В разделе «Аккаунт» нажмите «Удалить аккаунт». (Также можно открыть вкладку «Визиты» на экране выбора региона → «Удалить аккаунт».)\n3. Прочитайте предупреждение и ещё раз нажмите «Удалить аккаунт».\n\nВаши записи на сервере и аккаунт для входа немедленно удаляются, и выполняется выход из аккаунта. Это действие нельзя отменить. Требуется подключение к интернету."
+   ],
+   [
+    "Что удаляется",
+    "- Аккаунт для входа: номер аккаунта, адрес электронной почты, идентификатор аккаунта Apple или Google и другие данные поставщика, сеансы входа\n- Никнейм, код друга, случайный идентификатор установки\n- Загруженные вами места (дом, расстановка мебели, магазины, внешность персонажа)\n- Записи в гостевых книгах, которые вы оставили, и записи, оставленные в вашем месте\n- Поданные вами жалобы и жалобы на вас, а также списки блокировки (в обоих направлениях)\n- Записи о визитах, учёт монет, записи запросов"
+   ],
+   [
+    "Что сохраняется",
+    "- Записи о покупках за монеты, которые вы совершили в магазинах других игроков, и которые другие игроки совершили в ваших, сохраняются без номера вашего аккаунта (поэтому их нельзя связать с вами), чтобы другой игрок не лишился полученных монет.\n- Записи о платежах реальными деньгами хранятся у Apple или Google и в сервисе проверки платежей RevenueCat. Удаление записей в RevenueCat можно запросить по электронной почте, указанной ниже; удаление записей о транзакциях, которые необходимо хранить по закону, запрашивается по истечении срока хранения (5 лет).\n- Прогресс и монеты на вашем устройстве не удаляются при удалении аккаунта. Они удаляются при удалении приложения. Они не копируются на сервер и не могут быть восстановлены."
+   ],
+   [
+    "Уже удалили приложение? Отправьте запрос по электронной почте",
+    "Напишите на mkideabox@gmail.com, указав следующее, желательно с адреса электронной почты аккаунта, через который вы входили:\n- тему «Запрос на удаление аккаунта»\n- способ входа (Apple или Google) и адрес электронной почты этого аккаунта (адрес для пересылки Apple, если вы использовали «Скрыть e-mail»)\n- ваш никнейм и 8-значный код друга, если вы их знаете\n\nПосле подтверждения вашей личности мы удалим указанную выше информацию и ответим в течение 7 рабочих дней."
+   ],
+   [
+    "Контакты",
+    "Разработчик: mkideabox · Эл. почта: mkideabox@gmail.com · Политика конфиденциальности: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ },
+ "id": {
+  "name": "Bahasa Indonesia",
+  "title": "Penghapusan Akun",
+  "effective": "Terakhir diperbarui",
+  "sections": [
+   [
+    "Ikhtisar",
+    "Slow Afternoon dapat dimainkan tanpa masuk ke akun. Akun hanya dibuat jika Anda masuk dengan Apple atau Google untuk mengunjungi tempat pemain lain, membuka tempat Anda sendiri, menggunakan buku tamu, atau melakukan pembelian dengan uang sungguhan. Jika Anda belum pernah masuk, tidak ada informasi tentang Anda yang disimpan di server, dan menghapus aplikasi akan menghapus semua data di perangkat Anda."
+   ],
+   [
+    "Hapus di dalam Game (disarankan, langsung)",
+    "1. Ketuk “Menu” di kanan atas layar game.\n2. Di bagian “Akun”, ketuk “Hapus akun”. (Anda juga dapat menggunakan tab “Kunjungan” di layar pemilihan wilayah → “Hapus akun”.)\n3. Baca pemberitahuan dan ketuk “Hapus akun” sekali lagi.\n\nCatatan Anda di server dan akun masuk Anda segera dihapus dan Anda akan dikeluarkan dari akun. Tindakan ini tidak dapat dibatalkan. Diperlukan koneksi internet."
+   ],
+   [
+    "Apa yang dihapus",
+    "- Akun masuk: nomor akun, alamat email, pengenal akun Apple atau Google dan detail penyedia lainnya, sesi masuk\n- Nama panggilan, kode teman, ID instalasi acak\n- Tempat yang Anda unggah (rumah, tata letak furnitur, toko, penampilan karakter)\n- Tulisan buku tamu yang Anda tulis dan tulisan yang ditinggalkan di tempat Anda\n- Laporan yang Anda buat dan laporan tentang Anda, serta daftar blokir (kedua arah)\n- Catatan kunjungan, buku besar koin, catatan permintaan"
+   ],
+   [
+    "Apa yang tetap disimpan",
+    "- Catatan pembelian koin yang Anda lakukan di toko pemain lain, dan yang dilakukan pemain lain di toko Anda, tetap disimpan dengan nomor akun Anda dihapus (sehingga tidak dapat ditautkan kepada Anda), agar pemain lain tidak kehilangan koin yang telah diterimanya.\n- Catatan pembayaran dengan uang sungguhan disimpan oleh Apple atau Google dan oleh layanan verifikasi pembayaran RevenueCat. Anda dapat meminta penghapusan catatan di RevenueCat melalui email di bawah; untuk catatan transaksi yang wajib disimpan menurut hukum, penghapusan diminta setelah masa penyimpanan berakhir (5 tahun).\n- Progres dan koin di perangkat Anda tidak terhapus oleh penghapusan akun. Keduanya terhapus saat Anda menghapus aplikasi. Keduanya tidak dicadangkan ke server dan tidak dapat dipulihkan."
+   ],
+   [
+    "Sudah menghapus aplikasi? Ajukan permintaan melalui email",
+    "Kirim email ke mkideabox@gmail.com dengan informasi berikut, sebaiknya dari alamat email akun yang Anda gunakan untuk masuk:\n- subjek “Permintaan penghapusan akun”\n- cara Anda masuk (Apple atau Google) dan alamat email akun tersebut (alamat relai Apple jika Anda menggunakan “Sembunyikan Email Saya”)\n- nama panggilan dan kode teman 8 karakter Anda, jika Anda mengetahuinya\n\nSetelah memastikan bahwa itu memang Anda, kami akan menghapus informasi di atas dan membalas dalam 7 hari kerja."
+   ],
+   [
+    "Kontak",
+    "Pengembang: mkideabox · Email: mkideabox@gmail.com · Kebijakan Privasi: https://rumururu.github.io/mkideabox/slow_afternoon/privacy.html"
+   ]
+  ]
+ }
+}
