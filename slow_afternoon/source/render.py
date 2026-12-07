@@ -131,6 +131,50 @@ def render_html(content: dict, page_title: str) -> str:
     return '\n'.join(lines) + '\n'
 
 
+def single_name(html_name: str, c: str) -> str:
+    """The one-language page beside the combined one: privacy.html -> privacy_en.html."""
+    stem, ext = html_name.rsplit('.', 1)
+    return f'{stem}_{c}.{ext}'
+
+
+def render_single(key: str, c: str, titles: dict) -> str:
+    """One language only, for store and in-game links in that language (owner 2026-12-08: 언어별로 따로 연결)."""
+    content = titles[key]
+    lang = content[c]
+    html_name = DOCS[key][1]
+    nav = ''.join(
+        (f'<strong>{html.escape(content[o]["name"])}</strong>' if o == c else
+         f'<a href="{single_name(html_name, o)}" hreflang="{HTML_LANG.get(o, o)}">{html.escape(content[o]["name"])}</a>')
+        for o in LANGS)
+    others = ' &middot; '.join(f'<a href="{single_name(DOCS[k][1], c)}">{html.escape(titles[k][c]["title"])}</a>' for k in DOCS)
+    lines = [
+        '<!DOCTYPE html>',
+        f'<html lang="{HTML_LANG.get(c, c)}">',
+        '<head>',
+        '<meta charset="UTF-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
+        f'<title>{html.escape(lang["title"])} - {APP_NAME}</title>',
+        f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}{html_name}">',
+        '<style>',
+        CSS,
+        '</style>',
+        '</head>',
+        '<body>',
+        f'<nav>{nav}</nav>',
+        f'<h1>{html.escape(lang["title"])}</h1>',
+        f'<p class="meta">{APP_NAME} &middot; <code>{PACKAGE}</code><br>',
+        f'{DEVELOPER} &middot; <a href="mailto:{EMAIL}">{EMAIL}</a> &middot; <a href="https://mkideabox.com">mkideabox.com</a><br>',
+        f'{html.escape(effective(lang))}<br>',
+        f'{others}</p>',
+    ]
+    for i, (heading, body) in enumerate(lang['sections'], 1):
+        lines.append(f'<h2>{i}. {html.escape(heading)}</h2>')
+        for para in body.split('\n\n'):
+            lines.append(render_para(para))
+    lines += ['</body>', '</html>']
+    return '\n'.join(lines) + '\n'
+
+
 def render_md(lang: dict, public_url: str, game_doc: bool) -> str:
     out = [f'# {lang["title"]} (느린 오후)', '']
     if game_doc:
@@ -148,8 +192,9 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('--md-out', help='게임 저장소용 개인정보처리방침 md 경로 (선택)')
     a = ap.parse_args()
+    titles = {k: json.loads((HERE / v[0]).read_text(encoding='utf-8')) for k, v in DOCS.items()}
     for key, (src, html_name, md_name, title) in DOCS.items():
-        content = json.loads((HERE / src).read_text(encoding='utf-8'))
+        content = titles[key]
         assert list(content) == LANGS, (src, list(content))
         for c in LANGS:
             assert len(content[c]['sections']) == len(content['ko']['sections']), (src, c)
@@ -158,7 +203,9 @@ def main() -> None:
             (OUT_DIR / md_name).write_text(render_md(content['ko'], BASE_URL + html_name, False), encoding='utf-8')
         if key == 'privacy' and a.md_out:
             Path(a.md_out).write_text(render_md(content['ko'], BASE_URL + html_name, True), encoding='utf-8')
-        print(f'{html_name}: {len(LANGS)} languages, {len(content["ko"]["sections"])} sections')
+        for c in LANGS:
+            (OUT_DIR / single_name(html_name, c)).write_text(render_single(key, c, titles), encoding='utf-8')
+        print(f'{html_name}: {len(LANGS)} languages (+ one page each), {len(content["ko"]["sections"])} sections')
 
 
 if __name__ == '__main__':
