@@ -29,7 +29,9 @@ APP_NAME = '느린 오후 (Slow Afternoon)'
 PACKAGE = 'com.mkideabox.myparadise.jeju'
 DEVELOPER = 'mkideabox'
 EMAIL = 'mkideabox@gmail.com'
-EFFECTIVE_DATE = '2026-12-07'
+# 문서별 시행일. 내용을 바꾼 문서만 날짜를 올린다 (2026-12-11: 개인정보처리방침만 바뀜).
+EFFECTIVE_DATES = {'privacy': '2026-12-11', 'delete': '2026-12-07', 'terms': '2026-12-07'}
+EFFECTIVE_DATE = EFFECTIVE_DATES['privacy']  # 렌더 중인 문서의 시행일 (main 이 문서마다 바꾼다)
 BASE_URL = 'https://rumururu.github.io/mkideabox/slow_afternoon/'
 LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'de', 'pt', 'ru', 'id']
 HTML_LANG = {'zh': 'zh-Hans', 'pt': 'pt-BR'}  # <section lang> 값이 언어 코드와 다른 경우
@@ -189,11 +191,13 @@ def render_md(lang: dict, public_url: str, game_doc: bool) -> str:
 
 
 def main() -> None:
+    global EFFECTIVE_DATE
     ap = argparse.ArgumentParser()
     ap.add_argument('--md-out', help='게임 저장소용 개인정보처리방침 md 경로 (선택)')
     a = ap.parse_args()
     titles = {k: json.loads((HERE / v[0]).read_text(encoding='utf-8')) for k, v in DOCS.items()}
     for key, (src, html_name, md_name, title) in DOCS.items():
+        EFFECTIVE_DATE = EFFECTIVE_DATES[key]
         content = titles[key]
         assert list(content) == LANGS, (src, list(content))
         for c in LANGS:
