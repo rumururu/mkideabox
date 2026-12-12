@@ -6,7 +6,7 @@
     "sections": [
       [
         "요약",
-        "무림유랑기(이하 \"게임\")는 회원가입이나 로그인이 없고, 개발자가 운영하는 서버도, 분석 도구·오류 보고 도구도 없습니다. 게임 진행 상황과 설정은 기기 안에만 저장되며 개발자는 이를 받거나 볼 수 없습니다. 정보가 기기 밖으로 나가는 경우는 세 가지입니다. 첫째, 게임은 옥 상점에서 고를 수 있는 보상형 광고를 Google AdMob으로 보여 주며, 이를 위해 Google이 광고 ID 같은 기기 정보를 처리합니다. 둘째, 상점에서 선택형 인앱 상품을 사면 Google Play 또는 Apple App Store가 결제를 처리합니다. 셋째, 플레이어가 직접 문의 메일을 보내면 그 메일을 받습니다. 결제하거나 광고를 보지 않아도 게임 전체를 즐길 수 있습니다."
+        "무림유랑기(이하 \"게임\")는 회원가입이나 로그인이 없고, 분석 도구·오류 보고 도구도 없습니다. 게임 진행 상황과 설정은 기기 안에만 저장되며 개발자는 이를 받거나 볼 수 없습니다. 정보가 기기 밖으로 나가는 경우는 네 가지입니다. 첫째, 게임은 옥 상점에서 고를 수 있는 보상형 광고를 Google AdMob으로 보여 주며, 이를 위해 Google이 광고 ID 같은 기기 정보를 처리합니다. 둘째, 상점에서 선택형 인앱 상품을 사면 Google Play 또는 Apple App Store가 결제를 처리합니다. 셋째, 플레이어가 직접 문의 메일을 보내면 그 메일을 받습니다. 넷째, 플레이어가 지도 메뉴의 「알리기」로 신고를 보내면 신고 내용이 개발자 서버로 갑니다. 결제하거나 광고를 보지 않아도 게임 전체를 즐길 수 있습니다."
       ],
       [
         "기기에 저장하는 정보",
@@ -29,12 +29,16 @@
         "설정의 문의하기로 메일을 보내면 보낸 이메일 주소와 메일 내용(사용자가 적은 내용, 앱 버전·기기 모델·운영체제 버전)을 받습니다. 이 정보는 답변과 문제 해결에만 쓰며, 처리가 끝난 뒤 1년이 지나면 지웁니다."
       ],
       [
+        "「알리기」 신고와 우편함 (선택)",
+        "지도 메뉴의 「알리기」로 신고를 보낼 때만, 메뉴를 열기 직전의 게임 화면 사진(사용자가 그린 표시 포함), 사용자가 적은 글, 게임 안 자리(지역·장소·날), 앱 버전·기기 종류(Android/iOS)·언어·화면 크기, 앱이 처음 신고할 때 만든 무작위 설치 번호를 개발자 서버(Supabase, 대한민국 서울)로 보냅니다. 이름·이메일·광고 ID·기기 ID는 보내지 않습니다.\n\n신고는 오류를 찾고 고치는 데만 씁니다. Anthropic PBC(미국)의 AI가 신고 글과 사진을 먼저 분류하고(처리 위탁·국외 이전), 판정과 보상은 개발자가 합니다. 판정 결과와 보상(옥)은 그 기기의 우편함으로 보냅니다.\n\n신고와 판정은 받은 날부터 30일 뒤 서버와 개발자 컴퓨터에서 지웁니다. 30일 안에 받지 않은 보상도 함께 지워집니다. 더 일찍 지우기를 원하면 아래 이메일로 요청해 주세요."
+      ],
+      [
         "정보의 국외 이전",
-        "광고와 결제를 위해 위 정보가 Google LLC(미국) 또는 Apple Inc.(미국)로 전송·처리될 수 있습니다. 전송은 광고를 보거나 결제할 때 인터넷을 통해 이루어지며, 각 회사의 개인정보처리방침에 따라 보관됩니다."
+        "광고와 결제를 위해 위 정보가 Google LLC(미국) 또는 Apple Inc.(미국)로 전송·처리될 수 있습니다. 전송은 광고를 보거나 결제할 때 인터넷을 통해 이루어지며, 각 회사의 개인정보처리방침에 따라 보관됩니다. 「알리기」 신고를 분류하기 위해 신고 글과 사진이 Anthropic PBC(미국)로 전송·처리됩니다. 전송은 분류할 때 인터넷을 통해 이루어지며, Anthropic의 정책에 따라 보관됩니다."
       ],
       [
         "사용자의 권리와 삭제",
-        "게임 데이터는 기기 안에만 있으므로 앱을 삭제하거나 설정의 '저장 지우기'로 언제든 삭제할 수 있습니다. 광고 관련 정보는 위 '광고' 항목의 방법으로 재설정하거나 동의를 철회할 수 있습니다. 개발자에게 보낸 문의 메일의 삭제를 원하면 아래 이메일로 요청해 주세요."
+        "게임 데이터는 기기 안에만 있으므로 앱을 삭제하거나 설정의 '저장 지우기'로 언제든 삭제할 수 있습니다. 광고 관련 정보는 위 '광고' 항목의 방법으로 재설정하거나 동의를 철회할 수 있습니다. 개발자에게 보낸 문의 메일이나 「알리기」 신고의 삭제를 원하면 아래 이메일로 요청해 주세요."
       ],
       [
         "방침의 변경과 연락처",
@@ -49,7 +53,7 @@
     "sections": [
       [
         "Summary",
-        "Murim Wanderer (the \"Game\") has no sign-up or login, no developer-run server, and no analytics or crash-reporting tools. Your progress and settings are stored only on your device, and the developer cannot receive or see them. Information leaves your device in three cases. First, the Game shows optional rewarded ads from Google AdMob in the jade shop, for which Google processes device information such as the advertising ID. Second, if you buy an optional in-app item, Google Play or the Apple App Store processes the payment. Third, if you choose to email us, we receive that email. You can enjoy the whole Game without paying or watching ads."
+        "Murim Wanderer (the \"Game\") has no sign-up or login, and it has no analytics or crash-reporting tools. Your game progress and settings are stored only on your device, and the developer cannot receive or see them. Information leaves your device in only four cases. First, the Game shows rewarded ads that you can choose to watch in the jade shop, using Google AdMob. For this, Google processes device information such as your advertising ID. Second, if you buy an optional in-app item in the shop, Google Play or the Apple App Store processes the payment. Third, if you send an inquiry email yourself, we receive that email. Fourth, if you send a report through \"Report\" in the map menu, the contents of the report are sent to the developer's server. You can enjoy the entire Game without making any purchases or watching any ads."
       ],
       [
         "Information stored on your device",
@@ -72,12 +76,16 @@
         "If you email us from Contact in Settings, we receive your email address and the message (what you wrote, plus app version, device model and OS version). We use it only to reply and fix problems, and delete it one year after the matter is closed."
       ],
       [
+        "\"Report\" Reports and \"Mailbox\" (Optional)",
+        "Only when you send a report through \"Report\" in the map menu, the following is sent to the developer's server (Supabase, Seoul, Republic of Korea): a screenshot of the game screen just before the menu was opened (including any marks you drew), the text you wrote, your location in the game (region, place, day), the app version, device type (Android/iOS), language, screen size, and a random installation number the app created when you first sent a report. Your name, email, advertising ID, and device ID are not sent.\n\nReports are used only to find and fix bugs. An AI from Anthropic PBC (United States) first classifies the report text and screenshot (processing outsourcing and overseas transfer), and the developer makes the final decision and awards any reward. The decision and reward (jade) are sent to that device's \"Mailbox\".\n\nReports and decisions are deleted from the server and the developer's computer 30 days after they are received. Any rewards not collected within 30 days are deleted as well. If you want them deleted sooner, please request it at the email address below."
+      ],
+      [
         "International transfer",
-        "For ads and payments, the information above may be transferred to and processed by Google LLC (USA) or Apple Inc. (USA). Transfers happen over the internet when you watch an ad or make a purchase, and the data is kept under each company's privacy policy."
+        "For ads and payments, the information above may be transferred to and processed by Google LLC (United States) or Apple Inc. (United States). Transfers take place over the internet when you watch an ad or make a payment, and the information is retained in accordance with each company's privacy policy. To classify \"Report\" reports, the report text and screenshot are transferred to and processed by Anthropic PBC (United States). Transfers take place over the internet at the time of classification, and the information is retained in accordance with Anthropic's policies."
       ],
       [
         "Your rights and deletion",
-        "Game data exists only on your device, so you can delete it at any time by uninstalling the app or using 'Erase save' in Settings. Ad-related data can be reset, or consent withdrawn, as described under Advertising. To have a support email you sent us deleted, write to the address below."
+        "Game data exists only on your device, so you can delete it at any time by uninstalling the app or using \"Clear Save\" in the settings. For advertising-related information, you can reset it or withdraw your consent using the methods described in the \"Ads\" section above. If you want an inquiry email you sent to the developer or a \"Report\" report deleted, please request it at the email address below."
       ],
       [
         "Changes and contact",
@@ -92,7 +100,7 @@
     "sections": [
       [
         "概要",
-        "武林流浪記（以下「本ゲーム」）には会員登録やログインがなく、開発者が運営するサーバーや、分析・クラッシュレポートのツールもありません。進行状況と設定は端末の中だけに保存され、開発者が受け取ったり見たりすることはできません。情報が端末の外に出るのは次の三つの場合です。第一に、翡翠ショップで選べるリワード広告を Google AdMob で表示するため、Google が広告 ID などの端末情報を処理します。第二に、ショップで任意のアプリ内アイテムを購入すると、Google Play または Apple App Store が決済を処理します。第三に、プレイヤーが自らお問い合わせメールを送った場合、そのメールを受け取ります。課金や広告視聴をしなくても、ゲームのすべてを楽しめます。"
+        "無林流浪記(以下「本ゲーム」)には、会員登録やログインがなく、分析ツールやエラー報告ツールもありません。ゲームの進行状況と設定は端末内にのみ保存され、開発者がそれらを受け取ったり見たりすることはできません。情報が端末の外に出る場合は次の4つです。1つ目は、本ゲームがジェイド(玉)ショップで選べるリワード広告をGoogle AdMobで表示する場合で、そのためにGoogleが広告IDなどの端末情報を処理します。2つ目は、ショップで任意のアプリ内アイテムを購入した場合で、決済はGoogle PlayまたはApple App Storeが処理します。3つ目は、プレイヤーが自らお問い合わせメールを送った場合で、そのメールを受信します。4つ目は、プレイヤーがマップメニューの「報告」から報告を送った場合で、報告内容が開発者のサーバーに送られます。課金や広告視聴をしなくても、ゲーム全体を楽しめます。"
       ],
       [
         "端末に保存する情報",
@@ -115,12 +123,16 @@
         "設定のお問い合わせからメールを送ると、送信元のメールアドレスとメールの内容（ご記入内容、アプリのバージョン・端末の機種・OS のバージョン）を受け取ります。この情報は返信と問題解決にのみ使い、対応完了から1年後に削除します。"
       ],
       [
+        "「報告」による報告と「郵便箱」(任意)",
+        "マップメニューの「報告」から報告を送るときに限り、メニューを開く直前のゲーム画面のスクリーンショット(ユーザーが描いた書き込みを含む)、ユーザーが入力した文章、ゲーム内の位置(地域・場所・日)、アプリのバージョン・端末の種類(Android/iOS)・言語・画面サイズ、アプリが初めて報告を送る際に作成したランダムなインストール番号を、開発者のサーバー(Supabase、大韓民国ソウル)に送信します。名前、メールアドレス、広告ID、端末IDは送信しません。\n\n報告は、不具合の発見と修正のためにのみ使用します。Anthropic PBC(米国)のAIが報告の文章と画像を先に分類し(処理委託・国外移転)、判定と報酬は開発者が行います。判定結果と報酬(ジェイド)は、その端末の「郵便箱」に送られます。\n\n報告と判定は、受信日から30日後にサーバーおよび開発者のコンピューターから削除します。30日以内に受け取られなかった報酬も一緒に削除されます。それより早い削除をご希望の場合は、下記のメールアドレスまでご連絡ください。"
+      ],
+      [
         "情報の国外移転",
-        "広告と決済のため、上記の情報が Google LLC（米国）または Apple Inc.（米国）に送信・処理されることがあります。送信は広告の視聴や購入の際にインターネットを通じて行われ、各社のプライバシーポリシーに従って保管されます。"
+        "広告と決済のために、上記の情報がGoogle LLC(米国)またはApple Inc.(米国)に送信・処理される場合があります。送信は、広告の視聴時や決済時にインターネットを通じて行われ、各社のプライバシーポリシーに従って保管されます。「報告」による報告を分類するため、報告の文章と画像がAnthropic PBC(米国)に送信・処理されます。送信は、分類時にインターネットを通じて行われ、Anthropicのポリシーに従って保管されます。"
       ],
       [
         "利用者の権利と削除",
-        "ゲームデータは端末の中にしかないため、アプリの削除や設定の「セーブを消す」でいつでも削除できます。広告に関する情報は「広告」の項の方法でリセットしたり同意を撤回したりできます。開発者に送ったお問い合わせメールの削除をご希望の場合は、下記のメールアドレスまでご連絡ください。"
+        "ゲームデータは端末内にのみ存在するため、アプリを削除するか、設定の「保存データを消去」からいつでも削除できます。広告関連の情報は、上記「広告」の項目に記載の方法でリセットしたり、同意を撤回したりできます。開発者に送ったお問い合わせメールや「報告」による報告の削除をご希望の場合は、下記のメールアドレスまでご連絡ください。"
       ],
       [
         "ポリシーの変更と連絡先",
@@ -135,7 +147,7 @@
     "sections": [
       [
         "概要",
-        "武林游侠记（以下称“本游戏”）没有注册或登录，没有开发者运营的服务器，也没有分析或崩溃报告工具。游戏进度和设置只保存在你的设备中，开发者无法接收或查看。信息只在以下三种情况下离开设备：第一，本游戏在玉石商店中通过 Google AdMob 展示可选的激励广告，为此 Google 会处理广告 ID 等设备信息；第二，在商店购买可选的应用内物品时，由 Google Play 或 Apple App Store 处理付款；第三，玩家主动发送咨询邮件时，我们会收到该邮件。不付费、不看广告也可以体验完整的游戏。"
+        "《无林流浪记》(以下简称“本游戏”)没有注册或登录功能,也没有分析工具和错误报告工具。游戏进度和设置仅保存在设备内,开发者无法接收或查看。信息离开设备的情况有四种。第一,本游戏通过 Google AdMob 展示可在玉商店中选择观看的奖励广告,为此 Google 会处理广告 ID 等设备信息。第二,在商店购买可选的应用内商品时,由 Google Play 或 Apple App Store 处理支付。第三,玩家主动发送咨询邮件时,我们会收到该邮件。第四,玩家通过地图菜单中的“反馈”发送报告时,报告内容会发送到开发者服务器。即使不付费或不观看广告,也可以畅玩整个游戏。"
       ],
       [
         "保存在设备上的信息",
@@ -158,12 +170,16 @@
         "通过设置中的“联系我们”发送邮件时，我们会收到你的邮箱地址和邮件内容（你填写的内容以及应用版本、设备型号和系统版本）。这些信息仅用于回复和解决问题，并在处理完成一年后删除。"
       ],
       [
+        "“反馈”报告与“信箱”(可选)",
+        "仅在通过地图菜单中的“反馈”发送报告时,才会将打开菜单前一刻的游戏画面截图(包括用户绘制的标记)、用户填写的文字、游戏内位置(地区、地点、日期)、应用版本、设备类型(Android/iOS)、语言、屏幕尺寸,以及应用首次发送报告时生成的随机安装编号发送到开发者服务器(Supabase,韩国首尔)。不会发送姓名、电子邮件、广告 ID 和设备 ID。\n\n报告仅用于查找和修复错误。Anthropic PBC(美国)的 AI 会先对报告文字和截图进行分类(委托处理、跨境传输),判定和奖励由开发者负责。判定结果和奖励(玉)会发送到该设备的“信箱”。\n\n报告和判定结果将在收到之日起 30 天后从服务器和开发者的电脑中删除。30 天内未领取的奖励也会一并删除。如希望提前删除,请通过下方电子邮件提出申请。"
+      ],
+      [
         "信息的跨境传输",
-        "为了广告和付款，上述信息可能会被传输给 Google LLC（美国）或 Apple Inc.（美国）并由其处理。传输在你观看广告或购买时通过互联网进行，并依照各公司的隐私政策保存。"
+        "为了广告和支付,上述信息可能会被传输至 Google LLC(美国)或 Apple Inc.(美国)并由其处理。传输在观看广告或支付时通过互联网进行,并依照各公司的隐私政策保存。为了对“反馈”报告进行分类,报告文字和截图会被传输至 Anthropic PBC(美国)并由其处理。传输在分类时通过互联网进行,并依照 Anthropic 的政策保存。"
       ],
       [
         "你的权利与删除",
-        "游戏数据只存在于你的设备中，你可以随时通过卸载应用或在设置中使用“删除存档”来删除。广告相关信息可以按“广告”一节所述的方法重置或撤回同意。如需删除你发给开发者的咨询邮件，请发邮件至下方地址。"
+        "游戏数据仅存在于设备内,因此您可以随时通过删除应用或使用设置中的“清除存储”来删除。与广告相关的信息,可按上文“广告”部分的方法重置或撤回同意。如希望删除已发送给开发者的咨询邮件或“反馈”报告,请通过下方电子邮件提出申请。"
       ],
       [
         "政策变更与联系方式",
@@ -178,7 +194,7 @@
     "sections": [
       [
         "Zusammenfassung",
-        "Murim Wanderer (das „Spiel“) hat keine Registrierung oder Anmeldung, keinen vom Entwickler betriebenen Server und keine Analyse- oder Absturzberichts-Tools. Spielstand und Einstellungen werden nur auf deinem Gerät gespeichert; der Entwickler kann sie weder empfangen noch einsehen. Informationen verlassen dein Gerät nur in drei Fällen: Erstens zeigt das Spiel im Jade-Laden optionale Belohnungsanzeigen von Google AdMob, wofür Google Geräteinformationen wie die Werbe-ID verarbeitet. Zweitens verarbeitet Google Play oder der Apple App Store die Zahlung, wenn du einen optionalen In-App-Artikel kaufst. Drittens erhalten wir deine E-Mail, wenn du uns von dir aus schreibst. Du kannst das gesamte Spiel ohne Zahlung und ohne Werbung genießen."
+        "Murim Wanderer (im Folgenden „Spiel“) hat weder Registrierung noch Login und verwendet keine Analyse- oder Fehlerberichtstools. Spielfortschritt und Einstellungen werden nur auf dem Gerät gespeichert; der Entwickler kann sie weder empfangen noch einsehen. Es gibt vier Fälle, in denen Daten das Gerät verlassen. Erstens zeigt das Spiel über Google AdMob Belohnungsvideos, die im Jade-Shop freiwillig gewählt werden können; dafür verarbeitet Google Gerätedaten wie die Werbe-ID. Zweitens wickelt Google Play oder der Apple App Store die Zahlung ab, wenn Sie im Shop optionale In-App-Artikel kaufen. Drittens erhalten wir Ihre E-Mail, wenn Sie uns selbst eine Anfrage senden. Viertens gelangt der Inhalt Ihrer Meldung auf den Server des Entwicklers, wenn Sie über „Melden“ im Kartenmenü eine Meldung senden. Sie können das gesamte Spiel genießen, ohne etwas zu kaufen oder Werbung anzusehen."
       ],
       [
         "Auf dem Gerät gespeicherte Daten",
@@ -201,12 +217,16 @@
         "Wenn du uns über „Kontakt“ in den Einstellungen schreibst, erhalten wir deine E-Mail-Adresse und die Nachricht (deinen Text sowie App-Version, Gerätemodell und Betriebssystemversion). Wir nutzen sie nur zur Antwort und Fehlerbehebung und löschen sie ein Jahr nach Abschluss des Anliegens."
       ],
       [
+        "Meldungen über „Melden“ und „Postfach“ (optional)",
+        "Nur wenn Sie über „Melden“ im Kartenmenü eine Meldung senden, werden folgende Daten an den Server des Entwicklers (Supabase, Seoul, Südkorea) übermittelt: ein Bildschirmfoto des Spiels unmittelbar vor dem Öffnen des Menüs (einschließlich Ihrer eigenen Markierungen), Ihr eingegebener Text, die Position im Spiel (Region, Ort, Tag), App-Version, Gerätetyp (Android/iOS), Sprache, Bildschirmgröße sowie eine zufällige Installationsnummer, die die App bei der ersten Meldung erzeugt hat. Name, E-Mail, Werbe-ID und Geräte-ID werden nicht übermittelt.\n\nMeldungen werden ausschließlich zum Auffinden und Beheben von Fehlern verwendet. Eine KI von Anthropic PBC (USA) klassifiziert Meldetext und Foto zunächst (Auftragsverarbeitung, Übermittlung ins Ausland); die Bewertung und die Belohnung übernimmt der Entwickler. Das Ergebnis und die Belohnung (Jade) werden an das „Postfach“ dieses Geräts gesendet.\n\nMeldungen und Bewertungen werden 30 Tage nach Eingang vom Server und vom Computer des Entwicklers gelöscht. Belohnungen, die innerhalb von 30 Tagen nicht abgeholt wurden, werden ebenfalls gelöscht. Wenn Sie eine frühere Löschung wünschen, bitten wir um eine Anfrage an die unten genannte E-Mail-Adresse."
+      ],
+      [
         "Übermittlung ins Ausland",
-        "Für Werbung und Zahlungen können die oben genannten Daten an Google LLC (USA) oder Apple Inc. (USA) übermittelt und dort verarbeitet werden. Die Übermittlung erfolgt über das Internet, wenn du Werbung ansiehst oder etwas kaufst, und die Daten werden nach den Datenschutzrichtlinien des jeweiligen Unternehmens aufbewahrt."
+        "Für Werbung und Zahlungen können die oben genannten Daten an Google LLC (USA) oder Apple Inc. (USA) übermittelt und dort verarbeitet werden. Die Übermittlung erfolgt über das Internet, wenn Sie Werbung ansehen oder bezahlen, und die Daten werden gemäß der Datenschutzerklärung des jeweiligen Unternehmens aufbewahrt. Zur Klassifizierung von Meldungen über „Melden“ werden Meldetext und Foto an Anthropic PBC (USA) übermittelt und dort verarbeitet. Die Übermittlung erfolgt über das Internet zum Zeitpunkt der Klassifizierung, und die Daten werden gemäß den Richtlinien von Anthropic aufbewahrt."
       ],
       [
         "Deine Rechte und Löschung",
-        "Spieldaten gibt es nur auf deinem Gerät; du kannst sie jederzeit durch Deinstallieren der App oder „Spielstand löschen“ in den Einstellungen löschen. Werbebezogene Daten kannst du wie unter „Werbung“ beschrieben zurücksetzen oder deine Einwilligung widerrufen. Möchtest du eine an uns gesendete Support-E-Mail löschen lassen, schreib an die unten genannte Adresse."
+        "Da die Spieldaten nur auf dem Gerät liegen, können Sie sie jederzeit löschen, indem Sie die App deinstallieren oder in den Einstellungen „Speicher löschen“ wählen. Werbebezogene Daten können Sie mit den im Abschnitt „Werbung“ oben beschriebenen Methoden zurücksetzen oder Ihre Einwilligung widerrufen. Wenn Sie die Löschung einer an den Entwickler gesendeten Anfrage-E-Mail oder einer Meldung über „Melden“ wünschen, bitten wir um eine Anfrage an die unten genannte E-Mail-Adresse."
       ],
       [
         "Änderungen und Kontakt",
@@ -221,7 +241,7 @@
     "sections": [
       [
         "Résumé",
-        "Murim Wanderer (le « Jeu ») n'a ni inscription ni connexion, aucun serveur exploité par le développeur et aucun outil d'analyse ou de rapport de plantage. Votre progression et vos réglages sont enregistrés uniquement sur votre appareil ; le développeur ne peut ni les recevoir ni les consulter. Des informations quittent votre appareil dans trois cas seulement. D'abord, le Jeu affiche dans la boutique de jade des publicités avec récompense facultatives de Google AdMob, pour lesquelles Google traite des informations de l'appareil comme l'identifiant publicitaire. Ensuite, si vous achetez un article intégré facultatif, Google Play ou l'App Store d'Apple traite le paiement. Enfin, si vous nous écrivez de vous-même, nous recevons votre e-mail. Vous pouvez profiter de tout le Jeu sans payer ni regarder de publicité."
+        "Murim Wanderer (ci-après « le jeu ») n'exige ni inscription ni connexion, et n'utilise aucun outil d'analyse ni de rapport d'erreurs. La progression et les paramètres du jeu sont enregistrés uniquement sur votre appareil ; le développeur ne peut ni les recevoir ni les consulter. Des informations quittent l'appareil dans quatre cas. Premièrement, le jeu affiche, via Google AdMob, des publicités avec récompense que vous pouvez choisir dans la boutique de jade ; pour cela, Google traite des informations sur l'appareil, comme l'identifiant publicitaire. Deuxièmement, si vous achetez un article facultatif intégré dans la boutique, le paiement est traité par Google Play ou l'Apple App Store. Troisièmement, si vous envoyez vous-même un e-mail de demande, nous recevons cet e-mail. Quatrièmement, si vous envoyez un signalement avec « Signaler » dans le menu de la carte, son contenu est transmis au serveur du développeur. Vous pouvez profiter de tout le jeu sans effectuer d'achat ni regarder de publicité."
       ],
       [
         "Informations stockées sur l'appareil",
@@ -244,12 +264,16 @@
         "Si vous nous écrivez via « Contact » dans les réglages, nous recevons votre adresse e-mail et le message (ce que vous avez écrit, ainsi que la version de l'application, le modèle de l'appareil et la version du système). Nous l'utilisons uniquement pour répondre et résoudre les problèmes, et le supprimons un an après la clôture de la demande."
       ],
       [
+        "Signalements « Signaler » et « Courrier » (facultatif)",
+        "Uniquement lorsque vous envoyez un signalement avec « Signaler » dans le menu de la carte, les éléments suivants sont transmis au serveur du développeur (Supabase, Séoul, Corée du Sud) : une capture de l'écran de jeu juste avant l'ouverture du menu (y compris les marques que vous avez dessinées), le texte que vous avez saisi, votre position dans le jeu (région, lieu, jour), la version de l'application, le type d'appareil (Android/iOS), la langue, la taille de l'écran, ainsi qu'un numéro d'installation aléatoire créé par l'application lors du premier signalement. Votre nom, votre e-mail, votre identifiant publicitaire et votre identifiant d'appareil ne sont pas transmis.\n\nLes signalements servent uniquement à repérer et corriger les erreurs. Une IA d'Anthropic PBC (États-Unis) classe d'abord le texte et la capture du signalement (sous-traitance et transfert à l'étranger) ; le verdict et la récompense relèvent du développeur. Le résultat du verdict et la récompense (jade) sont envoyés dans le « Courrier » de cet appareil.\n\nLes signalements et verdicts sont supprimés du serveur et de l'ordinateur du développeur 30 jours après leur réception. Les récompenses non récupérées dans ce délai de 30 jours sont également supprimées. Si vous souhaitez une suppression plus rapide, veuillez en faire la demande à l'adresse e-mail ci-dessous."
+      ],
+      [
         "Transfert international",
-        "Pour la publicité et les paiements, les informations ci-dessus peuvent être transférées à Google LLC (États-Unis) ou Apple Inc. (États-Unis) et traitées par ces sociétés. Les transferts ont lieu par Internet lorsque vous regardez une publicité ou effectuez un achat, et les données sont conservées selon la politique de confidentialité de chaque société."
+        "Pour les publicités et les paiements, les informations ci-dessus peuvent être transmises et traitées par Google LLC (États-Unis) ou Apple Inc. (États-Unis). Le transfert s'effectue via Internet lorsque vous regardez une publicité ou effectuez un paiement, et les données sont conservées conformément à la politique de confidentialité de chaque entreprise. Pour classer les signalements « Signaler », le texte et la capture du signalement sont transmis et traités par Anthropic PBC (États-Unis). Le transfert s'effectue via Internet au moment du classement, et les données sont conservées conformément aux politiques d'Anthropic."
       ],
       [
         "Vos droits et la suppression",
-        "Les données du jeu n'existent que sur votre appareil : vous pouvez les supprimer à tout moment en désinstallant l'application ou en utilisant « Effacer la sauvegarde » dans les réglages. Les données liées à la publicité peuvent être réinitialisées, ou le consentement retiré, comme indiqué dans la section Publicité. Pour faire supprimer un e-mail d'assistance que vous nous avez envoyé, écrivez à l'adresse ci-dessous."
+        "Les données du jeu se trouvent uniquement sur votre appareil ; vous pouvez donc les supprimer à tout moment en désinstallant l'application ou avec « Effacer la sauvegarde » dans les paramètres. Les informations liées à la publicité peuvent être réinitialisées, ou votre consentement retiré, selon la méthode indiquée dans la section « Publicité » ci-dessus. Pour demander la suppression d'un e-mail de demande envoyé au développeur ou d'un signalement « Signaler », veuillez écrire à l'adresse e-mail ci-dessous."
       ],
       [
         "Modifications et contact",
@@ -264,7 +288,7 @@
     "sections": [
       [
         "Resumen",
-        "Murim Wanderer (el «Juego») no tiene registro ni inicio de sesión, ni servidor gestionado por el desarrollador, ni herramientas de análisis o de informes de fallos. Tu progreso y tus ajustes se guardan solo en tu dispositivo y el desarrollador no puede recibirlos ni verlos. La información sale de tu dispositivo solo en tres casos. Primero, el Juego muestra en la tienda de jade anuncios con recompensa opcionales de Google AdMob, para lo cual Google procesa información del dispositivo como el ID de publicidad. Segundo, si compras un artículo opcional dentro de la app, Google Play o el App Store de Apple procesan el pago. Tercero, si decides escribirnos, recibimos ese correo. Puedes disfrutar de todo el Juego sin pagar ni ver anuncios."
+        "Murim Wanderer (en adelante, el \"juego\") no tiene registro ni inicio de sesión, y tampoco cuenta con herramientas de análisis ni de informes de errores. El progreso del juego y los ajustes se guardan solo en tu dispositivo, y el desarrollador no puede recibirlos ni verlos. La información sale del dispositivo en cuatro casos. Primero, el juego muestra anuncios recompensados opcionales, que puedes elegir en la tienda de jade, mediante Google AdMob; para ello, Google procesa datos del dispositivo, como el ID de publicidad. Segundo, si compras un producto opcional dentro de la aplicación en la tienda, Google Play o Apple App Store procesa el pago. Tercero, si envías un correo de consulta por tu cuenta, recibimos ese correo. Cuarto, si envías un aviso con \"Avisar\" en el menú del mapa, el contenido del aviso se envía al servidor del desarrollador. Puedes disfrutar del juego completo sin realizar compras ni ver anuncios."
       ],
       [
         "Información guardada en el dispositivo",
@@ -287,12 +311,16 @@
         "Si nos escribes desde «Contacto» en Ajustes, recibimos tu dirección de correo y el mensaje (lo que escribiste, junto con la versión de la app, el modelo del dispositivo y la versión del sistema). Lo usamos solo para responder y resolver problemas, y lo borramos un año después de cerrar el asunto."
       ],
       [
+        "Avisos con \"Avisar\" y \"Buzón\" (opcional)",
+        "Solo cuando envías un aviso con \"Avisar\" en el menú del mapa, se envían al servidor del desarrollador (Supabase, Seúl, Corea del Sur) los siguientes datos: una captura de la pantalla del juego justo antes de abrir el menú (incluidas las marcas que hayas dibujado), el texto que hayas escrito, tu posición en el juego (región, lugar, día), la versión de la app, el tipo de dispositivo (Android/iOS), el idioma, el tamaño de pantalla y un número de instalación aleatorio que la app genera la primera vez que envías un aviso. No se envían nombre, correo electrónico, ID de publicidad ni ID del dispositivo.\n\nLos avisos se usan únicamente para encontrar y corregir errores. La IA de Anthropic PBC (Estados Unidos) clasifica primero el texto y la captura del aviso (encargo de tratamiento y transferencia internacional), y el desarrollador decide el resultado y la recompensa. El resultado y la recompensa (jade) se envían al \"Buzón\" de ese dispositivo.\n\nLos avisos y sus resultados se eliminan del servidor y del ordenador del desarrollador 30 días después de la fecha de recepción. Las recompensas que no hayas recibido en esos 30 días también se eliminan. Si deseas que se eliminen antes, solicítalo al correo electrónico indicado abajo."
+      ],
+      [
         "Transferencia internacional",
-        "Para la publicidad y los pagos, la información anterior puede transferirse a Google LLC (EE. UU.) o Apple Inc. (EE. UU.) y ser procesada por ellas. Las transferencias se realizan por internet cuando ves un anuncio o haces una compra, y los datos se conservan según la política de privacidad de cada empresa."
+        "Para los anuncios y los pagos, la información anterior puede transferirse y procesarse en Google LLC (Estados Unidos) o Apple Inc. (Estados Unidos). La transferencia se realiza por internet cuando ves un anuncio o realizas un pago, y la información se conserva conforme a la política de privacidad de cada empresa. Para clasificar los avisos de \"Avisar\", el texto y la captura del aviso se transfieren y se procesan en Anthropic PBC (Estados Unidos). La transferencia se realiza por internet en el momento de la clasificación, y la información se conserva conforme a las políticas de Anthropic."
       ],
       [
         "Tus derechos y la eliminación",
-        "Los datos del juego solo existen en tu dispositivo, así que puedes eliminarlos en cualquier momento desinstalando la app o usando «Borrar partida» en Ajustes. Los datos relacionados con la publicidad pueden restablecerse, o retirarse el consentimiento, como se describe en Publicidad. Para que eliminemos un correo de soporte que nos enviaste, escribe a la dirección de abajo."
+        "Los datos del juego están solo en tu dispositivo, por lo que puedes eliminarlos en cualquier momento desinstalando la app o con \"Borrar datos guardados\" en los ajustes. Puedes restablecer la información relacionada con los anuncios o retirar tu consentimiento con el método indicado en la sección \"Anuncios\" anterior. Si deseas eliminar un correo de consulta enviado al desarrollador o un aviso enviado con \"Avisar\", solicítalo al correo electrónico indicado abajo."
       ],
       [
         "Cambios y contacto",
@@ -307,7 +335,7 @@
     "sections": [
       [
         "Resumo",
-        "Murim Wanderer (o \"Jogo\") não tem cadastro nem login, nem servidor operado pelo desenvolvedor, nem ferramentas de análise ou de relatório de falhas. Seu progresso e suas configurações ficam salvos apenas no seu dispositivo, e o desenvolvedor não pode recebê-los nem vê-los. As informações saem do seu dispositivo em apenas três casos. Primeiro, o Jogo exibe na loja de jade anúncios com recompensa opcionais do Google AdMob, para os quais o Google processa informações do dispositivo, como o ID de publicidade. Segundo, se você comprar um item opcional no app, o Google Play ou a App Store da Apple processa o pagamento. Terceiro, se você nos enviar um e-mail por conta própria, nós o recebemos. Você pode aproveitar o Jogo inteiro sem pagar nem assistir a anúncios."
+        "Murim Wanderer (무림유랑기, doravante \"o jogo\") não tem cadastro nem login, e também não usa ferramentas de análise nem de relatório de erros. O progresso do jogo e as configurações ficam salvos apenas no seu dispositivo, e o desenvolvedor não pode recebê-los nem vê-los. Há quatro casos em que informações saem do dispositivo. Primeiro, o jogo exibe, por meio do Google AdMob, anúncios com recompensa que você pode escolher na loja de jade, e para isso o Google processa informações do dispositivo, como o ID de publicidade. Segundo, se você comprar um item opcional dentro do app na loja, o pagamento é processado pelo Google Play ou pela Apple App Store. Terceiro, se você mesmo enviar um e-mail de contato, nós o recebemos. Quarto, se você enviar um relatório pelo \"Reportar\" no menu do mapa, o conteúdo do relatório é enviado ao servidor do desenvolvedor. Você pode aproveitar o jogo completo sem fazer compras e sem assistir a anúncios."
       ],
       [
         "Informações salvas no dispositivo",
@@ -330,12 +358,16 @@
         "Se você nos escrever pelo \"Contato\" nas Configurações, recebemos seu endereço de e-mail e a mensagem (o que você escreveu, além da versão do app, modelo do dispositivo e versão do sistema). Usamos essas informações apenas para responder e resolver problemas e as apagamos um ano após o encerramento do assunto."
       ],
       [
+        "Relatórios do \"Reportar\" e \"Correio\" (opcional)",
+        "Somente quando você envia um relatório pelo \"Reportar\" no menu do mapa, enviamos ao servidor do desenvolvedor (Supabase, Seul, Coreia do Sul): uma captura da tela do jogo logo antes de abrir o menu (incluindo as marcações que você desenhou), o texto que você escreveu, a posição no jogo (região, local, dia), a versão do app, o tipo de dispositivo (Android/iOS), o idioma, o tamanho da tela e um número de instalação aleatório criado pelo app no primeiro relatório. Não enviamos nome, e-mail, ID de publicidade nem ID do dispositivo.\n\nOs relatórios são usados apenas para encontrar e corrigir erros. Uma IA da Anthropic PBC (EUA) faz primeiro a triagem do texto e da captura do relatório (terceirização do processamento e transferência internacional), e o veredito e a recompensa ficam a cargo do desenvolvedor. O resultado do veredito e a recompensa (jade) são enviados ao \"Correio\" desse dispositivo.\n\nOs relatórios e vereditos são apagados do servidor e do computador do desenvolvedor 30 dias após o recebimento. As recompensas não recebidas em 30 dias também são apagadas. Se quiser que sejam apagados antes, solicite pelo e-mail abaixo."
+      ],
+      [
         "Transferência internacional",
-        "Para publicidade e pagamentos, as informações acima podem ser transferidas e processadas pela Google LLC (EUA) ou pela Apple Inc. (EUA). As transferências ocorrem pela internet quando você assiste a um anúncio ou faz uma compra, e os dados são mantidos conforme a política de privacidade de cada empresa."
+        "Para anúncios e pagamentos, as informações acima podem ser transmitidas e processadas pelo Google LLC (EUA) ou pela Apple Inc. (EUA). A transmissão ocorre pela internet quando você assiste a um anúncio ou faz um pagamento, e as informações são armazenadas conforme a política de privacidade de cada empresa. Para fazer a triagem dos relatórios do \"Reportar\", o texto e a captura de tela do relatório são transmitidos e processados pela Anthropic PBC (EUA). A transmissão ocorre pela internet no momento da triagem, e as informações são armazenadas conforme as políticas da Anthropic."
       ],
       [
         "Seus direitos e exclusão",
-        "Os dados do jogo existem apenas no seu dispositivo, então você pode apagá-los a qualquer momento desinstalando o app ou usando \"Apagar progresso\" nas Configurações. Os dados relacionados a anúncios podem ser redefinidos, ou o consentimento retirado, como descrito em Publicidade. Para que excluamos um e-mail de suporte que você nos enviou, escreva para o endereço abaixo."
+        "Os dados do jogo existem apenas no dispositivo, por isso você pode excluí-los a qualquer momento desinstalando o app ou usando \"Apagar dados salvos\" nas configurações. Você pode redefinir as informações relacionadas a anúncios ou retirar o consentimento pelo método descrito na seção \"Anúncios\" acima. Se quiser excluir um e-mail de contato enviado ao desenvolvedor ou um relatório do \"Reportar\", solicite pelo e-mail abaixo."
       ],
       [
         "Alterações e contato",
@@ -350,7 +382,7 @@
     "sections": [
       [
         "Кратко",
-        "В Murim Wanderer («Игра») нет регистрации и входа, нет сервера разработчика и нет инструментов аналитики или отчётов о сбоях. Прогресс и настройки хранятся только на вашем устройстве; разработчик не может их получить или увидеть. Данные покидают устройство только в трёх случаях. Во-первых, в лавке нефрита Игра показывает необязательную рекламу с наградой от Google AdMob, для чего Google обрабатывает данные устройства, например рекламный идентификатор. Во-вторых, при покупке необязательного товара в приложении платёж обрабатывает Google Play или Apple App Store. В-третьих, если вы сами напишете нам письмо, мы его получим. Всю Игру можно пройти без оплаты и без просмотра рекламы."
+        "«Мурим-странник» (далее — «Игра») не требует регистрации и входа в аккаунт, в ней нет инструментов аналитики и отчётов об ошибках. Прогресс в игре и настройки хранятся только на устройстве, разработчик не получает и не видит их. Информация покидает устройство в четырёх случаях. Первый: Игра показывает через Google AdMob рекламу с вознаграждением, которую можно выбрать в магазине нефрита, и для этого Google обрабатывает данные устройства, например рекламный идентификатор. Второй: если вы покупаете в магазине необязательные внутриигровые товары, платёж обрабатывает Google Play или Apple App Store. Третий: если игрок сам отправляет письмо с обращением, мы получаем это письмо. Четвёртый: если игрок отправляет сообщение через пункт «Сообщить» в меню карты, содержание сообщения передаётся на сервер разработчика. Вы можете пройти всю игру, не совершая покупок и не смотря рекламу."
       ],
       [
         "Данные на устройстве",
@@ -373,12 +405,16 @@
         "Если вы напишете нам через «Связаться» в настройках, мы получим ваш адрес электронной почты и письмо (ваш текст, а также версию приложения, модель устройства и версию системы). Мы используем их только для ответа и решения проблемы и удаляем через год после закрытия обращения."
       ],
       [
+        "Сообщения через «Сообщить» и «Почта» (по желанию)",
+        "Только когда вы отправляете сообщение через пункт «Сообщить» в меню карты, на сервер разработчика (Supabase, Сеул, Республика Корея) передаются: снимок игрового экрана непосредственно перед открытием меню (включая пометки, нарисованные пользователем), текст, написанный пользователем, место в игре (регион, локация, день), версия приложения, тип устройства (Android/iOS), язык, размер экрана, а также случайный номер установки, созданный приложением при первой отправке сообщения. Имя, адрес электронной почты, рекламный идентификатор и идентификатор устройства не передаются.\n\nСообщения используются только для поиска и исправления ошибок. Текст и снимок сначала классифицирует ИИ компании Anthropic PBC (США) (поручение обработки, трансграничная передача), а решение и награду определяет разработчик. Результат рассмотрения и награда (нефрит) отправляются в «Почта» этого устройства.\n\nСообщения и решения удаляются с сервера и компьютера разработчика через 30 дней после получения. Награды, не полученные в течение 30 дней, также удаляются. Если вы хотите удалить данные раньше, отправьте запрос на указанный ниже адрес электронной почты."
+      ],
+      [
         "Передача за рубеж",
-        "Для рекламы и платежей указанные данные могут передаваться и обрабатываться Google LLC (США) или Apple Inc. (США). Передача происходит через интернет при просмотре рекламы или покупке, а данные хранятся согласно политике конфиденциальности каждой компании."
+        "Для показа рекламы и обработки платежей перечисленные выше сведения могут передаваться и обрабатываться компанией Google LLC (США) или Apple Inc. (США). Передача происходит через интернет при просмотре рекламы или оплате, а хранение осуществляется в соответствии с политикой конфиденциальности каждой компании. Для классификации сообщений, отправленных через «Сообщить», текст и снимок сообщения передаются и обрабатываются компанией Anthropic PBC (США). Передача происходит через интернет во время классификации, а хранение осуществляется в соответствии с политикой Anthropic."
       ],
       [
         "Ваши права и удаление",
-        "Данные игры есть только на вашем устройстве, поэтому их можно удалить в любое время, удалив приложение или выбрав «Стереть сохранение» в настройках. Данные, связанные с рекламой, можно сбросить или отозвать согласие, как описано в разделе «Реклама». Чтобы мы удалили отправленное вами письмо в поддержку, напишите на адрес ниже."
+        "Данные игры находятся только на устройстве, поэтому вы можете удалить их в любой момент, удалив приложение или нажав «Очистить хранилище» в настройках. Информацию, связанную с рекламой, можно сбросить или отозвать согласие способом, описанным в разделе «Реклама» выше. Если вы хотите удалить письмо с обращением, отправленное разработчику, или сообщение, отправленное через «Сообщить», отправьте запрос на указанный ниже адрес электронной почты."
       ],
       [
         "Изменения и контакты",
@@ -393,7 +429,7 @@
     "sections": [
       [
         "Ringkasan",
-        "Murim Wanderer (\"Game\") tidak memiliki pendaftaran atau login, tidak ada server yang dijalankan pengembang, dan tidak ada alat analitik atau laporan kerusakan. Progres dan pengaturanmu hanya disimpan di perangkatmu, dan pengembang tidak dapat menerima atau melihatnya. Informasi hanya keluar dari perangkatmu dalam tiga hal. Pertama, Game menampilkan iklan berhadiah opsional dari Google AdMob di toko giok, yang untuk itu Google memproses informasi perangkat seperti ID iklan. Kedua, jika kamu membeli item opsional dalam aplikasi, Google Play atau Apple App Store yang memproses pembayarannya. Ketiga, jika kamu mengirim email kepada kami, kami menerima email itu. Kamu bisa menikmati seluruh Game tanpa membayar atau menonton iklan."
+        "Murim Wanderer (무림유랑기, selanjutnya disebut \"Game\") tidak memiliki pendaftaran akun maupun login, dan tidak memakai alat analitik atau alat pelaporan error. Progres permainan dan pengaturan hanya disimpan di dalam perangkat, dan pengembang tidak dapat menerima maupun melihatnya. Ada empat kasus ketika informasi keluar dari perangkat. Pertama, Game menampilkan iklan berhadiah yang dapat dipilih di toko jade melalui Google AdMob, dan untuk itu Google memproses informasi perangkat seperti ID iklan. Kedua, jika Anda membeli produk dalam aplikasi opsional di toko, pembayaran diproses oleh Google Play atau Apple App Store. Ketiga, jika pemain mengirim email pertanyaan sendiri, kami menerima email tersebut. Keempat, jika pemain mengirim laporan melalui \"Lapor\" di menu peta, isi laporan dikirim ke server pengembang. Anda dapat menikmati seluruh permainan tanpa melakukan pembayaran atau menonton iklan."
       ],
       [
         "Informasi yang disimpan di perangkat",
@@ -416,12 +452,16 @@
         "Jika kamu mengirim email melalui \"Hubungi kami\" di Pengaturan, kami menerima alamat email dan pesanmu (isi yang kamu tulis, serta versi aplikasi, model perangkat, dan versi sistem). Kami hanya menggunakannya untuk membalas dan menyelesaikan masalah, lalu menghapusnya satu tahun setelah urusan selesai."
       ],
       [
+        "Laporan \"Lapor\" dan \"Kotak Surat\" (opsional)",
+        "Hanya saat Anda mengirim laporan melalui \"Lapor\" di menu peta, hal-hal berikut dikirim ke server pengembang (Supabase, Seoul, Korea Selatan): tangkapan layar permainan sesaat sebelum menu dibuka (termasuk tanda yang digambar pengguna), teks yang ditulis pengguna, posisi dalam game (wilayah, lokasi, hari), versi aplikasi, jenis perangkat (Android/iOS), bahasa, ukuran layar, serta nomor instalasi acak yang dibuat aplikasi saat pertama kali mengirim laporan. Nama, email, ID iklan, dan ID perangkat tidak dikirim.\n\nLaporan hanya digunakan untuk menemukan dan memperbaiki error. AI dari Anthropic PBC (Amerika Serikat) lebih dulu mengklasifikasikan teks dan gambar laporan (pengolahan yang dialihdayakan dan transfer ke luar negeri), sedangkan penilaian dan hadiah ditentukan oleh pengembang. Hasil penilaian dan hadiah (jade) dikirim ke \"Kotak Surat\" perangkat tersebut.\n\nLaporan dan hasil penilaian dihapus dari server dan komputer pengembang 30 hari setelah diterima. Hadiah yang tidak diambil dalam 30 hari juga ikut terhapus. Jika Anda ingin data dihapus lebih awal, silakan ajukan permintaan ke email di bawah."
+      ],
+      [
         "Transfer internasional",
-        "Untuk iklan dan pembayaran, informasi di atas dapat ditransfer ke dan diproses oleh Google LLC (AS) atau Apple Inc. (AS). Transfer terjadi melalui internet saat kamu menonton iklan atau membeli sesuatu, dan data disimpan sesuai kebijakan privasi masing-masing perusahaan."
+        "Untuk iklan dan pembayaran, informasi di atas dapat dikirim dan diproses oleh Google LLC (Amerika Serikat) atau Apple Inc. (Amerika Serikat). Pengiriman dilakukan melalui internet saat Anda menonton iklan atau melakukan pembayaran, dan informasi disimpan sesuai kebijakan privasi masing-masing perusahaan. Untuk mengklasifikasikan laporan \"Lapor\", teks dan gambar laporan dikirim dan diproses oleh Anthropic PBC (Amerika Serikat). Pengiriman dilakukan melalui internet saat klasifikasi, dan informasi disimpan sesuai kebijakan Anthropic."
       ],
       [
         "Hak dan penghapusan",
-        "Data game hanya ada di perangkatmu, jadi kamu bisa menghapusnya kapan saja dengan menghapus aplikasi atau memakai \"Hapus simpanan\" di Pengaturan. Data terkait iklan dapat diatur ulang, atau persetujuan ditarik, seperti dijelaskan di bagian Iklan. Untuk meminta kami menghapus email dukungan yang kamu kirim, tulis ke alamat di bawah."
+        "Data game hanya berada di dalam perangkat, sehingga Anda dapat menghapusnya kapan saja dengan menghapus aplikasi atau memakai 'Hapus data simpanan' di pengaturan. Informasi terkait iklan dapat diatur ulang atau persetujuannya dicabut dengan cara pada bagian 'Iklan' di atas. Jika Anda ingin menghapus email pertanyaan yang dikirim ke pengembang atau laporan \"Lapor\", silakan ajukan permintaan ke email di bawah."
       ],
       [
         "Perubahan dan kontak",
