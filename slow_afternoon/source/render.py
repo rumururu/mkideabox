@@ -30,7 +30,8 @@ PACKAGE = 'com.mkideabox.myparadise.jeju'
 DEVELOPER = 'mkideabox'
 EMAIL = 'mkideabox@gmail.com'
 # 문서별 시행일. 내용을 바꾼 문서만 날짜를 올린다 (2026-12-11: 개인정보처리방침만 바뀜).
-EFFECTIVE_DATES = {'privacy': '2026-12-11', 'delete': '2026-12-07', 'terms': '2026-12-07'}
+# 2026-12-12: 산 코인 서버 지갑 — 개인정보처리방침·계정 삭제 안내. 시행일은 출시(웹훅 등록)일이 정해지면 그 날짜로 바꾼다.
+EFFECTIVE_DATES = {'privacy': '2026-12-12', 'delete': '2026-12-12', 'terms': '2026-12-07'}
 EFFECTIVE_DATE = EFFECTIVE_DATES['privacy']  # 렌더 중인 문서의 시행일 (main 이 문서마다 바꾼다)
 BASE_URL = 'https://rumururu.github.io/mkideabox/slow_afternoon/'
 LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'de', 'pt', 'ru', 'id']
