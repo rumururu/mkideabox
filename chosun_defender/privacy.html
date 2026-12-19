@@ -27,7 +27,7 @@ a { color: #2b5fbf; word-break: break-all; }
 <p class="meta">조선 디펜더 (Chosun Defender) &middot; <code>com.mkideabox.chosundefender</code><br>
 개발자 MK Ideabox &middot; <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a><br>
 시행일 / Effective date: 2026-12-19</p>
-<nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
+<nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a><a href="#zh-Hans">简体中文</a><a href="#de">Deutsch</a><a href="#fr">Français</a><a href="#es">Español</a><a href="#pt-BR">Português (Brasil)</a><a href="#ru">Русский</a><a href="#id">Bahasa Indonesia</a></nav>
 
 <section id="ko" lang="ko">
 <h1>개인정보처리방침 &middot; 한국어</h1>
@@ -150,6 +150,494 @@ a { color: #2b5fbf; word-break: break-all; }
 <p>Privacy questions: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
 <h2>12. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with its effective date.</p>
+</section>
+<section id="ja" lang="ja">
+<h1>プライバシーポリシー · 日本語</h1>
+<h2>1. 概要</h2>
+<p>朝鮮ディフェンダーには会員登録・ログインがなく、広告・分析ツールもありません。ゲームの進行状況は端末にのみ保存されます。任意購入(補給箱)のための補給倉庫を運営するため、アプリが作成したランダムなインストール番号と下記3項の情報をサーバーに保存します。「開発者に知らせる」で自分から送信した報告(ゲーム画面の画像と入力した文章)は、4項のとおり30日後に削除されます。氏名・メールアドレス・電話番号・位置情報・連絡先・写真ライブラリは取得せず、トラッキングも行いません。</p>
+<h2>2. 端末に保存される情報</h2>
+<ul>
+<li>ゲームの進行状況(戦闘の進行・部隊・結果)と設定は、端末内のアプリ専用の保存領域にのみ保存され、開発者には送信されません。アプリを削除すると一緒に消去されます。</li>
+<li>アプリの初回起動時に作成されるランダムなインストール番号、決済確認中の購入、および倉庫から取り出した補給の記録も端末に保存されます。</li>
+<li>「開発者に知らせる」のために、この端末だけが自分の郵便受けを開けられるようにするランダムな秘密値、案内に同意したかどうか、報告がサーバーに送られたことがあるかどうかも端末に保存します。</li>
+</ul>
+<h2>3. 補給倉庫サーバーに保存する情報</h2>
+<ul>
+<li>ランダムなインストール番号(氏名・メールアドレス・端末固有番号ではありません)と、倉庫を最初に作成した日時</li>
+<li>倉庫の軍資金・軍糧の残高(現金で購入した分と郵便報酬で受け取った分を別々に計算します)と購入回数</li>
+<li>購入記録(ストアの取引番号・商品・付与量・価格・通貨・ストアの種類・返金の有無・日時)</li>
+<li>倉庫から取り出した記録と郵便報酬を受け取った記録(リクエスト番号・数量・購入分と報酬分でそれぞれ使った量・日時)</li>
+<li>リクエスト日時(1分あたりのリクエスト制限用。1分が過ぎると削除対象になります)</li>
+</ul>
+<p>保存場所:Supabase(ソウルリージョン)。送信のタイミング:アプリの起動時とアプリに戻ったときに倉庫の残高を読み込むとき、補給倉庫の画面を開いたとき、購入・取り出しを行うとき、決済確認を待っている間。アプリを初めて起動したときは、購入しなくても空の倉庫が作成されます。送信はHTTPSで暗号化されます。</p>
+<p>補給を取り出すときは、購入分から先に使い、足りない分だけ郵便報酬分から使います。返金された場合は購入分からのみ回収し、郵便報酬分は返金・換金の対象ではありません。画面には両方を合計した量が表示されます。</p>
+<h2>4. 開発者に知らせると郵便受け</h2>
+<p>戦闘画面のサウンドボタンを押すと表示されるウィンドウの「開発者に知らせる」から、画面がおかしい箇所を報告できます。送信しなければ何も送られません。不具合と認められた場合は軍資金で報酬を差し上げます。</p>
+<p>初めて送信するときは、フォームに「ゲーム画面の画像と文章が開発者に送られます。30日後に削除されます。」という案内が表示され、送信ボタンが「同意して送信」に変わります。このボタンを押すと送信され、同意はその端末に記録されて次回からは確認しません。送信しない場合はウィンドウを閉じてください。</p>
+<p>送信する情報:</p>
+<ul>
+<li>サウンドボタンを押した瞬間のゲーム画面の画像(JPEG、長辺1024ピクセル以下)。ゲームが描画した画面のみが撮影され、スマートフォンの他のアプリや通知は撮影されません</li>
+<li>入力した文章(1000文字以内)</li>
+<li>ゲーム内の位置(戦闘名、進行段階、何回目の攻撃か、戦闘時間)</li>
+<li>アプリのバージョン、端末の種類(Android・iOS)、画面解像度、ゲームの言語</li>
+<li>補給倉庫と同じランダムなインストール番号、秘密値(サーバーにはハッシュのみ保存)、送信日時</li>
+</ul>
+<p>メールアドレス、広告ID、端末固有番号は送信しません。文章に氏名・連絡先などの個人情報を入れないでください。インターネットに接続されていない場合は送信できなかったことをお知らせし、再度押してもらいます。悪用防止のため、1つのインストールにつき1分に2件、1時間に30件まで送信でき、リクエストの種類と日時をインストール番号とともに1時間記録します。</p>
+<p>利用目的:ゲームの不具合の発見と修正、報酬の可否の判定と付与、悪用の防止。処理の根拠:送信前に得る同意。</p>
+<p>処理方法:報告は開発者だけが閲覧でき、他のプレイヤーは読めません。開発者は約30分ごとに新しい報告を確認し、画面画像と文章を開発者のコンピューターに保存します。報告を素早く振り分けるため、AnthropicのAIモデル(Claude、米国)に報告の「文章・画面画像・ゲーム内の位置・アプリのバージョン・端末の種類・画面解像度・ゲームの言語」を送り、不具合かどうかを推測させます。Anthropicは商用規約に基づき、この内容をAIモデルの学習に使用しません。AIは推測を記すだけで、不具合かどうかと報酬は開発者が直接判定し、判定によって自動的に不利益が生じることはありません。</p>
+<p>郵便受け:判定結果(報酬を含む)と開発者のお知らせは、サウンドウィンドウの「郵便受け」に届きます。報告が一度でもサーバーに送られた端末のみ、アプリが前面にある間は10分ごとと、郵便受けを開いたときに、インストール番号と秘密値で新着の郵便を確認します。報告を送ったことのない端末は、郵便受けについてサーバーに問い合わせません。「受け取る」を押すと、サーバーが報酬額を確認したうえで、補給倉庫の郵便報酬分に軍資金を一度だけ加えます。判定の郵便は報告とともに30日後に削除されるため、報酬は報告した日から30日以内に受け取る必要があります。</p>
+<h2>5. 決済の処理</h2>
+<p>決済はApple App StoreまたはGoogle Playが処理し、購入の確認はRevenueCat(Purchases)がインストール番号で行います。決済の承認が遅れる場合を見逃さないよう、アプリは起動時にインストール番号でRevenueCatに接続します。RevenueCatは購入の確認に必要な情報を、自社の方針に従って処理します。カード情報を開発者が受け取ることはありません。</p>
+<p>インストール番号は端末にのみ存在し、iCloudなどにはバックアップされません。アプリを削除すると、AndroidでもiOSでも端末と倉庫の連携が切れます。倉庫に残った補給は、再インストールしたアプリに自動では引き継がれません。</p>
+<h2>6. 保管と削除</h2>
+<ul>
+<li>倉庫の記録:倉庫を利用している間は保管</li>
+<li>「開発者に知らせる」の報告(画像・文章・ゲーム内の位置・端末情報)とその判定の郵便:送信から30日後にサーバーから自動削除(毎時整理)。開発者が確認のために開発者のコンピューターに保存したコピーも、受信から30日後に削除し、修正リストには報告番号・ゲーム内の位置・処理状況のみを残します</li>
+<li>リクエスト制限の記録:1時間後に削除</li>
+</ul>
+<p>インストール番号はゲーム画面には表示されません。記録の削除をご希望の場合は、<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a>宛てに購入日とストアの領収書の注文番号をお送りください。該当の購入に紐づくインストール番号を探し、そのインストール番号の記録を削除して結果をお知らせします。購入したことのないインストールの空の倉庫は、紐づく個人情報がないため、特定して探すことはできません。返金は各ストアで申請してください。</p>
+<p>「開発者に知らせる」の報告を30日より前に削除したい場合は、同じアドレスに送信した日付・時刻と入力した文章をお知らせください。探して削除します。</p>
+<h2>7. ストアが処理する情報</h2>
+<p>アプリのダウンロードやアップデート、クラッシュレポートなどは、Apple App StoreまたはGoogle Playが各社の方針に従って処理します。</p>
+<h2>8. 児童の個人情報</h2>
+<p>児童を識別できる情報は取得しません。お子様が「開発者に知らせる」を使う場合は、氏名・学校・連絡先などの情報を文章に入れないよう、保護者の方がご確認ください。そのような情報が含まれた報告を見つけた場合は、開発者が削除します。</p>
+<h2>9. 処理の委託</h2>
+<ul>
+<li>Anthropic, PBC(米国):開発者が受け取った「開発者に知らせる」の報告を分類する際に、AIモデル(Claude)で処理。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. 国外への移転</h2>
+<p>Anthropic, PBC(米国、<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>):「開発者に知らせる」で送信された報告の「文章・ゲーム内の位置・アプリのバージョン・端末の種類・画面解像度・ゲームの言語と画面画像」が、開発者が報告を分類する際(約30分ごと)に、インターネットを通じて暗号化されて移転されます。目的は報告の分類であり、Anthropicの規約とポリシーに従い、セキュリティ・悪用防止・運営のための記録として定められた期間保管されることがありますが、AIモデルの学習には使用されません。移転を望まない場合は報告を送信しなければよく、ゲームの他の機能はそのままご利用いただけます。</p>
+<h2>11. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせ:<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. 変更</h2>
+<p>本ポリシーを変更する場合は、施行日とともにこのページに掲載します。</p>
+</section>
+<section id="zh-Hans" lang="zh-Hans">
+<h1>隐私政策 · 简体中文</h1>
+<h2>1. 概要</h2>
+<p>Chosun Defender 无需注册或登录，也没有广告和分析工具。游戏进度仅保存在您的设备上。为了运营可选购买（补给箱）所需的补给仓库，应用会将其生成的随机安装编号以及下文第3项的信息保存到服务器。通过「Tell the developer」主动提交的反馈（游戏画面截图和您填写的文字）将按第4项的规定在30天后删除。我们不会收集姓名、电子邮件、电话号码、位置、通讯录和相册，也不会进行跟踪。</p>
+<h2>2. 保存在设备上的信息</h2>
+<ul>
+<li>游戏进度（战斗进度、部队、战绩）和设置仅保存在设备内的应用专用存储空间中，不会发送给开发者。卸载应用时会一并删除。</li>
+<li>应用首次运行时生成的随机安装编号、正在确认支付的购买记录以及从仓库取出补给的记录，也会保存在设备上。</li>
+<li>为了使用「Tell the developer」，只有本设备可以打开自己邮箱的随机密钥、是否已同意相关说明，以及是否曾向服务器发送过反馈，也会保存在设备上。</li>
+</ul>
+<h2>3. 保存在补给仓库服务器上的信息</h2>
+<ul>
+<li>随机安装编号（不是姓名、电子邮件或设备唯一标识）以及仓库的首次创建时间</li>
+<li>仓库中的军资金和军粮余额（现金购买部分与邮件奖励部分分开计算）以及购买次数</li>
+<li>购买记录（商店交易编号、商品、发放数量、价格、货币、商店类型、是否已退款、时间）</li>
+<li>从仓库取出的记录和领取邮件奖励的记录（请求编号、数量、分别从购买部分和奖励部分扣除的数量、时间）</li>
+<li>请求时间（用于每分钟请求次数限制，超过1分钟即成为删除对象）</li>
+</ul>
+<p>保存位置：Supabase（首尔区域）。传输时机：启动应用和返回应用时读取仓库余额；打开补给仓库窗口、购买或取出时；等待支付确认期间。首次启动应用时，即使不购买也会创建一个空仓库。传输通过HTTPS加密。</p>
+<p>取出补给时，先使用购买部分，不足的部分才使用邮件奖励部分。退款时只从购买部分扣回，邮件奖励部分不属于退款或兑现对象。界面上显示的是两者之和。</p>
+<h2>4. Tell the developer 与邮箱</h2>
+<p>在战斗界面点击声音按钮后弹出的窗口中，可以通过「Tell the developer」反馈画面异常之处。不提交则不会发送任何内容。确认为错误的，将以军资金作为奖励。</p>
+<p>首次提交时，表单中会显示「游戏画面截图和文字将发送给开发者，30天后删除。」的说明，且提交按钮会变为「同意并发送」。点击此按钮后才会发送，您的同意会记录在该设备上，之后不再询问。如不想发送，关闭窗口即可。</p>
+<p>发送的信息：</p>
+<ul>
+<li>点击声音按钮时的游戏画面截图（JPEG，长边不超过1024像素）。只会截取游戏绘制的画面，不会截取手机上的其他应用或通知</li>
+<li>您填写的文字（不超过1000字）</li>
+<li>游戏内位置（战斗名称、进行阶段、第几次进攻、战斗时间）</li>
+<li>应用版本、设备类型（Android、iOS）、屏幕分辨率、游戏语言</li>
+<li>与补给仓库相同的随机安装编号、密钥（服务器仅保存哈希值）、发送时间</li>
+</ul>
+<p>不会发送电子邮件、广告ID和设备唯一标识。请勿在文字中填写姓名、联系方式等个人信息。网络不通时，会提示发送失败并让您重新点击。为防止滥用，每个安装每分钟最多发送2条、每小时最多发送30条，请求的类型和时间会与安装编号一起记录1小时。</p>
+<p>使用目的：查找并修复游戏错误、判定并发放奖励、防止滥用。处理依据：发送前获得的同意。</p>
+<p>处理方式：反馈仅开发者可查看，其他玩家无法阅读。开发者约每30分钟查看一次新反馈，并将画面截图和文字下载到开发者的电脑上。为了尽快分拣反馈，会把反馈中的「文字、画面截图、游戏内位置、应用版本、设备类型、屏幕分辨率、游戏语言」发送给Anthropic的AI模型（Claude，美国），让其推测是否像是错误。根据商业条款，Anthropic不会将这些内容用于AI模型训练。AI只记录推测，是否为错误及奖励由开发者亲自判定，不会根据判定自动产生任何不利后果。</p>
+<p>邮箱：判定结果（含奖励）和开发者的公告会发送到声音窗口的「邮箱」。只有至少向服务器发送过一次反馈的设备，才会在应用位于前台期间每10分钟以及打开邮箱时，用安装编号和密钥检查新邮件。从未发送过反馈的设备不会向服务器查询邮箱。点击「领取」后，服务器确认奖励金额，并只一次性将军资金存入补给仓库的邮件奖励部分。判定邮件会与反馈一起在30天后删除，因此须在提交反馈之日起30天内领取奖励。</p>
+<h2>5. 支付处理</h2>
+<p>支付由Apple App Store、Google Play处理，购买确认由RevenueCat（Purchases）通过安装编号进行。为避免遗漏延迟批准的支付，应用在启动时会用安装编号连接RevenueCat。RevenueCat按其自身政策处理购买确认所需的信息。开发者不会收到银行卡信息。</p>
+<p>安装编号仅存在于设备上，不会备份到iCloud等。卸载应用后，无论Android还是iOS，设备与仓库的关联都会断开。仓库中剩余的补给不会在重新安装的应用中自动延续。</p>
+<h2>6. 保存与删除</h2>
+<ul>
+<li>仓库记录：在使用仓库期间保存</li>
+<li>「Tell the developer」反馈（截图、文字、游戏内位置、设备信息）及其判定邮件：发送30天后从服务器自动删除（每小时清理）。开发者为查看而下载到开发者电脑上的副本也会在下载30天后删除，待修复事项清单中仅保留反馈编号、游戏内位置和处理状态</li>
+<li>请求限制记录：1小时后删除</li>
+</ul>
+<p>安装编号不会显示在游戏界面中。如需删除记录，请将购买日期和商店收据上的订单号发送至<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a>。我们会找到与该购买关联的安装编号，删除该安装编号的记录并告知结果。从未购买过的安装所对应的空仓库没有关联的个人信息，无法特定查找。退款请向各商店申请。</p>
+<p>如希望在30天之前删除「Tell the developer」反馈，请向同一地址告知发送的日期、时间和您填写的文字。我们会查找并删除。</p>
+<h2>7. 由商店处理的信息</h2>
+<p>应用的下载、更新和崩溃报告等，由Apple App Store或Google Play按各自的政策处理。</p>
+<h2>8. 儿童的个人信息</h2>
+<p>我们不会收集可识别儿童身份的信息。儿童使用「Tell the developer」时，请监护人留意，不要在文字中填写姓名、学校、联系方式等信息。如发现包含此类信息的反馈，开发者会将其删除。</p>
+<h2>9. 委托处理</h2>
+<ul>
+<li>Anthropic, PBC（美国）：开发者在分拣收到的「Tell the developer」反馈时，通过AI模型（Claude）进行处理。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. 跨境传输</h2>
+<p>Anthropic, PBC（美国，<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>）：通过「Tell the developer」发送的反馈中的「文字、游戏内位置、应用版本、设备类型、屏幕分辨率、游戏语言和画面截图」，会在开发者分拣反馈时（约每30分钟）经互联网加密传输。目的是分拣反馈；根据Anthropic的条款和政策，可能会在用于安全、防止滥用和运营的记录中保存规定期限，且不会用于AI模型训练。如不希望传输，不发送反馈即可，游戏的其他功能仍可正常使用。</p>
+<h2>11. 咨询</h2>
+<p>隐私相关咨询：<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. 变更</h2>
+<p>本政策如有变更，将连同生效日期一并发布在此页面。</p>
+</section>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung · Deutsch</h1>
+<h2>1. Zusammenfassung</h2>
+<p>Chosun Defender hat weder Registrierung noch Anmeldung und enthält keine Werbe- oder Analysetools. Der Spielfortschritt wird nur auf Ihrem Gerät gespeichert. Um das Versorgungsdepot für den optionalen Kauf (Versorgungskisten) zu betreiben, speichern wir eine von der App erzeugte zufällige Installationsnummer und die unter Punkt 3 genannten Daten auf einem Server. Meldungen, die Sie selbst über „Tell the developer“ senden (Bild des Spielbildschirms und eingegebener Text), werden gemäß Punkt 4 nach 30 Tagen gelöscht. Name, E-Mail-Adresse, Telefonnummer, Standort, Kontakte und Fotomediathek werden nicht erhoben, und es findet kein Tracking statt.</p>
+<h2>2. Auf dem Gerät gespeicherte Daten</h2>
+<ul>
+<li>Spielfortschritt (Gefechtsverlauf, Einheiten, Ergebnisse) und Einstellungen werden nur im App-eigenen Speicher auf Ihrem Gerät abgelegt und nicht an den Entwickler übertragen. Sie werden mit der Deinstallation der App gelöscht.</li>
+<li>Auf dem Gerät werden außerdem die beim ersten Start der App erzeugte zufällige Installationsnummer, Käufe, die gerade bestätigt werden, und die Aufzeichnungen über aus dem Depot entnommene Vorräte gespeichert.</li>
+<li>Für „Tell the developer“ speichern wir auf dem Gerät zudem einen zufälligen geheimen Wert, mit dem nur dieses Gerät sein eigenes Postfach öffnen kann, außerdem, ob Sie dem Hinweis zugestimmt haben und ob eine Meldung jemals an den Server gesendet wurde.</li>
+</ul>
+<h2>3. Auf dem Server des Versorgungsdepots gespeicherte Daten</h2>
+<ul>
+<li>Zufällige Installationsnummer (kein Name, keine E-Mail-Adresse und keine Gerätekennung) und der Zeitpunkt, zu dem das Depot erstmals angelegt wurde</li>
+<li>Guthaben des Depots an Kriegskasse und Proviant (der gekaufte Anteil und der per Post als Belohnung erhaltene Anteil werden getrennt gezählt) sowie die Anzahl der Käufe</li>
+<li>Kaufprotokoll (Transaktionsnummer des Stores, Produkt, gelieferte Menge, Preis, Währung, Store-Typ, Rückerstattungsstatus, Zeitpunkt)</li>
+<li>Protokoll der Entnahmen aus dem Depot und des Erhalts von Postbelohnungen (Anfragenummer, Menge, jeweils aus dem gekauften Anteil und dem Belohnungsanteil verbrauchte Menge, Zeitpunkt)</li>
+<li>Zeitpunkt der Anfrage (zur Begrenzung der Anfragen pro Minute; nach einer Minute zur Löschung vorgesehen)</li>
+</ul>
+<p>Speicherort: Supabase (Region Seoul). Zeitpunkte der Übertragung: Beim Start der App und bei der Rückkehr in die App wird das Depotguthaben abgerufen; ebenso beim Öffnen des Fensters „Versorgungsdepot“, bei Kauf oder Entnahme und während des Wartens auf die Zahlungsbestätigung. Beim ersten Start der App wird auch ohne Kauf ein leeres Depot angelegt. Die Übertragung ist per HTTPS verschlüsselt.</p>
+<p>Bei der Entnahme von Vorräten wird zuerst der gekaufte Anteil verbraucht, und nur der fehlende Rest wird vom Anteil der Postbelohnungen abgezogen. Bei einer Rückerstattung wird nur der gekaufte Anteil eingezogen; der Anteil der Postbelohnungen ist von Rückerstattung und Auszahlung ausgeschlossen. Auf dem Bildschirm wird die Summe beider angezeigt.</p>
+<h2>4. „Tell the developer“ und Postfach</h2>
+<p>Im Fenster, das sich öffnet, wenn Sie im Gefechtsbildschirm die Ton-Schaltfläche drücken, können Sie über „Tell the developer“ Stellen melden, an denen die Anzeige fehlerhaft ist. Solange Sie nichts senden, wird nichts übertragen. Bei einem bestätigten Fehler erhalten Sie eine Belohnung in Kriegskasse.</p>
+<p>Beim ersten Senden erscheint im Formular der Hinweis „Das Bild des Spielbildschirms und der Text gehen an den Entwickler. Nach 30 Tagen werden sie gelöscht.“, und die Schaltfläche „Senden“ ändert sich zu „Zustimmen und senden“. Erst mit dem Drücken dieser Schaltfläche wird gesendet. Die Zustimmung wird auf dem Gerät gespeichert, sodass Sie künftig nicht mehr gefragt werden. Wenn Sie nicht senden möchten, schließen Sie einfach das Fenster.</p>
+<p>Gesendete Daten:</p>
+<ul>
+<li>Bild des Spielbildschirms im Moment des Drückens der Ton-Schaltfläche (JPEG, lange Seite höchstens 1024 Pixel). Erfasst wird nur der vom Spiel gezeichnete Bildschirm; andere Apps oder Benachrichtigungen Ihres Smartphones werden nicht erfasst</li>
+<li>Eingegebener Text (höchstens 1000 Zeichen)</li>
+<li>Position im Spiel (Name des Gefechts, Spielphase, die Nummer des Angriffs, Gefechtsdauer)</li>
+<li>App-Version, Gerätetyp (Android/iOS), Bildschirmauflösung, Spielsprache</li>
+<li>Dieselbe zufällige Installationsnummer wie beim Versorgungsdepot, geheimer Wert (auf dem Server wird nur der Hash gespeichert), Sendezeitpunkt</li>
+</ul>
+<p>E-Mail-Adresse, Werbe-ID und Gerätekennung werden nicht gesendet. Geben Sie in Ihrem Text bitte keine personenbezogenen Daten wie Name oder Kontaktdaten an. Ohne Internetverbindung wird mitgeteilt, dass das Senden fehlgeschlagen ist, und Sie können es erneut versuchen. Zur Missbrauchsvermeidung kann eine Installation höchstens 2 Meldungen pro Minute und 30 pro Stunde senden; Art und Zeitpunkt der Anfragen werden zusammen mit der Installationsnummer eine Stunde lang protokolliert.</p>
+<p>Zweck: Spielfehler finden und beheben, Entscheidung über und Auszahlung von Belohnungen, Missbrauchsvermeidung. Rechtsgrundlage: Einwilligung, die vor dem Senden eingeholt wird.</p>
+<p>Verarbeitung: Meldungen kann nur der Entwickler einsehen; andere Spieler können sie nicht lesen. Der Entwickler prüft neue Meldungen etwa alle 30 Minuten und lädt Bild und Text auf seinen Computer herunter. Um Meldungen schneller zu sortieren, werden „Text, Bild des Bildschirms, Position im Spiel, App-Version, Gerätetyp, Bildschirmauflösung und Spielsprache“ der Meldung an das KI-Modell von Anthropic (Claude, USA) gesendet, das einschätzt, ob es sich um einen Fehler handeln könnte. Anthropic verwendet diese Inhalte gemäß seinen Geschäftsbedingungen für Unternehmenskunden nicht zum Training von KI-Modellen. Die KI notiert nur eine Einschätzung; ob es ein Fehler ist und ob es eine Belohnung gibt, entscheidet der Entwickler selbst, und aus der Entscheidung entstehen keine automatischen Nachteile.</p>
+<p>Postfach: Entscheidungen (einschließlich Belohnungen) und Mitteilungen des Entwicklers kommen im „Postfach“ des Ton-Fensters an. Nur Geräte, von denen mindestens einmal eine Meldung an den Server gegangen ist, prüfen mit Installationsnummer und geheimem Wert auf neue Post: alle 10 Minuten, solange die App im Vordergrund ist, und beim Öffnen des Postfachs. Geräte, die nie eine Meldung gesendet haben, fragen den Server nicht nach dem Postfach. Wenn Sie „Abholen“ drücken, prüft der Server den Belohnungsbetrag und schreibt die Kriegskasse genau einmal dem Anteil der Postbelohnungen im Versorgungsdepot gut. Entscheidungspost wird zusammen mit der Meldung nach 30 Tagen gelöscht, daher muss die Belohnung innerhalb von 30 Tagen ab dem Tag der Meldung abgeholt werden.</p>
+<h2>5. Zahlungsabwicklung</h2>
+<p>Zahlungen werden vom Apple App Store bzw. von Google Play abgewickelt, und die Kaufbestätigung erfolgt durch RevenueCat (Purchases) anhand der Installationsnummer. Damit verspätet genehmigte Zahlungen nicht verloren gehen, verbindet sich die App beim Start mit der Installationsnummer mit RevenueCat. RevenueCat verarbeitet die für die Kaufbestätigung erforderlichen Daten nach seinen eigenen Richtlinien. Kartendaten erhält der Entwickler nicht.</p>
+<p>Die Installationsnummer existiert nur auf dem Gerät und wird nicht in iCloud o. Ä. gesichert. Wenn Sie die App deinstallieren, wird unter Android und iOS die Verbindung zwischen Gerät und Depot getrennt. Im Depot verbliebene Vorräte werden in einer neu installierten App nicht automatisch fortgeführt.</p>
+<h2>6. Aufbewahrung und Löschung</h2>
+<ul>
+<li>Depotprotokolle: werden aufbewahrt, solange das Depot genutzt wird</li>
+<li>Meldungen über „Tell the developer“ (Bild, Text, Position im Spiel, Geräteinformationen) und die zugehörige Entscheidungspost: werden 30 Tage nach dem Senden automatisch vom Server gelöscht (stündliche Bereinigung). Kopien, die der Entwickler zur Prüfung auf seinen Computer geladen hat, werden ebenfalls 30 Tage nach dem Empfang gelöscht; in der Aufgabenliste verbleiben nur Meldungsnummer, Position im Spiel und Bearbeitungsstatus</li>
+<li>Protokoll zur Anfragebegrenzung: Löschung nach 1 Stunde</li>
+</ul>
+<p>Die Installationsnummer wird im Spiel nicht angezeigt. Wenn Sie die Löschung von Aufzeichnungen wünschen, senden Sie bitte Kaufdatum und Bestellnummer des Store-Belegs an <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a>. Wir ermitteln die mit diesem Kauf verbundene Installationsnummer, löschen die Aufzeichnungen dieser Installationsnummer und informieren Sie über das Ergebnis. Das leere Depot einer Installation ohne Kauf ist mit keinen personenbezogenen Daten verknüpft und kann daher nicht gezielt gefunden werden. Rückerstattungen beantragen Sie im jeweiligen Store.</p>
+<p>Wenn Sie eine Meldung über „Tell the developer“ schon vor Ablauf der 30 Tage löschen lassen möchten, teilen Sie uns unter derselben Adresse Datum und Uhrzeit des Sendens sowie den eingegebenen Text mit. Wir suchen sie heraus und löschen sie.</p>
+<h2>7. Vom Store verarbeitete Daten</h2>
+<p>Das Herunterladen und Aktualisieren der App, Absturzberichte u. Ä. werden vom Apple App Store bzw. von Google Play nach deren jeweiligen Richtlinien verarbeitet.</p>
+<h2>8. Personenbezogene Daten von Kindern</h2>
+<p>Wir erheben keine Daten, mit denen Kinder identifiziert werden können. Wenn ein Kind „Tell the developer“ nutzt, achten Sie als Erziehungsberechtigte bitte darauf, dass im Text keine Angaben wie Name, Schule oder Kontaktdaten stehen. Wenn der Entwickler eine Meldung mit solchen Angaben findet, löscht er sie.</p>
+<h2>9. Auftragsverarbeitung</h2>
+<ul>
+<li>Anthropic, PBC (USA): Verarbeitung mit einem KI-Modell (Claude), wenn der Entwickler eingegangene Meldungen über „Tell the developer“ sortiert. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Übermittlung ins Ausland</h2>
+<p>Anthropic, PBC (USA, <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>): „Text, Position im Spiel, App-Version, Gerätetyp, Bildschirmauflösung, Spielsprache und Bild des Bildschirms“ einer über „Tell the developer“ gesendeten Meldung werden, wenn der Entwickler Meldungen sortiert (etwa alle 30 Minuten), verschlüsselt über das Internet übermittelt. Zweck ist das Sortieren von Meldungen. Gemäß den Bedingungen und Richtlinien von Anthropic können sie für eine festgelegte Dauer in Aufzeichnungen für Sicherheit, Missbrauchsvermeidung und Betrieb aufbewahrt werden; sie werden nicht zum Training von KI-Modellen verwendet. Wenn Sie keine Übermittlung wünschen, senden Sie einfach keine Meldung; die übrigen Funktionen des Spiels können Sie weiterhin nutzen.</p>
+<h2>11. Kontakt</h2>
+<p>Anfragen zum Datenschutz: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Änderungen</h2>
+<p>Wenn diese Erklärung geändert wird, veröffentlichen wir dies mit dem Datum des Inkrafttretens auf dieser Seite.</p>
+</section>
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité · Français</h1>
+<h2>1. Résumé</h2>
+<p>Chosun Defender ne comporte ni inscription ni connexion, et n'utilise ni publicité ni outil d'analyse. Votre progression est enregistrée uniquement sur votre appareil. Pour faire fonctionner le supply depot (dépôt de ravitaillement) lié à l'achat facultatif (caisses de ravitaillement), l'application enregistre sur un serveur un numéro d'installation aléatoire qu'elle a généré, ainsi que les informations décrites à l'article 3. Les signalements que vous envoyez vous-même via « Prévenir le développeur » (image de l'écran de jeu et texte rédigé) sont supprimés au bout de 30 jours, comme indiqué à l'article 4. Nous ne recueillons ni nom, ni e-mail, ni numéro de téléphone, ni position, ni contacts, ni photothèque, et nous n'effectuons aucun suivi (tracking).</p>
+<h2>2. Informations enregistrées sur l'appareil</h2>
+<ul>
+<li>La progression du jeu (avancement des combats, unités, résultats) et les réglages sont enregistrés uniquement dans l'espace de stockage propre à l'application, sur votre appareil, et ne sont pas transmis au développeur. Ils sont supprimés avec l'application lorsque vous la désinstallez.</li>
+<li>Le numéro d'installation aléatoire créé au premier lancement de l'application, ainsi que l'historique des achats en cours de vérification du paiement et des ravitaillements retirés du dépôt, sont également enregistrés sur l'appareil.</li>
+<li>Pour « Prévenir le développeur », nous enregistrons aussi sur l'appareil une valeur secrète aléatoire permettant à cet appareil seul d'ouvrir sa propre boîte aux lettres, ainsi que l'indication que vous avez accepté l'information préalable et qu'un signalement a déjà été transmis au serveur.</li>
+</ul>
+<h2>3. Informations enregistrées sur le serveur du dépôt de ravitaillement</h2>
+<ul>
+<li>Le numéro d'installation aléatoire (qui n'est ni un nom, ni un e-mail, ni un identifiant d'appareil) et la date de création initiale du dépôt</li>
+<li>Les soldes de war funds (fonds de guerre) et de rations (vivres) du dépôt (la part achetée avec de l'argent réel et la part reçue en récompense par courrier sont comptées séparément) et le nombre d'achats</li>
+<li>L'historique des achats (numéro de transaction de la boutique, produit, quantité fournie, prix, devise, type de boutique, statut de remboursement, date et heure)</li>
+<li>L'historique des retraits du dépôt et des récompenses reçues par courrier (numéro de demande, quantité, quantités prélevées respectivement sur la part achetée et sur la part de récompense, date et heure)</li>
+<li>L'heure des requêtes (pour limiter le nombre de requêtes par minute ; supprimée après 1 minute)</li>
+</ul>
+<p>Lieu de stockage : Supabase (région de Séoul). Moments de transmission : au démarrage de l'application et au retour dans l'application pour lire les soldes du dépôt, à l'ouverture de la fenêtre du dépôt de ravitaillement, lors d'un achat ou d'un retrait, et pendant l'attente de la confirmation d'un paiement. Un dépôt vide est créé au premier démarrage de l'application, même sans achat. La transmission est chiffrée en HTTPS.</p>
+<p>Lors d'un retrait de ravitaillement, la part achetée est utilisée en premier et seul le complément manquant est prélevé sur la part de récompense par courrier. En cas de remboursement, seule la part achetée est retirée ; la part de récompense par courrier n'est ni remboursable ni convertible en argent. L'écran affiche le total des deux.</p>
+<h2>4. Prévenir le développeur et boîte aux lettres</h2>
+<p>Dans la fenêtre qui s'ouvre en appuyant sur le bouton du son à l'écran de combat, vous pouvez signaler un problème d'affichage via « Prévenir le développeur ». Si vous n'envoyez rien, rien n'est transmis. Si l'erreur est confirmée, vous êtes récompensé en war funds.</p>
+<p>Lors du premier envoi, le formulaire affiche l'information « L'image de l'écran de jeu et votre texte sont envoyés au développeur. Ils seront supprimés au bout de 30 jours. », et le bouton d'envoi devient « Accepter et envoyer ». L'envoi n'a lieu que si vous appuyez sur ce bouton ; votre consentement est enregistré sur l'appareil et ne vous sera plus demandé. Pour ne pas envoyer, fermez simplement la fenêtre.</p>
+<p>Informations envoyées :</p>
+<ul>
+<li>Une image de l'écran de jeu au moment où vous appuyez sur le bouton du son (JPEG, grand côté de 1024 pixels maximum). Seul l'écran dessiné par le jeu est capturé ; les autres applications ou notifications du téléphone ne le sont pas</li>
+<li>Le texte rédigé (1 000 caractères maximum)</li>
+<li>La position dans le jeu (nom du combat, étape de progression, numéro de l'assaut, durée du combat)</li>
+<li>La version de l'application, le type d'appareil (Android·iOS), la résolution d'écran, la langue du jeu</li>
+<li>Le même numéro d'installation aléatoire que pour le dépôt de ravitaillement, la valeur secrète (seul son hachage est stocké sur le serveur) et l'heure d'envoi</li>
+</ul>
+<p>Nous n'envoyons ni e-mail, ni identifiant publicitaire, ni identifiant d'appareil. N'indiquez pas dans le texte d'informations personnelles telles que votre nom ou vos coordonnées. Sans connexion Internet, l'application vous indique que l'envoi a échoué et vous invite à réessayer. Pour éviter les abus, une installation peut envoyer 2 signalements par minute et 30 par heure ; le type et l'heure des requêtes sont enregistrés pendant 1 heure avec le numéro d'installation.</p>
+<p>Finalités : trouver et corriger les erreurs du jeu, déterminer et accorder les récompenses, prévenir les abus. Base du traitement : le consentement recueilli avant l'envoi.</p>
+<p>Traitement : les signalements ne sont visibles que par le développeur et ne peuvent pas être lus par les autres joueurs. Le développeur consulte les nouveaux signalements environ toutes les 30 minutes et télécharge l'image et le texte sur son ordinateur. Pour trier rapidement les signalements, il envoie le « texte, l'image de l'écran, la position dans le jeu, la version de l'application, le type d'appareil, la résolution d'écran et la langue du jeu » à un modèle d'IA d'Anthropic (Claude, États-Unis) afin d'évaluer s'il s'agit d'une erreur. Conformément à ses conditions commerciales, Anthropic n'utilise pas ces contenus pour entraîner ses modèles d'IA. L'IA ne fait que rédiger une estimation ; c'est le développeur qui détermine lui-même s'il s'agit d'une erreur et décide de la récompense, et aucun désavantage n'est appliqué automatiquement à la suite de cette décision.</p>
+<p>Boîte aux lettres : les résultats de l'évaluation (y compris la récompense) et les annonces du développeur arrivent dans la « boîte aux lettres » de la fenêtre du son. Seul un appareil dont un signalement est déjà parvenu au serveau au moins une fois vérifie les nouveaux courriers, avec le numéro d'installation et la valeur secrète, toutes les 10 minutes lorsque l'application est au premier plan et à l'ouverture de la boîte aux lettres. Un appareil qui n'a jamais envoyé de signalement n'interroge pas le serveur au sujet de la boîte aux lettres. Lorsque vous appuyez sur « Recevoir », le serveur vérifie le montant de la récompense, puis ajoute les war funds une seule fois à la part de récompense par courrier du dépôt. Le courrier d'évaluation étant supprimé avec le signalement au bout de 30 jours, la récompense doit être reçue dans les 30 jours suivant la date du signalement.</p>
+<h2>5. Traitement des paiements</h2>
+<p>Les paiements sont traités par Apple App Store et Google Play, et la confirmation des achats est effectuée par RevenueCat (Purchases) à l'aide du numéro d'installation. Pour ne pas manquer les paiements approuvés tardivement, l'application se rattache à RevenueCat au démarrage avec le numéro d'installation. RevenueCat traite les informations nécessaires à la confirmation des achats selon sa propre politique. Le développeur ne reçoit pas les informations de carte bancaire.</p>
+<p>Le numéro d'installation n'existe que sur l'appareil et n'est sauvegardé ni sur iCloud ni ailleurs. Si vous désinstallez l'application, le lien entre l'appareil et le dépôt est rompu, sur Android comme sur iOS. Les ravitaillements restant dans le dépôt ne sont pas retrouvés automatiquement lors d'une réinstallation de l'application.</p>
+<h2>6. Conservation et suppression</h2>
+<ul>
+<li>Historique du dépôt : conservé tant que vous utilisez le dépôt</li>
+<li>Signalements « Prévenir le développeur » (image, texte, position dans le jeu, informations sur l'appareil) et courriers d'évaluation associés : supprimés automatiquement du serveur 30 jours après l'envoi (nettoyage toutes les heures). Les copies que le développeur a téléchargées sur son ordinateur pour vérification sont aussi supprimées 30 jours après réception ; la liste des corrections ne conserve que le numéro du signalement, la position dans le jeu et l'état de traitement</li>
+<li>Historique de limitation des requêtes : supprimé après 1 heure</li>
+</ul>
+<p>Le numéro d'installation n'est pas affiché dans le jeu. Pour demander la suppression de vos données, envoyez à <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> la date d'achat et le numéro de commande figurant sur le reçu de la boutique. Nous retrouverons le numéro d'installation lié à cet achat, supprimerons les données de ce numéro d'installation et vous informerons du résultat. Le dépôt vide d'une installation sans achat n'est lié à aucune donnée personnelle et ne peut donc pas être retrouvé. Les remboursements se demandent auprès de chaque boutique.</p>
+<p>Si vous souhaitez supprimer un signalement « Prévenir le développeur » avant 30 jours, indiquez à la même adresse la date et l'heure d'envoi ainsi que le texte rédigé. Nous le retrouverons et le supprimerons.</p>
+<h2>7. Informations traitées par les boutiques</h2>
+<p>Le téléchargement et la mise à jour de l'application, les rapports de plantage, etc. sont traités par Apple App Store ou Google Play selon leurs propres politiques.</p>
+<h2>8. Données personnelles des enfants</h2>
+<p>Nous ne recueillons aucune information permettant d'identifier un enfant. Si un enfant utilise « Prévenir le développeur », nous demandons aux parents ou tuteurs de veiller à ce qu'il n'inscrive pas dans le texte d'informations telles que son nom, son école ou ses coordonnées. Si le développeur découvre un signalement contenant de telles informations, il le supprime.</p>
+<h2>9. Sous-traitance du traitement</h2>
+<ul>
+<li>Anthropic, PBC (États-Unis) : traitement par un modèle d'IA (Claude) lors du tri des signalements « Prévenir le développeur » reçus par le développeur. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Transfert à l'étranger</h2>
+<p>Anthropic, PBC (États-Unis, <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>) : le « texte, la position dans le jeu, la version de l'application, le type d'appareil, la résolution d'écran, la langue du jeu et l'image de l'écran » des signalements envoyés via « Prévenir le développeur » sont transférés, chiffrés, par Internet lorsque le développeur trie les signalements (environ toutes les 30 minutes). La finalité est le tri des signalements ; selon les conditions et politiques d'Anthropic, ils peuvent être conservés pendant une durée déterminée dans des journaux de sécurité, de prévention des abus et d'exploitation, et ne sont pas utilisés pour entraîner les modèles d'IA. Si vous ne souhaitez pas ce transfert, n'envoyez pas de signalement ; les autres fonctions du jeu restent utilisables.</p>
+<h2>11. Contact</h2>
+<p>Questions relatives aux données personnelles : <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Modifications</h2>
+<p>En cas de modification de cette politique, elle sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+</section>
+<section id="es" lang="es">
+<h1>Política de privacidad · Español</h1>
+<h2>1. Resumen</h2>
+<p>Chosun Defender no tiene registro ni inicio de sesión, y no incluye anuncios ni herramientas de analítica. El progreso del juego se guarda solo en el dispositivo. Para gestionar el supply depot de las compras opcionales (supply crates), guardamos en el servidor un número de instalación aleatorio generado por la app y la información indicada en el apartado 3. Los informes enviados voluntariamente con «Tell the developer» (una imagen de la pantalla del juego y el texto escrito) se eliminan a los 30 días, según el apartado 4. No recopilamos nombre, correo electrónico, número de teléfono, ubicación, contactos ni la biblioteca de fotos, y no realizamos seguimiento (tracking).</p>
+<h2>2. Información guardada en el dispositivo</h2>
+<ul>
+<li>El progreso del juego (avance de las batallas, unidades y resultados) y los ajustes se guardan solo en el almacenamiento propio de la app dentro del dispositivo y no se envían al desarrollador. Se eliminan al desinstalar la app.</li>
+<li>También se guardan en el dispositivo el número de instalación aleatorio que se genera al abrir la app por primera vez, las compras pendientes de confirmación de pago y el registro de los suministros retirados del depósito.</li>
+<li>Para «Tell the developer», el dispositivo también guarda un valor secreto aleatorio que permite que solo este dispositivo abra su propio mailbox, si has aceptado el aviso y si algún informe ha llegado alguna vez al servidor.</li>
+</ul>
+<h2>3. Información que se guarda en el servidor del supply depot</h2>
+<ul>
+<li>Número de instalación aleatorio (no es un nombre, un correo ni un identificador único del dispositivo) y la hora en que se creó el depósito por primera vez</li>
+<li>Saldo de war funds y rations del depósito (la parte comprada con dinero real y la parte recibida como recompensa por correo se cuentan por separado) y número de compras</li>
+<li>Registro de compras (número de transacción de la tienda, producto, cantidad entregada, precio, moneda, tipo de tienda, si fue reembolsada y hora)</li>
+<li>Registro de retiradas del depósito y de recompensas recibidas por correo (número de solicitud, cantidad, cantidad usada de la parte comprada y de la parte de recompensa, y hora)</li>
+<li>Hora de las solicitudes (para limitar las solicitudes por minuto; se elimina pasado 1 minuto)</li>
+</ul>
+<p>Lugar de almacenamiento: Supabase (región de Seúl). Momento del envío: al iniciar la app y al volver a ella para leer el saldo del depósito, al abrir la ventana del supply depot, al comprar o retirar, y mientras se espera la confirmación del pago. Al iniciar la app por primera vez se crea un depósito vacío aunque no se compre nada. El envío se cifra mediante HTTPS.</p>
+<p>Al retirar suministros se usa primero la parte comprada y solo la cantidad que falte se toma de la parte de recompensas por correo. En caso de reembolso, solo se descuenta de la parte comprada; la parte de recompensas por correo no es reembolsable ni canjeable por dinero. En pantalla se ve la suma de ambas.</p>
+<h2>4. Tell the developer y mailbox</h2>
+<p>En la ventana que aparece al pulsar el botón de sonido de la pantalla de batalla, puedes usar «Tell the developer» para informar de algo que se vea mal. Si no lo envías, no se envía nada. Si resulta ser un error, se recompensa con war funds.</p>
+<p>La primera vez que envíes algo, el formulario mostrará el aviso «Se enviarán al desarrollador una imagen de la pantalla del juego y el texto. Se eliminan a los 30 días.» y el botón de enviar cambiará a «Aceptar y enviar». El informe solo se envía al pulsar este botón; el consentimiento queda registrado en ese dispositivo y no se volverá a preguntar. Si no quieres enviarlo, basta con cerrar la ventana.</p>
+<p>Información que se envía:</p>
+<ul>
+<li>Imagen de la pantalla del juego en el momento de pulsar el botón de sonido (JPEG, lado largo de 1024 píxeles como máximo). Solo se captura la pantalla dibujada por el juego; no se capturan otras apps ni notificaciones del teléfono</li>
+<li>Texto escrito (hasta 1000 caracteres)</li>
+<li>Posición en el juego (nombre de la batalla, fase, número de asalto y tiempo de batalla)</li>
+<li>Versión de la app, tipo de dispositivo (Android o iOS), resolución de pantalla e idioma del juego</li>
+<li>El mismo número de instalación aleatorio del supply depot, el valor secreto (en el servidor solo se guarda su hash) y la hora de envío</li>
+</ul>
+<p>No se envían correo electrónico, ID de publicidad ni identificador único del dispositivo. No incluyas datos personales como nombre o contacto en el texto. Si no hay conexión a internet, se te avisa de que no se pudo enviar y puedes volver a intentarlo. Para evitar abusos, cada instalación puede enviar hasta 2 informes por minuto y 30 por hora, y el tipo y la hora de las solicitudes se registran junto con el número de instalación durante 1 hora.</p>
+<p>Finalidad: encontrar y corregir errores del juego, determinar y entregar recompensas, y evitar abusos. Base del tratamiento: el consentimiento que se da antes de enviar.</p>
+<p>Método de tratamiento: los informes solo los puede ver el desarrollador; otros jugadores no pueden leerlos. El desarrollador revisa los nuevos informes aproximadamente cada 30 minutos y descarga la imagen y el texto a su ordenador. Para clasificar los informes con rapidez, se envían a un modelo de IA de Anthropic (Claude, EE. UU.) el «texto, la imagen de pantalla, la posición en el juego, la versión de la app, el tipo de dispositivo, la resolución de pantalla y el idioma del juego» del informe, para que estime si parece un error. Anthropic, conforme a sus condiciones comerciales, no usa este contenido para entrenar modelos de IA. La IA solo escribe una estimación; si es un error y la recompensa los decide directamente el desarrollador, y de la decisión no se deriva ninguna desventaja automática.</p>
+<p>Mailbox: el resultado de la decisión (incluida la recompensa) y los avisos del desarrollador llegan al «mailbox» de la ventana de sonido. Solo los dispositivos desde los que algún informe haya llegado al servidor consultan si hay correo nuevo, con el número de instalación y el valor secreto, cada 10 minutos mientras la app está en primer plano y al abrir el mailbox. Un dispositivo que nunca ha enviado un informe no consulta el mailbox al servidor. Al pulsar «Recibir», el servidor comprueba el importe de la recompensa y añade los war funds una sola vez a la parte de recompensas por correo del supply depot. El correo de decisión se elimina junto con el informe a los 30 días, por lo que la recompensa debe recibirse en los 30 días siguientes a la fecha del informe.</p>
+<h2>5. Procesamiento de pagos</h2>
+<p>Los pagos los procesan Apple App Store y Google Play, y la confirmación de compras la realiza RevenueCat (Purchases) mediante el número de instalación. Para no perder los pagos que se aprueban con retraso, al iniciarse la app se conecta con RevenueCat usando el número de instalación. RevenueCat trata la información necesaria para confirmar las compras conforme a su propia política. El desarrollador no recibe datos de tarjetas.</p>
+<p>El número de instalación solo existe en el dispositivo y no se copia en iCloud ni en servicios similares. Al desinstalar la app, tanto en Android como en iOS, se rompe la conexión entre el dispositivo y el depósito. Los suministros que queden en el depósito no se recuperan automáticamente al reinstalar la app.</p>
+<h2>6. Conservación y eliminación</h2>
+<ul>
+<li>Registros del depósito: se conservan mientras se use el depósito</li>
+<li>Informes de «Tell the developer» (imagen, texto, posición en el juego e información del dispositivo) y su correo de decisión: se eliminan automáticamente del servidor 30 días después del envío (limpieza cada hora). Las copias que el desarrollador descarga en su ordenador para revisarlas también se eliminan 30 días después de la descarga, y en la lista de tareas pendientes solo quedan el número del informe, la posición en el juego y el estado de tramitación</li>
+<li>Registros de límite de solicitudes: se eliminan después de 1 hora</li>
+</ul>
+<p>El número de instalación no se muestra en la pantalla del juego. Si deseas que se eliminen los registros, envía a <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> la fecha de compra y el número de pedido del recibo de la tienda. Buscaremos el número de instalación vinculado a esa compra, eliminaremos los registros de ese número de instalación y te informaremos del resultado. El depósito vacío de una instalación que nunca ha comprado no tiene datos personales vinculados, por lo que no se puede identificar ni localizar. Los reembolsos se solicitan en cada tienda.</p>
+<p>Si quieres que se elimine un informe de «Tell the developer» antes de los 30 días, indícanos en la misma dirección la fecha y hora de envío y el texto que escribiste. Lo buscaremos y lo eliminaremos.</p>
+<h2>7. Información que procesan las tiendas</h2>
+<p>La descarga y actualización de la app, los informes de fallos, etc., los procesa Apple App Store o Google Play conforme a la política de cada empresa.</p>
+<h2>8. Datos personales de menores</h2>
+<p>No recopilamos información que permita identificar a menores. Si un menor usa «Tell the developer», pedimos a los padres o tutores que vigilen que no incluya en el texto datos como nombre, colegio o contacto. Si el desarrollador encuentra un informe con esa información, lo eliminará.</p>
+<h2>9. Encargados del tratamiento</h2>
+<ul>
+<li>Anthropic, PBC (EE. UU.): trata con un modelo de IA (Claude) los informes de «Tell the developer» que recibe el desarrollador, para clasificarlos. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Transferencia internacional</h2>
+<p>Anthropic, PBC (EE. UU., <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>): el «texto, la posición en el juego, la versión de la app, el tipo de dispositivo, la resolución de pantalla, el idioma del juego y la imagen de pantalla» de los informes enviados con «Tell the developer» se transfieren cifrados por internet cuando el desarrollador clasifica los informes (aproximadamente cada 30 minutos). La finalidad es clasificar los informes; conforme a las condiciones y políticas de Anthropic, puede conservarse durante un periodo determinado en registros de seguridad, prevención de abusos y operación, y no se usa para entrenar modelos de IA. Si no deseas la transferencia, basta con no enviar informes; el resto de las funciones del juego se pueden seguir usando con normalidad.</p>
+<h2>11. Contacto</h2>
+<p>Consultas sobre privacidad: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Cambios</h2>
+<p>Si esta política cambia, se publicará en esta página junto con la fecha de entrada en vigor.</p>
+</section>
+<section id="pt-BR" lang="pt-BR">
+<h1>Política de Privacidade · Português (Brasil)</h1>
+<h2>1. Resumo</h2>
+<p>O Chosun Defender não tem cadastro nem login, e não usa anúncios nem ferramentas de análise. O progresso do jogo fica salvo somente no seu dispositivo. Para operar o supply depot (depósito de suprimentos) das compras opcionais (supply crates), salvamos no servidor um número de instalação aleatório, gerado pelo app, e as informações descritas na seção 3 abaixo. Os relatos enviados por você em «Avisar o desenvolvedor» (imagem da tela do jogo e texto escrito) são apagados após 30 dias, conforme a seção 4. Não coletamos nome, e-mail, telefone, localização, contatos nem sua galeria de fotos, e não fazemos rastreamento.</p>
+<h2>2. Informações salvas no dispositivo</h2>
+<ul>
+<li>O progresso do jogo (andamento das batalhas, unidades e resultados) e as configurações ficam salvos apenas no armazenamento exclusivo do app, dentro do dispositivo, e não são enviados ao desenvolvedor. Eles são apagados quando você desinstala o app.</li>
+<li>Também ficam salvos no dispositivo o número de instalação aleatório, criado na primeira execução do app, além dos registros das compras em verificação de pagamento e dos suprimentos retirados do depósito.</li>
+<li>Para o recurso «Avisar o desenvolvedor», também salvamos no dispositivo um segredo aleatório que permite que somente este dispositivo abra sua própria caixa de correio, o registro de que você concordou com o aviso e se algum relato já foi enviado ao servidor.</li>
+</ul>
+<h2>3. Informações salvas no servidor do supply depot</h2>
+<ul>
+<li>Número de instalação aleatório (não é nome, e-mail nem identificador único do dispositivo) e o horário em que o depósito foi criado pela primeira vez</li>
+<li>Saldo de war funds e rations do depósito (a parte comprada com dinheiro e a parte recebida como recompensa do correio são contadas separadamente) e o número de compras</li>
+<li>Histórico de compras (número da transação na loja, produto, quantidade fornecida, preço, moeda, tipo de loja, se houve reembolso e horário)</li>
+<li>Registros de retiradas do depósito e de recompensas recebidas pelo correio (número da solicitação, quantidade, quanto foi usado da parte comprada e da parte de recompensa, e horário)</li>
+<li>Horário das solicitações (usado para limitar solicitações por minuto; após 1 minuto, passa a ser elegível para exclusão)</li>
+</ul>
+<p>Local de armazenamento: Supabase (região de Seul). Quando os dados são enviados: ao iniciar o app e ao voltar a ele, para ler o saldo do depósito; ao abrir a janela do supply depot ou fazer compras e retiradas; e enquanto se aguarda a confirmação do pagamento. Mesmo sem comprar nada, um depósito vazio é criado na primeira vez que o app é iniciado. O envio é criptografado por HTTPS.</p>
+<p>Ao retirar suprimentos, usa-se primeiro a parte comprada e, somente no que faltar, a parte da recompensa do correio. Em caso de reembolso, o valor é recolhido apenas da parte comprada; a parte da recompensa do correio não pode ser reembolsada nem convertida em dinheiro. A tela mostra a soma das duas.</p>
+<h2>4. Avisar o desenvolvedor e caixa de correio</h2>
+<p>Na janela exibida ao tocar no botão de som na tela de batalha, você pode usar «Avisar o desenvolvedor» para relatar um problema na tela. Se você não enviar, nada é enviado. Se for confirmado como um erro, você recebe war funds como recompensa.</p>
+<p>No primeiro envio, o formulário mostra o aviso «A imagem da tela do jogo e o texto vão para o desenvolvedor. Serão apagados após 30 dias.», e o botão de enviar muda para «Concordar e enviar». O relato só é enviado quando você toca nesse botão; sua concordância fica registrada no dispositivo e não será perguntada novamente. Para não enviar, basta fechar a janela.</p>
+<p>Informações enviadas:</p>
+<ul>
+<li>Imagem da tela do jogo no momento em que o botão de som foi tocado (JPEG, lado maior de até 1024 pixels). Somente a tela desenhada pelo jogo é capturada; outros apps ou notificações do celular não aparecem</li>
+<li>Texto escrito (até 1000 caracteres)</li>
+<li>Posição no jogo (nome da batalha, etapa, número do ataque e tempo de batalha)</li>
+<li>Versão do app, tipo de dispositivo (Android·iOS), resolução da tela e idioma do jogo</li>
+<li>O mesmo número de instalação aleatório do supply depot, o segredo (no servidor, guardamos somente o hash) e o horário do envio</li>
+</ul>
+<p>Não enviamos e-mail, ID de publicidade nem identificador único do dispositivo. Não inclua informações pessoais, como nome ou contato, no texto. Se não houver internet, avisamos que o envio falhou e você poderá tentar de novo. Para evitar abusos, cada instalação pode enviar até 2 relatos por minuto e 30 por hora, e o tipo e o horário das solicitações são registrados com o número de instalação por 1 hora.</p>
+<p>Finalidade: encontrar e corrigir erros do jogo, decidir e conceder recompensas e prevenir abusos. Base do tratamento: consentimento obtido antes do envio.</p>
+<p>Forma de tratamento: os relatos só podem ser vistos pelo desenvolvedor e não podem ser lidos por outros jogadores. A cada cerca de 30 minutos, o desenvolvedor verifica os novos relatos e baixa a imagem da tela e o texto para o computador dele. Para triar os relatos com rapidez, enviamos ao modelo de IA da Anthropic (Claude, EUA) o «texto, imagem da tela, posição no jogo, versão do app, tipo de dispositivo, resolução da tela e idioma do jogo» do relato, para que ele estime se parece ser um erro. A Anthropic não usa esse conteúdo para treinar modelos de IA, conforme seus termos comerciais. A IA apenas registra uma estimativa; quem decide se é um erro e se há recompensa é o próprio desenvolvedor, e nenhuma penalidade é aplicada automaticamente com base nessa decisão.</p>
+<p>Caixa de correio: o resultado da avaliação (incluindo a recompensa) e os comunicados do desenvolvedor chegam na «Caixa de correio» da janela de som. Somente dispositivos que já enviaram ao menos um relato ao servidor verificam novas mensagens, usando o número de instalação e o segredo, a cada 10 minutos enquanto o app está em primeiro plano e ao abrir a caixa de correio. Dispositivos que nunca enviaram um relato não consultam o servidor sobre a caixa de correio. Ao tocar em «Receber», o servidor confirma o valor da recompensa e adiciona os war funds à parte de recompensa do correio do depósito uma única vez. As mensagens de avaliação são apagadas junto com o relato após 30 dias; por isso, a recompensa deve ser recebida em até 30 dias a partir da data do relato.</p>
+<h2>5. Processamento de pagamentos</h2>
+<p>Os pagamentos são processados pela Apple App Store e pelo Google Play, e a confirmação das compras é feita pela RevenueCat (Purchases) por meio do número de instalação. Para não perder pagamentos aprovados com atraso, o app se conecta à RevenueCat com o número de instalação ao iniciar. A RevenueCat trata as informações necessárias para confirmar as compras de acordo com a política própria dela. O desenvolvedor não recebe dados de cartão.</p>
+<p>O número de instalação existe somente no dispositivo e não é incluído em backups, como no iCloud. Ao desinstalar o app, tanto no Android quanto no iOS, a ligação entre o dispositivo e o depósito é desfeita. Os suprimentos que restarem no depósito não são recuperados automaticamente ao reinstalar o app.</p>
+<h2>6. Retenção e exclusão</h2>
+<ul>
+<li>Registros do depósito: mantidos enquanto você usar o depósito</li>
+<li>Relatos de «Avisar o desenvolvedor» (imagem, texto, posição no jogo e informações do dispositivo) e as mensagens de avaliação correspondentes: excluídos automaticamente do servidor 30 dias após o envio (limpeza a cada hora). As cópias baixadas no computador do desenvolvedor para verificação também são apagadas 30 dias após o download, e na lista de tarefas de correção ficam apenas o número do relato, a posição no jogo e o status do tratamento</li>
+<li>Registros de limite de solicitações: excluídos após 1 hora</li>
+</ul>
+<p>O número de instalação não é exibido na tela do jogo. Se quiser excluir seus registros, envie para <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> a data da compra e o número do pedido do recibo da loja. Localizaremos o número de instalação vinculado a essa compra, apagaremos os registros dele e informaremos o resultado. O depósito vazio de uma instalação que nunca fez compras não tem dados pessoais vinculados e não pode ser localizado. Reembolsos devem ser solicitados em cada loja.</p>
+<p>Se quiser apagar um relato de «Avisar o desenvolvedor» antes dos 30 dias, informe no mesmo endereço a data e o horário do envio e o texto que você escreveu. Vamos localizá-lo e apagá-lo.</p>
+<h2>7. Informações tratadas pelas lojas</h2>
+<p>O download e as atualizações do app, os relatórios de falhas e similares são tratados pela Apple App Store ou pelo Google Play, de acordo com as políticas de cada empresa.</p>
+<h2>8. Informações pessoais de crianças</h2>
+<p>Não coletamos informações que permitam identificar crianças. Se uma criança usar «Avisar o desenvolvedor», pedimos que os responsáveis fiquem atentos para que ela não inclua no texto informações como nome, escola ou contato. Se encontrarmos um relato com esse tipo de informação, o desenvolvedor o apagará.</p>
+<h2>9. Terceirização do tratamento</h2>
+<ul>
+<li>Anthropic, PBC (EUA): tratamento por modelo de IA (Claude) na triagem dos relatos de «Avisar o desenvolvedor» recebidos pelo desenvolvedor. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Transferência internacional</h2>
+<p>Anthropic, PBC (EUA, <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>): o «texto, a posição no jogo, a versão do app, o tipo de dispositivo, a resolução da tela, o idioma do jogo e a imagem da tela» dos relatos enviados por «Avisar o desenvolvedor» são transferidos, criptografados, pela internet quando o desenvolvedor tria os relatos (a cada cerca de 30 minutos). A finalidade é a triagem dos relatos. Conforme os termos e as políticas da Anthropic, os dados podem ser mantidos por um período determinado em registros de segurança, prevenção de abusos e operação, e não são usados para treinar modelos de IA. Se não quiser a transferência, basta não enviar relatos; as demais funções do jogo continuam disponíveis normalmente.</p>
+<h2>11. Contato</h2>
+<p>Dúvidas sobre privacidade: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Alterações</h2>
+<p>Se esta política mudar, publicaremos a alteração nesta página, junto com a data de vigência.</p>
+</section>
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности · Русский</h1>
+<h2>1. Кратко</h2>
+<p>В «Chosun Defender» нет регистрации и входа в аккаунт, нет рекламы и средств аналитики. Игровой прогресс хранится только на устройстве. Чтобы работал supply depot (склад снабжения) для необязательных покупок (supply crate, ящик снабжения), на сервере сохраняются случайный номер установки, созданный приложением, и данные, указанные в разделе 3 ниже. Сообщения, отправленные вами лично через «Сообщить разработчику» (снимок игрового экрана и написанный текст), удаляются через 30 дней, как описано в разделе 4. Мы не получаем имя, адрес электронной почты, номер телефона, местоположение, контакты и доступ к фотогалерее и не отслеживаем пользователей (трекинг).</p>
+<h2>2. Данные, хранящиеся на устройстве</h2>
+<ul>
+<li>Игровой прогресс (ход боя, отряды, результаты) и настройки хранятся только во внутреннем хранилище приложения на устройстве и не передаются разработчику. При удалении приложения они удаляются вместе с ним.</li>
+<li>На устройстве также хранятся случайный номер установки, который создаётся при первом запуске приложения, покупки, ожидающие подтверждения оплаты, и записи о снабжении, полученном со склада.</li>
+<li>Для функции «Сообщить разработчику» на устройстве также хранятся случайный секретный ключ, позволяющий открыть собственный почтовый ящик только с этого устройства, отметка о согласии с уведомлением и отметка о том, отправлялись ли сообщения на сервер.</li>
+</ul>
+<h2>3. Данные, хранящиеся на сервере supply depot</h2>
+<ul>
+<li>Случайный номер установки (это не имя, не адрес электронной почты и не уникальный идентификатор устройства) и время первого создания склада</li>
+<li>Остатки war funds (военных средств) и rations (провианта) на складе (доля, купленная за деньги, и доля, полученная как почтовая награда, учитываются отдельно) и количество покупок</li>
+<li>История покупок (номер транзакции в магазине, товар, выданное количество, цена, валюта, тип магазина, возврат средств, время)</li>
+<li>Записи о снабжении, полученном со склада, и о полученных почтовых наградах (номер запроса, количество, объём, списанный отдельно с купленной и с наградной долей, время)</li>
+<li>Время запросов (для ограничения числа запросов в минуту; через 1 минуту подлежит удалению)</li>
+</ul>
+<p>Место хранения: Supabase (регион Сеул). Когда передаются данные: при запуске приложения и при возврате в него читается остаток склада; при открытии окна supply depot, при покупке или получении снабжения; в период ожидания подтверждения оплаты. Пустой склад создаётся при первом запуске приложения, даже если вы ничего не покупали. Передача шифруется по HTTPS.</p>
+<p>При получении снабжения сначала расходуется купленная доля, а недостающая часть берётся из доли почтовых наград. При возврате средств изымается только купленная доля; доля почтовых наград не подлежит возврату и обналичиванию. На экране отображается их общая сумма.</p>
+<h2>4. «Сообщить разработчику» и почтовый ящик</h2>
+<p>В окне, которое открывается кнопкой звука на экране боя, через «Сообщить разработчику» можно сообщить о неполадках на экране. Если вы ничего не отправляете, ничего и не передаётся. Если ошибка подтверждается, мы вознаграждаем вас war funds.</p>
+<p>При первой отправке в форме отображается уведомление «Снимок игрового экрана и текст будут отправлены разработчику. Через 30 дней они удаляются.», а кнопка отправки меняется на «Согласиться и отправить». Сообщение отправляется только после нажатия этой кнопки; согласие записывается на устройстве, и в дальнейшем вопрос не повторяется. Если вы не хотите отправлять, просто закройте окно.</p>
+<p>Отправляемые данные:</p>
+<ul>
+<li>Снимок игрового экрана в момент нажатия кнопки звука (JPEG, длинная сторона не более 1024 пикселей). Снимается только изображение, нарисованное игрой; другие приложения и уведомления телефона не попадают в кадр</li>
+<li>Написанный вами текст (не более 1000 символов)</li>
+<li>Место в игре (название боя, этап, номер атаки, время боя)</li>
+<li>Версия приложения, тип устройства (Android·iOS), разрешение экрана, язык игры</li>
+<li>Тот же случайный номер установки, что и для supply depot, секретный ключ (на сервере хранится только хеш), время отправки</li>
+</ul>
+<p>Адрес электронной почты, рекламный ID и уникальный идентификатор устройства не отправляются. Не указывайте в тексте личные данные, например имя или контакты. Если нет интернета, приложение сообщит, что отправить не удалось, и предложит нажать кнопку ещё раз. Для защиты от злоупотреблений одна установка может отправлять не более 2 сообщений в минуту и 30 в час; тип и время запросов записываются вместе с номером установки в течение 1 часа.</p>
+<p>Цель использования: поиск и исправление игровых ошибок, решение о награде и её выдача, предотвращение злоупотреблений. Основание обработки: согласие, получаемое перед отправкой.</p>
+<p>Способ обработки: сообщения видит только разработчик; другие игроки их прочитать не могут. Разработчик примерно каждые 30 минут проверяет новые сообщения и сохраняет снимок экрана и текст на своём компьютере. Чтобы быстрее сортировать сообщения, мы отправляем «текст, снимок экрана, место в игре, версию приложения, тип устройства, разрешение экрана и язык игры» из сообщения в ИИ-модель Anthropic (Claude, США), чтобы она предположила, похоже ли это на ошибку. Согласно коммерческим условиям Anthropic эти данные не используются для обучения ИИ-моделей. ИИ лишь записывает предположение; является ли это ошибкой и полагается ли награда, решает лично разработчик, и по результату решения никакие неблагоприятные последствия автоматически не наступают.</p>
+<p>Почтовый ящик: результат решения (включая награду) и объявления разработчика приходят в «Почтовый ящик» в окне звука. Только устройство, с которого сообщение хотя бы раз попало на сервер, проверяет новую почту по номеру установки и секретному ключу каждые 10 минут, пока приложение на переднем плане, и при открытии почтового ящика. Устройство, которое ни разу не отправляло сообщений, не обращается к серверу за почтой. При нажатии «Получить» сервер проверяет сумму награды и один раз зачисляет war funds в долю почтовых наград supply depot. Письмо с решением удаляется вместе с сообщением через 30 дней, поэтому награду нужно получить в течение 30 дней со дня отправки сообщения.</p>
+<h2>5. Обработка платежей</h2>
+<p>Платежи обрабатывают Apple App Store и Google Play, а подтверждение покупок выполняет RevenueCat (Purchases) по номеру установки. Чтобы не пропустить платежи, подтверждаемые с задержкой, при запуске приложение связывается с RevenueCat по номеру установки. RevenueCat обрабатывает данные, необходимые для подтверждения покупки, по собственной политике. Данные карты разработчик не получает.</p>
+<p>Номер установки существует только на устройстве и не копируется в резервные копии, например в iCloud. При удалении приложения на Android и iOS связь устройства со складом разрывается. Снабжение, оставшееся на складе, автоматически не переносится в заново установленное приложение.</p>
+<h2>6. Хранение и удаление</h2>
+<ul>
+<li>Записи склада: хранятся, пока вы пользуетесь складом</li>
+<li>Сообщения «Сообщить разработчику» (снимок, текст, место в игре, данные устройства) и письма с решениями: автоматически удаляются с сервера через 30 дней после отправки (очистка каждый час). Копии, сохранённые на компьютере разработчика для проверки, также удаляются через 30 дней после получения; в списке задач на исправление остаются только номер сообщения, место в игре и статус обработки</li>
+<li>Записи об ограничении запросов: удаляются через 1 час</li>
+</ul>
+<p>Номер установки в игре не отображается. Если вы хотите удалить записи, отправьте на <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> дату покупки и номер заказа из квитанции магазина. Мы найдём номер установки, связанный с этой покупкой, удалим записи этой установки и сообщим вам о результате. Пустой склад установки, из которой покупок не было, не связан с персональными данными, поэтому найти его нельзя. Возврат средств оформляется в соответствующем магазине.</p>
+<p>Если вы хотите удалить сообщение «Сообщить разработчику» раньше чем через 30 дней, сообщите на тот же адрес дату и время отправки и написанный вами текст. Мы найдём и удалим его.</p>
+<h2>7. Данные, обрабатываемые магазинами</h2>
+<p>Загрузку и обновление приложения, отчёты о сбоях и т. п. обрабатывают Apple App Store или Google Play согласно собственным политикам.</p>
+<h2>8. Персональные данные детей</h2>
+<p>Мы не получаем информацию, позволяющую идентифицировать ребёнка. Если ребёнок пользуется «Сообщить разработчику», просим родителей следить за тем, чтобы в тексте не было таких данных, как имя, школа и контакты. Если мы обнаружим сообщение с такими данными, разработчик его удалит.</p>
+<h2>9. Передача обработки третьим лицам</h2>
+<ul>
+<li>Anthropic, PBC (США): обработка с помощью ИИ-модели (Claude) при сортировке сообщений «Сообщить разработчику», полученных разработчиком. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Трансграничная передача</h2>
+<p>Anthropic, PBC (США, <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>): «текст, место в игре, версия приложения, тип устройства, разрешение экрана, язык игры и снимок экрана» из сообщения, отправленного через «Сообщить разработчику», передаются в зашифрованном виде через интернет, когда разработчик сортирует сообщения (примерно каждые 30 минут). Цель — сортировка сообщений; согласно условиям и политикам Anthropic данные могут храниться установленный срок в журналах для обеспечения безопасности, предотвращения злоупотреблений и эксплуатации, но не используются для обучения ИИ-моделей. Если вы не хотите такой передачи, просто не отправляйте сообщения; остальные функции игры останутся доступными.</p>
+<h2>11. Обращения</h2>
+<p>Вопросы о персональных данных: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Изменения</h2>
+<p>При изменении этой политики мы опубликуем её на этой странице с указанием даты вступления в силу.</p>
+</section>
+<section id="id" lang="id">
+<h1>Kebijakan Privasi · Bahasa Indonesia</h1>
+<h2>1. Ringkasan</h2>
+<p>Chosun Defender tidak memerlukan pendaftaran atau login, dan tidak memiliki iklan maupun alat analitik. Progres permainan hanya disimpan di perangkat. Untuk mengoperasikan supply depot bagi pembelian opsional (supply crate), kami menyimpan nomor instalasi acak yang dibuat oleh aplikasi dan informasi pada butir 3 di bawah ini di server. Laporan yang Anda kirim sendiri melalui «Tell the developer» (gambar layar permainan dan teks yang Anda tulis) akan dihapus setelah 30 hari sesuai butir 4. Kami tidak menerima nama, email, nomor telepon, lokasi, kontak, maupun galeri foto, dan kami tidak melakukan pelacakan (tracking).</p>
+<h2>2. Informasi yang disimpan di perangkat</h2>
+<ul>
+<li>Progres permainan (jalannya pertempuran, pasukan, hasil) dan pengaturan hanya disimpan di ruang penyimpanan khusus aplikasi di dalam perangkat, dan tidak dikirim kepada pengembang. Data ini ikut terhapus saat aplikasi dihapus.</li>
+<li>Nomor instalasi acak yang dibuat saat aplikasi pertama kali dijalankan, serta catatan pembelian yang sedang menunggu konfirmasi pembayaran dan catatan suplai yang diambil dari depot, juga disimpan di perangkat.</li>
+<li>Untuk «Tell the developer», perangkat juga menyimpan kunci rahasia acak yang membuat hanya perangkat ini yang dapat membuka mailbox-nya, status persetujuan terhadap pemberitahuan, dan apakah laporan pernah dikirim ke server.</li>
+</ul>
+<h2>3. Informasi yang disimpan di server supply depot</h2>
+<ul>
+<li>Nomor instalasi acak (bukan nama, email, atau nomor unik perangkat) dan waktu depot pertama kali dibuat</li>
+<li>Saldo war funds dan rations di depot (bagian yang dibeli dengan uang tunai dan bagian yang diterima sebagai hadiah surat dihitung terpisah) serta jumlah pembelian</li>
+<li>Catatan pembelian (nomor transaksi toko, produk, jumlah yang diberikan, harga, mata uang, jenis toko, status pengembalian dana, waktu)</li>
+<li>Catatan pengambilan dari depot dan catatan penerimaan hadiah surat (nomor permintaan, jumlah, jumlah yang dipakai dari bagian yang dibeli dan bagian hadiah, waktu)</li>
+<li>Waktu permintaan (untuk pembatasan permintaan per menit; dihapus setelah lewat 1 menit)</li>
+</ul>
+<p>Lokasi penyimpanan: Supabase (region Seoul). Waktu pengiriman: saat aplikasi dimulai dan saat kembali ke aplikasi untuk membaca saldo depot, saat jendela supply depot dibuka atau saat melakukan pembelian atau pengambilan, dan selama menunggu konfirmasi pembayaran. Depot kosong dibuat saat aplikasi pertama kali dimulai meskipun Anda tidak membeli apa pun. Pengiriman dienkripsi dengan HTTPS.</p>
+<p>Saat mengambil suplai, bagian yang dibeli dipakai lebih dahulu, dan hanya kekurangannya yang diambil dari bagian hadiah surat. Jika terjadi pengembalian dana, hanya bagian yang dibeli yang ditarik; bagian hadiah surat tidak dapat dikembalikan dananya maupun diuangkan. Layar menampilkan jumlah gabungan keduanya.</p>
+<h2>4. Tell the developer dan mailbox</h2>
+<p>Di jendela yang muncul saat Anda menekan tombol suara pada layar pertempuran, Anda dapat melaporkan bagian layar yang tampak janggal melalui «Tell the developer». Jika tidak dikirim, tidak ada yang terkirim. Jika memang terbukti galat, Anda akan diberi hadiah berupa war funds.</p>
+<p>Saat pertama kali mengirim, formulir menampilkan pemberitahuan «Gambar layar permainan dan teks akan dikirim ke pengembang. Data dihapus setelah 30 hari.», dan tombol kirim berubah menjadi «Setuju dan kirim». Laporan baru terkirim jika Anda menekan tombol ini; persetujuan dicatat di perangkat tersebut sehingga tidak ditanyakan lagi. Jika tidak ingin mengirim, cukup tutup jendela.</p>
+<p>Informasi yang dikirim:</p>
+<ul>
+<li>Gambar layar permainan saat tombol suara ditekan (JPEG, sisi terpanjang maksimal 1024 piksel). Hanya layar yang digambar oleh permainan yang diambil; aplikasi lain atau notifikasi di ponsel tidak ikut terambil</li>
+<li>Teks yang Anda tulis (maksimal 1000 karakter)</li>
+<li>Posisi dalam permainan (nama pertempuran, tahap, serangan ke berapa, waktu pertempuran)</li>
+<li>Versi aplikasi, jenis perangkat (Android·iOS), resolusi layar, bahasa permainan</li>
+<li>Nomor instalasi acak yang sama dengan supply depot, kunci rahasia (server hanya menyimpan hash-nya), waktu pengiriman</li>
+</ul>
+<p>Email, ID iklan, dan nomor unik perangkat tidak dikirim. Jangan memasukkan informasi pribadi seperti nama atau kontak ke dalam teks. Jika tidak ada internet, Anda akan diberi tahu bahwa laporan gagal terkirim dan diminta menekan tombol lagi. Untuk mencegah penyalahgunaan, satu instalasi dapat mengirim hingga 2 laporan per menit dan 30 laporan per jam, dan jenis serta waktu permintaan dicatat bersama nomor instalasi selama 1 jam.</p>
+<p>Tujuan penggunaan: menemukan dan memperbaiki galat permainan, menentukan dan memberikan hadiah, serta mencegah penyalahgunaan. Dasar pemrosesan: persetujuan yang diberikan sebelum mengirim.</p>
+<p>Cara pemrosesan: laporan hanya dapat dilihat oleh pengembang dan tidak dapat dibaca pemain lain. Pengembang memeriksa laporan baru sekitar setiap 30 menit dan menyimpan gambar layar serta teks ke komputer pengembang. Untuk memilah laporan dengan cepat, «teks, gambar layar, posisi dalam permainan, versi aplikasi, jenis perangkat, resolusi layar, dan bahasa permainan» dari laporan dikirim ke model AI Anthropic (Claude, AS) agar memperkirakan apakah laporan tampak seperti galat. Anthropic tidak menggunakan isi ini untuk melatih model AI sesuai ketentuan komersialnya. AI hanya menulis perkiraan; penentuan apakah itu galat dan pemberian hadiah dilakukan langsung oleh pengembang, dan tidak ada kerugian otomatis yang timbul dari penentuan tersebut.</p>
+<p>Mailbox: hasil penentuan (termasuk hadiah) dan pengumuman pengembang masuk ke «Mailbox» di jendela suara. Hanya perangkat yang pernah mengirim laporan ke server yang memeriksa surat baru dengan nomor instalasi dan kunci rahasia, yaitu setiap 10 menit saat aplikasi berada di layar depan dan saat mailbox dibuka. Perangkat yang belum pernah mengirim laporan tidak menanyakan mailbox ke server. Saat Anda menekan «Terima», server memeriksa jumlah hadiah lalu memasukkan war funds ke bagian hadiah surat di supply depot hanya satu kali. Surat penentuan dihapus bersama laporan setelah 30 hari, sehingga hadiah harus diterima dalam 30 hari sejak tanggal laporan.</p>
+<h2>5. Pemrosesan pembayaran</h2>
+<p>Pembayaran diproses oleh Apple App Store dan Google Play, dan konfirmasi pembelian dilakukan oleh RevenueCat (Purchases) dengan nomor instalasi. Agar tidak melewatkan pembayaran yang disetujui terlambat, aplikasi menghubungkan diri ke RevenueCat dengan nomor instalasi saat dimulai. RevenueCat memproses informasi yang diperlukan untuk konfirmasi pembelian sesuai kebijakannya sendiri. Pengembang tidak menerima data kartu.</p>
+<p>Nomor instalasi hanya ada di perangkat dan tidak dicadangkan ke iCloud atau layanan sejenis. Jika aplikasi dihapus, hubungan antara perangkat dan depot terputus di Android maupun iOS. Suplai yang tersisa di depot tidak otomatis berlanjut pada aplikasi yang dipasang ulang.</p>
+<h2>6. Penyimpanan dan penghapusan</h2>
+<ul>
+<li>Catatan depot: disimpan selama depot digunakan</li>
+<li>Laporan «Tell the developer» (gambar, teks, posisi dalam permainan, informasi perangkat) dan surat penentuannya: dihapus otomatis dari server 30 hari setelah dikirim (dibersihkan setiap jam). Salinan yang diterima pengembang di komputernya untuk pemeriksaan juga dihapus 30 hari setelah diterima, dan pada daftar perbaikan hanya tersisa nomor laporan, posisi dalam permainan, dan status penanganan</li>
+<li>Catatan pembatasan permintaan: dihapus setelah 1 jam</li>
+</ul>
+<p>Nomor instalasi tidak ditampilkan di layar permainan. Jika Anda ingin catatan dihapus, kirimkan tanggal pembelian dan nomor pesanan pada tanda terima toko ke <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a>. Kami akan mencari nomor instalasi yang terhubung dengan pembelian tersebut, menghapus catatan nomor instalasi itu, dan memberi tahu hasilnya. Depot kosong dari instalasi yang tidak pernah membeli tidak memiliki data pribadi yang terhubung sehingga tidak dapat ditemukan secara spesifik. Pengembalian dana diajukan di masing-masing toko.</p>
+<p>Jika Anda ingin menghapus laporan «Tell the developer» sebelum 30 hari, beri tahu kami tanggal dan jam pengiriman serta teks yang Anda tulis ke alamat yang sama. Kami akan mencarinya dan menghapusnya.</p>
+<h2>7. Informasi yang diproses toko</h2>
+<p>Pengunduhan dan pembaruan aplikasi, laporan crash, dan sebagainya diproses oleh Apple App Store atau Google Play sesuai kebijakan masing-masing.</p>
+<h2>8. Informasi pribadi anak</h2>
+<p>Kami tidak menerima informasi yang dapat mengidentifikasi anak. Jika anak menggunakan «Tell the developer», mohon orang tua atau wali memastikan agar informasi seperti nama, sekolah, atau kontak tidak dimasukkan ke dalam teks. Jika kami menemukan laporan yang berisi informasi tersebut, pengembang akan menghapusnya.</p>
+<h2>9. Pengalihan pemrosesan</h2>
+<ul>
+<li>Anthropic, PBC (AS): memproses dengan model AI (Claude) saat mengklasifikasikan laporan «Tell the developer» yang diterima pengembang. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h2>10. Transfer ke luar negeri</h2>
+<p>Anthropic, PBC (AS, <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>): «teks, posisi dalam permainan, versi aplikasi, jenis perangkat, resolusi layar, bahasa permainan, dan gambar layar» dari laporan yang dikirim melalui «Tell the developer» ditransfer secara terenkripsi melalui internet saat pengembang mengklasifikasikan laporan (sekitar setiap 30 menit). Tujuannya adalah klasifikasi laporan; sesuai ketentuan dan kebijakan Anthropic, data dapat disimpan selama jangka waktu tertentu dalam catatan untuk keamanan, pencegahan penyalahgunaan, dan operasional, dan tidak digunakan untuk melatih model AI. Jika Anda tidak ingin data ditransfer, cukup jangan kirim laporan; fitur permainan lainnya tetap dapat digunakan.</p>
+<h2>11. Kontak</h2>
+<p>Pertanyaan terkait privasi: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>12. Perubahan</h2>
+<p>Jika kebijakan ini berubah, perubahan akan diumumkan di halaman ini beserta tanggal berlakunya.</p>
 </section>
 </body>
 </html>
