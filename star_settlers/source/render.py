@@ -25,7 +25,7 @@ APP_NAME = '우주 개척단 (Star Settlers)'
 PACKAGE = 'com.mkideabox.starsettlers'
 DEVELOPER = 'mkideabox'
 EMAIL = 'mkideabox.feedback@gmail.com'
-EFFECTIVE_DATE = '2026-11-08'
+EFFECTIVE_DATE = '2026-12-19'
 PUBLIC_URL = 'https://rumururu.github.io/mkideabox/star_settlers/privacy.html'
 LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'de', 'pt', 'ru', 'id']
 HTML_LANG = {'zh': 'zh-Hans'}  # <section lang> 값이 언어 코드와 다른 경우
@@ -96,7 +96,9 @@ def render_html(content: dict) -> str:
         lines.append(f'<p class="meta">{html.escape(effective(lang))}</p>')
         for i, (heading, body) in enumerate(lang['sections'], 1):
             lines.append(f'<h2>{i}. {html.escape(heading)}</h2>')
-            lines.append(f'<p>{linkify(body)}</p>')
+            # 빈 줄은 문단, 줄바꿈은 <br> (목록 '- ' 줄 등)
+            for para in body.split('\n\n'):
+                lines.append('<p>' + '<br>\n'.join(linkify(x) for x in para.split('\n')) + '</p>')
         lines.append('</section>')
     lines += ['</body>', '</html>']
     return '\n'.join(lines) + '\n'
