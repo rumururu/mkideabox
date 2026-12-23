@@ -2,7 +2,7 @@
 
 MemoryFit (FSRS-based memory training app)
 
-Last updated: November 8, 2026
+Last updated: December 23, 2026
 
 ## 1. Information We Collect
 
@@ -26,7 +26,7 @@ Last updated: November 8, 2026
 
 - Crash and diagnostic information, such as error details and time, app version, device model, and operating system. App versions with error reporting enabled may send this information to Sentry.
 
-- Usage analytics: an account identifier (including an automatically created anonymous account), event types for app opens, deep links, deck installation or publication, sharing, review prompt display, and study session starts, completions, or explicit abandonment; identifiers for study sessions, decks, shared decks, and templates; card counts; study scope, installation source, deck category, and publication credit price; device event time and server receipt time. Analytics events do not include card front or back content.
+- Usage analytics: an account identifier (including an automatically created anonymous account), event types for first app launch, app opens, deep links, onboarding steps, deck installation or publication, sharing, review prompt display, study session starts, completions, or explicit abandonment, first card rating, first study goal choice, reminder prompt responses, notification permission results, and purchase screen views; the first card rating value and the number of cards due when the reminder prompt is shown; identifiers for study sessions, decks, shared decks, and templates; card counts; study scope, installation source, deck category, and publication credit price; device event time and server receipt time. Analytics events do not include card front or back content.
 
 ## 2. How We Use Information
 
@@ -50,7 +50,7 @@ Last updated: November 8, 2026
 
 - To analyze app usage and the flow of study session starts, completions, and explicit abandonment linked to an account identifier. A start without an outcome event does not by itself prove that a user abandoned the session.
 
-Usage analytics events are temporarily stored on your device when an account identifier is available. The app may create an anonymous account even if you do not sign in with email or a social provider, so analytics events may be linked to that account. Events recorded without an account identifier are not saved, and events saved for one account are not assigned to a later account. The app attempts to send events to Supabase in a batch when a certain number have accumulated or the app moves to the background. Failed transfers are retried. When the device storage limit is reached, the oldest records are removed first.
+Usage analytics events are temporarily stored on your device when an account identifier is available. The app may create an anonymous account even if you do not sign in with email or a social provider, so analytics events may be linked to that account. After a fresh install, up to 50 events recorded before an account exists are held on the device and linked to the first account created or confirmed on that device. Once a device has had an account, events recorded without an account identifier are not saved, and events saved for one account are not assigned to a later account. The app attempts to send events to Supabase in a batch when a certain number have accumulated or the app moves to the background. Failed transfers are retried. When the device storage limit is reached, the oldest records are removed first.
 
 ## 3. AI Features and Third-Party AI Processing
 
@@ -172,6 +172,7 @@ Phone: +82-10-4732-7825
 
 ## 13. Changes
 
+- December 23, 2026: Added analytics events for onboarding, the first study session, notification permission, and the purchase screen, and described how events recorded before the first account is created are linked to that account.
 - November 8, 2026: Added device sync data storage, subscription status processing, and retention for the Premium subscription (device sync and monthly AI credits).
 
 - September 27, 2026: Added details about account-linked usage analytics, including anonymous accounts, batch transfer, retention, and records that may remain after account deletion.
