@@ -27,7 +27,7 @@ a { color: #2b5fbf; word-break: break-all; }
 <p class="meta">클레어의 우주센터 (Claire&#x27;s Space Center) &middot; <code>com.mkideabox.clairesspace</code><br>
 개발자 MK Ideabox &middot; <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a><br>
 시행일 / Effective date: 2026-12-25</p>
-<nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
+<nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a><a href="#zh">简体中文</a><a href="#es">Español</a><a href="#fr">Français</a><a href="#de">Deutsch</a><a href="#pt">Português</a><a href="#ru">Русский</a><a href="#id">Bahasa Indonesia</a></nav>
 
 <section id="ko" lang="ko">
 <h1>개인정보처리방침 &middot; 한국어</h1>
@@ -92,7 +92,7 @@ a { color: #2b5fbf; word-break: break-all; }
 <p>The developer checks new reports about every 30 minutes and saves the screen pictures and text to the developer's computer. To sort reports quickly, we send the report's “text, picture of the game screen, the name of the screen you were on, app version, platform, and language” to Anthropic's AI model (Claude, United States) and have it guess whether the report looks like a fault. The install id is not sent. Under its commercial terms, Anthropic does not use this content to train AI models. The AI only writes a guess; the developer decides personally whether it is a fault and whether to give a reward, and no penalty is applied to you automatically based on that decision.</p>
 <p>Retention: Reports and pictures on the server are deleted automatically 30 days after you send them, and the copies (pictures and text) the developer saved to the developer's computer are deleted 30 days after they were received.</p>
 <h3>Invite friends</h3>
-<p>Invite a Friend: When you use the friend invitation feature, we store the invitation code, the time the invitation was created, the random installation IDs of the inviting device and of the device that received the invitation and installed the app, and the installation time of the invited device (on Android, the installation time reported by Google Play) on our servers, and use them to provide rewards and prevent misuse. When you send an invitation, your device's region setting (country) is sent along with it. It is used only to determine whether invitation rewards are offered in that country, and it is not stored. We do not collect the name or contact information of the invited person, and you send the invitation message yourself using the app you choose. We keep the records for 180 days after the invitation ends and then delete them, and you can delete them immediately with “Delete Invite History” on the Settings → “Invite a Friend” screen in the app. However, to prevent misuse such as receiving the same reward again, we retain the number of times a reward has been received for each random installation ID.</p>
+<p>Invite a Friend: If you use the friend invitation feature, we store on our servers the invite code, the time the invite was created, the random installation IDs of the inviting device and of the device that was invited and installed the app, and the installation time of the invited device (on Android, the installation time reported by Google Play), and we use them to grant rewards and prevent abuse. When you send an invite, the device's region setting (country) is sent along with it; it is used only to determine whether invite rewards are offered in that country, and it is not stored. We do not collect the name or contact details of the person invited, and the invite message is sent by you directly through the app that you choose. Records are kept for 180 days after the invite ends and are then deleted, and you can delete them immediately by using "Delete Invite History" on the Settings → "Invite a Friend" screen of the app. However, to prevent abuse in which the same reward is received again, we retain the number of times a reward has been received for each random installation ID.</p>
 <h2>4. Processors and transfers outside Korea</h2>
 <h3>Processors</h3>
 <ul>
@@ -112,6 +112,342 @@ a { color: #2b5fbf; word-break: break-all; }
 <p>Privacy questions: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
 <h2>10. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with its effective date.</p>
+</section>
+<section id="ja" lang="ja">
+<h1>プライバシーポリシー &middot; 日本語</h1>
+<h2>1. 概要</h2>
+<p>クレアの宇宙センターには、会員登録・ログインがなく、広告・分析もありません。ゲームの進行状況は端末にのみ保存されます。任意購入(星のかけら)とメールボックスを利用する場合に限り、星のかけらウォレットのために下記3項の情報を保存します。「開発者に知らせる」で報告を送信すると、そのゲーム画面の写真とテキストを受け取り、報告を仕分けるためにAnthropicのAIで処理します(3項・4項)。氏名・メールアドレス・位置情報・連絡先は取得せず、トラッキング(追跡)も行いません。</p>
+<h2>2. 端末に保存される情報</h2>
+<ul>
+<li>ゲームの進行状況(センター・施設・依頼・研究の状態)と設定は、端末内のアプリ専用の保存領域にのみ保存され、開発者には送信されません。アプリを削除すると、これらも一緒に削除されます。</li>
+</ul>
+<h2>3. ウォレットサーバーに保存する情報</h2>
+<ul>
+<li>アプリが最初に作成したランダムなインストール番号(氏名・メールアドレス・端末固有番号ではありません)</li>
+<li>星のかけら・チケットの残高と永続的な許可、センターごとのデータボックスの累計</li>
+<li>購入記録(ストアの取引番号・商品・価格・通貨)、ギフト・メールの受け取り記録</li>
+<li>リクエスト時刻(1分あたりのリクエスト制限用、10分後に削除)</li>
+</ul>
+<p>保存場所:Supabase(ソウルリージョン)。送信のタイミング:ショップやメールボックスを開いたとき、またはショップのボタンを押したときのみ。送信はHTTPSで暗号化されます。</p>
+<h3>開発者に知らせる(不具合の報告)</h3>
+<p>ゲームの「開発者に知らせる」で報告を送信するときに限り、その時点のゲーム画面の写真(小さく縮小したJPEG)、ご自身で書いたテキスト(200文字以内)、表示していた画面名、アプリのバージョン・プラットフォーム・言語を、上記のインストール番号とともに保存します。初めて送信するときに同意を取得します。開発者が不具合かどうかを確認し、確認結果と報酬を同じインストール番号のメールボックスに送る目的にのみ使用します。ゲーム画面以外の写真や連絡先は取得しません。</p>
+<p>開発者は新しい報告を約30分ごとに確認し、画面の写真とテキストを開発者のコンピューターに保存します。報告を素早く仕分けるために、AnthropicのAIモデル(Claude、米国)に報告の「テキスト・ゲーム画面の写真・表示していた画面名・アプリのバージョン・プラットフォーム・言語」を送り、不具合と思われるかどうかを推測させます。インストール番号は送信しません。Anthropicは商用利用規約に基づき、この内容をAIモデルの学習に使用しません。AIは推測を記すだけであり、不具合かどうかと報酬は開発者が直接判定し、判定によって自動的に不利益が生じることはありません。</p>
+<p>保管:サーバー上の報告と写真は、送信から30日が経過すると自動的に削除され、開発者が開発者のコンピューターに保存したコピー(写真・テキスト)も、受け取りから30日が経過すると削除します。</p>
+<h3>友だち招待</h3>
+<p>友だち招待: 友だち招待機能をご利用になると、招待コード、招待を作成した日時、招待した端末と招待を受けてインストールした端末のランダムなインストールID、招待を受けた端末のインストール日時(AndroidではGoogle Playが通知するインストール日時)をサーバーに保存し、報酬の付与と不正利用の防止に使用します。招待を送る際には、端末の地域設定(国)も併せて送信しますが、これはその国で招待報酬を付与するかどうかを決めるためにのみ使用し、保存はしません。招待を受けた方のお名前や連絡先は取得せず、招待メッセージはご利用者さまが選んだアプリを通じてご自身で送信します。記録は招待が終了した後180日間保管してから削除し、アプリの「設定」→「友だち招待」画面にある「招待履歴を削除」からすぐに削除することもできます。ただし、同じ報酬を再度受け取る不正利用を防ぐため、ランダムなインストールIDごとの報酬の受け取り回数は残します。</p>
+<h2>4. 処理の委託と国外への移転</h2>
+<h3>処理の委託</h3>
+<ul>
+<li>Anthropic, PBC(米国):開発者が受け取った「開発者に知らせる」の報告を仕分ける際に、AIモデル(Claude)で処理。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>国外への移転</h3>
+<p>Anthropic, PBC(米国):「開発者に知らせる」で送信された報告の「テキスト・表示していた画面名・アプリのバージョン・プラットフォーム・言語とゲーム画面の写真」が、開発者が報告を仕分ける際(約30分ごと)にインターネットを通じて暗号化されて移転されます。目的は報告の仕分けであり、Anthropicの規約とポリシーに従い、セキュリティ・不正利用の防止・運営のための記録として定められた期間保管されることがあり、AIモデルの学習には使用されません。移転を望まない場合は報告を送信しなければよく、ゲームの他の機能はそのままご利用いただけます。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. 決済処理</h2>
+<p>決済はApple App StoreおよびGoogle Playが処理し、購入の確認はRevenueCat(Purchases)がインストール番号で行います。カード情報を開発者が受け取ることはありません。iOSでは、インストール番号をユーザーのiCloudキーバリューストアに保存するため、再インストールしてもウォレットが引き継がれます。Androidでは、アプリを削除すると、端末のウォレットとの紐づけも削除されます。</p>
+<h2>6. 保管と削除</h2>
+<p>ウォレットの記録は、ウォレットを利用している間保管します。設定 → 購入カードのウォレット番号を <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> に送信して削除を依頼すると、該当するインストール番号の記録を削除します。返金は各ストアで申請してください。</p>
+<h2>7. ストアが処理する情報</h2>
+<p>アプリのダウンロードとアップデート、クラッシュレポートなどは、Apple App StoreまたはGoogle Playが各社のポリシーに従って処理します。</p>
+<h2>8. 子どもの個人情報</h2>
+<p>子どもを識別できる情報は取得しません。</p>
+<h2>9. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせ:<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. 変更</h2>
+<p>本ポリシーが変更された場合は、施行日とともに本ページに掲載します。</p>
+</section>
+<section id="zh" lang="zh">
+<h1>隐私政策 &middot; 简体中文</h1>
+<h2>1. 概要</h2>
+<p>克莱尔的航天中心没有会员注册和登录,也没有广告和数据分析。游戏进度仅保存在设备上。只有在使用可选购买(星之碎片)和邮箱时,才会为星之碎片钱包保存下文第3项所列信息。通过「告诉开发者」发送反馈时,会收到当时的游戏画面照片和文字,并为了对反馈进行分类,使用Anthropic的AI进行处理(第3项、第4项)。不收集姓名、电子邮件、位置和联系方式,也不进行追踪(跟踪)。</p>
+<h2>2. 保存在设备上的信息</h2>
+<ul>
+<li>游戏进度(中心、设施、委托、研究状态)和设置仅保存在设备内应用专用的存储空间中,不会传送给开发者。删除应用时会一并删除。</li>
+</ul>
+<h2>3. 保存在钱包服务器上的信息</h2>
+<ul>
+<li>应用首次生成的随机安装编号(不是姓名、电子邮件或设备唯一编号)</li>
+<li>星之碎片和票券余额、永久许可、各中心的数据箱累计数量</li>
+<li>购买记录(商店交易编号、商品、价格、货币)、礼物和邮件领取记录</li>
+<li>请求时间(用于每分钟请求次数限制,10分钟后删除)</li>
+</ul>
+<p>存储位置:Supabase(首尔区域)。传送时间:仅在打开商店或邮箱,或点击商店按钮时。传送通过HTTPS加密。</p>
+<h3>告诉开发者(错误反馈)</h3>
+<p>仅在通过游戏中的「告诉开发者」发送反馈时,才会将当时的游戏画面照片(缩小的JPEG)、您亲自填写的文字(200字以内)、正在查看的画面名称、应用版本、平台和语言,与上述安装编号一并保存。首次发送时会征得您的同意。这些信息仅用于开发者确认是否为错误,并将确认结果和奖励发送到同一安装编号的邮箱。不会收集游戏画面以外的照片和联系方式。</p>
+<p>开发者大约每30分钟查看一次新的反馈,并将画面照片和文字下载到开发者的电脑上。为了尽快对反馈进行分类,会将反馈中的「文字、游戏画面照片、正在查看的画面名称、应用版本、平台、语言」发送给Anthropic的AI模型(Claude,美国),让其推测是否像是错误。不会发送安装编号。根据商业条款,Anthropic不会将这些内容用于AI模型训练。AI只给出推测,是否为错误以及奖励由开发者亲自判定,也不会根据判定自动产生任何不利后果。</p>
+<p>保存期限:服务器上的反馈和照片在发送30天后自动删除,开发者下载到开发者电脑上的副本(照片、文字)也在下载30天后删除。</p>
+<h3>邀请好友</h3>
+<p>邀请好友：使用邀请好友功能时，我们会在服务器上保存邀请码、邀请生成时间、发出邀请的设备与接受邀请并安装的设备的随机安装ID，以及受邀设备的安装时间（Android 设备为 Google Play 提供的安装时间），用于发放奖励和防止不正当使用。发送邀请时，会一并发送设备的地区设置（国家），该信息仅用于判断该国家是否提供邀请奖励，不会被保存。我们不会收集受邀人的姓名或联系方式，邀请消息由用户通过自行选择的应用亲自发送。邀请结束后，相关记录将保存180天，之后予以删除，您也可以通过应用「设置」→「邀请好友」界面中的「删除邀请记录」立即删除。但为防止重复领取同一奖励的不正当使用，我们会按随机安装ID保留已领取奖励的次数。</p>
+<h2>4. 处理委托与向境外传输</h2>
+<h3>处理委托</h3>
+<ul>
+<li>Anthropic, PBC(美国):在对开发者收到的「告诉开发者」反馈进行分类时,通过AI模型(Claude)进行处理。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>向境外传输</h3>
+<p>Anthropic, PBC(美国):通过「告诉开发者」发送的反馈中的「文字、正在查看的画面名称、应用版本、平台、语言以及游戏画面照片」,会在开发者对反馈进行分类时(大约每30分钟一次)通过互联网加密传输。目的是对反馈进行分类;根据Anthropic的条款和政策,出于安全、防止滥用和运营目的,这些内容可能会在规定期限内作为记录保存,但不会用于AI模型训练。如不希望进行传输,不发送反馈即可,游戏的其他功能仍可照常使用。<a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. 支付处理</h2>
+<p>支付由Apple App Store和Google Play处理,购买确认由RevenueCat(Purchases)通过安装编号进行。开发者不会收到银行卡信息。在iOS上,安装编号会保存在用户的iCloud键值存储中,因此重新安装后钱包仍可延续。在Android上,删除应用后,设备上的钱包关联也会被删除。</p>
+<h2>6. 保存与删除</h2>
+<p>钱包记录在使用钱包期间保存。将设置 → 购买卡片中的钱包编号发送至<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a>并请求删除后,将删除该安装编号的记录。退款请在各商店申请。</p>
+<h2>7. 由商店处理的信息</h2>
+<p>应用的下载和更新、崩溃报告等,由Apple App Store或Google Play按照各自的政策处理。</p>
+<h2>8. 儿童的个人信息</h2>
+<p>不收集可识别儿童身份的信息。</p>
+<h2>9. 咨询</h2>
+<p>个人信息相关咨询:<a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. 变更</h2>
+<p>本政策如有变更,将与施行日期一并发布在本页面上。</p>
+</section>
+<section id="es" lang="es">
+<h1>Política de privacidad &middot; Español</h1>
+<h2>1. Resumen</h2>
+<p>El centro espacial de Claire no tiene registro de usuarios ni inicio de sesión, y no incluye publicidad ni analítica. El progreso del juego se guarda únicamente en el dispositivo. Solo si usted utiliza la compra opcional (Fragmentos de estrella) y el buzón, se guarda la información indicada en el apartado 3 para el monedero de fragmentos de estrella. Si envía un informe mediante «Avisar al desarrollador», recibimos la captura de pantalla del juego y el texto, y, para clasificar los informes, se procesan con la IA de Anthropic (apartados 3 y 4). No recibimos nombre, correo electrónico, ubicación ni datos de contacto, y no realizamos seguimiento (tracking).</p>
+<h2>2. Información que se guarda en el dispositivo</h2>
+<ul>
+<li>El progreso del juego (estado del centro, las instalaciones, los encargos y las investigaciones) y los ajustes se guardan solo en el espacio de almacenamiento exclusivo de la aplicación dentro del dispositivo y no se envían al desarrollador. Se eliminan al desinstalar la aplicación.</li>
+</ul>
+<h2>3. Información que se guarda en el servidor del monedero</h2>
+<ul>
+<li>Un número de instalación aleatorio creado por la aplicación la primera vez (no es un nombre, un correo electrónico ni un identificador único del dispositivo)</li>
+<li>El saldo de fragmentos de estrella y de billetes, los permisos permanentes y el total acumulado de cajas de datos por centro</li>
+<li>El historial de compras (número de transacción de la tienda, producto, precio y moneda) y el registro de regalos y de recogida de correo</li>
+<li>La hora de las solicitudes (para limitar las solicitudes por minuto; se elimina tras 10 minutos)</li>
+</ul>
+<p>Lugar de almacenamiento: Supabase (región de Seúl). Momento del envío: solo al abrir la tienda o el buzón, o al pulsar un botón de la tienda. El envío se cifra mediante HTTPS.</p>
+<h3>Avisar al desarrollador (informe de errores)</h3>
+<p>Solo cuando envía un informe mediante «Avisar al desarrollador» del juego, se guardan la captura de pantalla del juego en ese momento (JPEG reducido), el texto que usted escriba (hasta 200 caracteres), el nombre de la pantalla que estaba viendo, y la versión de la aplicación, la plataforma y el idioma, junto con el número de instalación indicado arriba. Se le pide su consentimiento la primera vez que envía un informe. Se utilizan únicamente para que el desarrollador compruebe si se trata de un error y envíe el resultado de la comprobación y la recompensa al buzón del mismo número de instalación. No recibimos fotos ni datos de contacto ajenos a la pantalla del juego.</p>
+<p>El desarrollador revisa los informes nuevos aproximadamente cada 30 minutos y descarga la captura de pantalla y el texto a su ordenador. Para clasificar los informes con rapidez, envía «el texto, la captura de pantalla del juego, el nombre de la pantalla que se estaba viendo, la versión de la aplicación, la plataforma y el idioma» del informe a un modelo de IA de Anthropic (Claude, Estados Unidos) para que estime si parece un error. No se envía el número de instalación. Conforme a sus condiciones comerciales, Anthropic no utiliza este contenido para entrenar modelos de IA. La IA solo anota una estimación; si se trata de un error y la recompensa los decide directamente el desarrollador, y de la decisión no se deriva automáticamente ningún perjuicio.</p>
+<p>Conservación: los informes y las capturas del servidor se eliminan automáticamente cuando han transcurrido 30 días desde su envío, y las copias (capturas y texto) que el desarrollador descargó a su ordenador también se eliminan cuando han transcurrido 30 días desde su descarga.</p>
+<h3>Invitar a amigos</h3>
+<p>Invitar amigos: Si utiliza la función de invitar amigos, almacenamos en nuestro servidor el código de invitación, la hora en que se creó la invitación, el ID de instalación aleatorio del dispositivo que invita y del dispositivo que ha recibido la invitación y la ha instalado, y la hora de instalación del dispositivo invitado (en Android, la hora de instalación que comunica Google Play), y los utilizamos para otorgar recompensas y prevenir usos fraudulentos. Al enviar una invitación, se envía también la configuración regional (país) del dispositivo, que se utiliza únicamente para determinar si en ese país se otorgan recompensas por invitación, y no se almacena. No recibimos el nombre ni los datos de contacto de la persona invitada, y el mensaje de invitación lo envía directamente el usuario mediante la aplicación que elija. Los registros se conservan durante 180 días después de que finalice la invitación y, transcurrido ese plazo, se eliminan; también puede borrarlos de inmediato mediante «Borrar invitaciones» en la pantalla «Invitar amigos» de «Ajustes» de la aplicación. No obstante, para evitar el uso fraudulento consistente en recibir de nuevo la misma recompensa, se conserva el número de veces que se ha recibido una recompensa por cada ID de instalación aleatorio.</p>
+<h2>4. Encargo del tratamiento y transferencia al extranjero</h2>
+<h3>Encargo del tratamiento</h3>
+<ul>
+<li>Anthropic, PBC (Estados Unidos): tratamiento mediante un modelo de IA (Claude) al clasificar los informes de «Avisar al desarrollador» recibidos por el desarrollador. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Transferencia al extranjero</h3>
+<p>Anthropic, PBC (Estados Unidos): «el texto, el nombre de la pantalla que se estaba viendo, la versión de la aplicación, la plataforma, el idioma y la captura de pantalla del juego» de los informes enviados mediante «Avisar al desarrollador» se transfieren cifrados por Internet cuando el desarrollador clasifica los informes (aproximadamente cada 30 minutos). La finalidad es la clasificación de los informes; conforme a las condiciones y políticas de Anthropic, pueden conservarse durante un período determinado en registros de seguridad, prevención de abusos y operación, y no se utilizan para entrenar modelos de IA. Si no desea la transferencia, basta con no enviar informes, y podrá seguir usando las demás funciones del juego sin cambios. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Procesamiento de pagos</h2>
+<p>Los pagos los procesan Apple App Store y Google Play, y la verificación de las compras la realiza RevenueCat (Purchases) mediante el número de instalación. El desarrollador no recibe los datos de la tarjeta. En iOS, el número de instalación se guarda en el almacén de clave-valor de iCloud del usuario, de modo que el monedero se mantiene aunque se vuelva a instalar la aplicación. En Android, si se elimina la aplicación, también se elimina el vínculo del monedero en el dispositivo.</p>
+<h2>6. Conservación y eliminación</h2>
+<p>Los registros del monedero se conservan mientras se use el monedero. Si solicita la eliminación enviando a <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> el número de monedero que figura en Ajustes → tarjeta de compras, se eliminarán los registros de ese número de instalación. Los reembolsos se solicitan en cada tienda.</p>
+<h2>7. Información que tratan las tiendas</h2>
+<p>La descarga y las actualizaciones de la aplicación, los informes de fallos y similares los trata Apple App Store o Google Play conforme a las políticas de cada empresa.</p>
+<h2>8. Información personal de menores</h2>
+<p>No recibimos información que permita identificar a menores.</p>
+<h2>9. Contacto</h2>
+<p>Consultas sobre privacidad: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Cambios</h2>
+<p>Si esta política cambia, se publicará en esta página junto con la fecha de entrada en vigor.</p>
+</section>
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité &middot; Français</h1>
+<h2>1. Résumé</h2>
+<p>Le centre spatial de Claire ne comporte ni inscription ni connexion, ni publicité, ni outil d'analyse. La progression du jeu est enregistrée uniquement sur l'appareil. Les informations mentionnées à l'article 3 ci-dessous ne sont enregistrées, pour le portefeuille de fragments d'étoile, que si vous effectuez un achat facultatif (fragments d'étoile) ou utilisez la boîte aux lettres. Lorsque vous envoyez un signalement via « Prévenir le développeur », nous recevons la capture d'écran du jeu et le texte, et nous les traitons avec l'IA d'Anthropic afin de trier les signalements (articles 3 et 4). Nous ne recevons ni nom, ni adresse e-mail, ni localisation, ni coordonnées, et nous n'effectuons aucun suivi (tracking).</p>
+<h2>2. Informations enregistrées sur l'appareil</h2>
+<ul>
+<li>La progression du jeu (état du centre, des installations, des commandes et des recherches) et les réglages sont enregistrés uniquement dans l'espace de stockage réservé à l'application sur l'appareil et ne sont pas transmis au développeur. Ils sont supprimés avec l'application lorsque vous la désinstallez.</li>
+</ul>
+<h2>3. Informations enregistrées sur le serveur du portefeuille</h2>
+<ul>
+<li>Un numéro d'installation aléatoire créé par l'application lors de son premier lancement (il ne s'agit ni d'un nom, ni d'une adresse e-mail, ni d'un identifiant unique de l'appareil)</li>
+<li>Les soldes de fragments d'étoile et de tickets, les autorisations permanentes, ainsi que le cumul des caisses de données par centre</li>
+<li>L'historique des achats (numéro de transaction du store, produit, prix, devise) et l'historique de réception des cadeaux et du courrier</li>
+<li>L'heure des requêtes (pour limiter le nombre de requêtes par minute ; supprimée au bout de 10 minutes)</li>
+</ul>
+<p>Lieu de stockage : Supabase (région de Séoul). Moment de la transmission : uniquement lorsque vous ouvrez la boutique ou la boîte aux lettres, ou appuyez sur un bouton de la boutique. La transmission est chiffrée par HTTPS.</p>
+<h3>Prévenir le développeur (signalement d'erreur)</h3>
+<p>Uniquement lorsque vous envoyez un signalement via « Prévenir le développeur » dans le jeu, nous enregistrons, avec le numéro d'installation ci-dessus, la capture d'écran du jeu à ce moment-là (JPEG réduit), le texte que vous avez rédigé (200 caractères maximum), le nom de l'écran consulté, ainsi que la version de l'application, la plateforme et la langue. Votre consentement est demandé lors du premier envoi. Ces données servent uniquement à permettre au développeur de vérifier s'il s'agit d'une erreur et d'envoyer le résultat de cette vérification ainsi que la récompense dans la boîte aux lettres associée au même numéro d'installation. Nous ne recevons ni photo ni coordonnées en dehors de l'écran du jeu.</p>
+<p>Le développeur consulte les nouveaux signalements environ toutes les 30 minutes et télécharge la capture d'écran et le texte sur son ordinateur. Afin de trier rapidement les signalements, il envoie à un modèle d'IA d'Anthropic (Claude, États-Unis) le « texte, la capture d'écran du jeu, le nom de l'écran consulté, la version de l'application, la plateforme et la langue » du signalement, afin que ce modèle estime s'il s'agit d'une erreur. Le numéro d'installation n'est pas envoyé. Conformément à ses conditions commerciales, Anthropic n'utilise pas ces contenus pour entraîner ses modèles d'IA. L'IA ne fait qu'une estimation ; le développeur détermine lui-même s'il s'agit d'une erreur et décide de la récompense, et aucun préjudice n'est appliqué automatiquement en fonction de cette décision.</p>
+<p>Conservation : les signalements et les captures d'écran présents sur le serveur sont supprimés automatiquement 30 jours après leur envoi, et les copies (captures d'écran et textes) que le développeur a téléchargées sur son ordinateur sont également supprimées 30 jours après leur réception.</p>
+<h3>Invitation d'amis</h3>
+<p>Inviter un ami : si vous utilisez la fonction d'invitation d'amis, nous enregistrons sur nos serveurs le code d'invitation, l'heure de création de l'invitation, l'identifiant d'installation aléatoire de l'appareil ayant envoyé l'invitation et celui de l'appareil ayant installé l'application après l'avoir reçue, ainsi que l'heure d'installation de l'appareil invité (sous Android, il s'agit de l'heure d'installation communiquée par Google Play). Ces données servent à l'attribution des récompenses et à la prévention des abus. Lors de l'envoi d'une invitation, le paramètre régional de l'appareil (le pays) est transmis également ; il sert uniquement à déterminer si ce pays donne droit à une récompense d'invitation et n'est pas enregistré. Nous ne recueillons ni le nom ni les coordonnées de la personne invitée, et le message d'invitation est envoyé directement par l'utilisateur, via l'application de son choix. Les enregistrements sont conservés pendant 180 jours après la fin de l'invitation, puis supprimés ; vous pouvez aussi les effacer immédiatement via « Effacer les invitations » sur l'écran « Inviter un ami » de Réglages → « Inviter un ami ». Toutefois, afin d'empêcher les abus consistant à recevoir à nouveau la même récompense, le nombre de récompenses reçues est conservé pour chaque identifiant d'installation aléatoire.</p>
+<h2>4. Sous-traitance du traitement et transfert à l'étranger</h2>
+<h3>Sous-traitance du traitement</h3>
+<ul>
+<li>Anthropic, PBC (États-Unis) : traitement par un modèle d'IA (Claude) lors du tri des signalements « Prévenir le développeur » reçus par le développeur. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Transfert à l'étranger</h3>
+<p>Anthropic, PBC (États-Unis) : le « texte, le nom de l'écran consulté, la version de l'application, la plateforme, la langue et la capture d'écran du jeu » d'un signalement envoyé via « Prévenir le développeur » sont transférés par Internet, de manière chiffrée, lorsque le développeur trie les signalements (environ toutes les 30 minutes). La finalité est le tri des signalements. Conformément aux conditions et aux politiques d'Anthropic, ils peuvent être conservés pendant une durée déterminée dans des journaux destinés à la sécurité, à la prévention des abus et à l'exploitation, et ne sont pas utilisés pour entraîner les modèles d'IA. Si vous ne souhaitez pas ce transfert, il vous suffit de ne pas envoyer de signalement ; les autres fonctions du jeu restent utilisables normalement. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Traitement des paiements</h2>
+<p>Les paiements sont traités par l'Apple App Store et Google Play, et la vérification des achats est effectuée par RevenueCat (Purchases) à l'aide du numéro d'installation. Le développeur ne reçoit pas les informations de carte. Sur iOS, le numéro d'installation est placé dans l'espace de stockage clé-valeur iCloud de l'utilisateur, ce qui permet de retrouver le portefeuille après une réinstallation. Sur Android, si vous supprimez l'application, le lien entre l'appareil et le portefeuille est également supprimé.</p>
+<h2>6. Conservation et suppression</h2>
+<p>Les enregistrements du portefeuille sont conservés tant que vous utilisez le portefeuille. Si vous demandez la suppression en envoyant à <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> le numéro de portefeuille indiqué dans Réglages → carte Achats, les enregistrements du numéro d'installation correspondant sont supprimés. Les demandes de remboursement s'effectuent auprès de chaque store.</p>
+<h2>7. Informations traitées par les stores</h2>
+<p>Le téléchargement et la mise à jour de l'application, les rapports de plantage, etc. sont traités par l'Apple App Store ou Google Play conformément à leurs politiques respectives.</p>
+<h2>8. Données personnelles des enfants</h2>
+<p>Nous ne recevons aucune information permettant d'identifier un enfant.</p>
+<h2>9. Contact</h2>
+<p>Questions relatives aux données personnelles : <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Modifications</h2>
+<p>En cas de modification de la présente politique, celle-ci sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+</section>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung &middot; Deutsch</h1>
+<h2>1. Zusammenfassung</h2>
+<p>Claire\'s Raumfahrtzentrum erfordert weder eine Registrierung noch eine Anmeldung und enthält weder Werbung noch Analysefunktionen. Der Spielfortschritt wird ausschließlich auf Ihrem Gerät gespeichert. Nur wenn Sie den optionalen Kauf (Sternsplitter) oder den Posteingang nutzen, werden für die Sternsplitter-Wallet die in Abschnitt 3 genannten Daten gespeichert. Wenn Sie über „Dem Entwickler Bescheid geben“ eine Meldung senden, erhalten wir ein Foto Ihres Spielbildschirms und Ihren Text und verarbeiten die Meldung mit der KI von Anthropic, um sie zu sortieren (Abschnitte 3 und 4). Name, E-Mail-Adresse, Standort und Kontaktdaten werden nicht erhoben, und es findet kein Tracking statt.</p>
+<h2>2. Auf dem Gerät gespeicherte Daten</h2>
+<ul>
+<li>Der Spielfortschritt (Zustand von Zentrum, Einrichtungen, Aufträgen und Forschung) und die Einstellungen werden nur im App-eigenen Speicherbereich auf Ihrem Gerät gespeichert und nicht an den Entwickler übermittelt. Beim Löschen der App werden sie mitgelöscht.</li>
+</ul>
+<h2>3. Auf dem Wallet-Server gespeicherte Daten</h2>
+<ul>
+<li>Eine von der App bei der ersten Nutzung erzeugte zufällige Installationsnummer (kein Name, keine E-Mail-Adresse und keine Gerätekennung)</li>
+<li>Guthaben an Sternsplittern und Tickets, dauerhafte Freischaltungen sowie die aufsummierten Datenkisten je Zentrum</li>
+<li>Kaufdaten (Transaktionsnummer des Stores, Produkt, Preis, Währung) sowie Aufzeichnungen über erhaltene Geschenke und Post</li>
+<li>Zeitpunkt der Anfrage (zur Begrenzung der Anfragen pro Minute, Löschung nach 10 Minuten)</li>
+</ul>
+<p>Speicherort: Supabase (Region Seoul). Zeitpunkt der Übermittlung: nur beim Öffnen des Shops oder des Posteingangs oder beim Tippen auf eine Shop-Schaltfläche. Die Übermittlung ist per HTTPS verschlüsselt.</p>
+<h3>Dem Entwickler Bescheid geben (Fehlermeldung)</h3>
+<p>Nur wenn Sie über „Dem Entwickler Bescheid geben“ im Spiel eine Meldung senden, speichern wir das Foto des Spielbildschirms zu diesem Zeitpunkt (verkleinertes JPEG), den von Ihnen verfassten Text (höchstens 200 Zeichen), den Namen des angezeigten Bildschirms sowie App-Version, Plattform und Sprache, jeweils zusammen mit der oben genannten Installationsnummer. Beim ersten Senden holen wir Ihre Einwilligung ein. Die Daten werden nur dazu verwendet, dass der Entwickler prüft, ob es sich um einen Fehler handelt, und das Prüfergebnis sowie eine Belohnung in den Posteingang derselben Installationsnummer sendet. Fotos außerhalb des Spielbildschirms und Kontaktdaten werden nicht erhoben.</p>
+<p>Der Entwickler prüft neue Meldungen etwa alle 30 Minuten und lädt Bildschirmfoto und Text auf seinen Computer herunter. Um Meldungen schneller zu sortieren, werden „Text, Foto des Spielbildschirms, Name des angezeigten Bildschirms, App-Version, Plattform und Sprache“ der Meldung an ein KI-Modell von Anthropic (Claude, USA) gesendet, das einschätzt, ob es sich um einen Fehler zu handeln scheint. Die Installationsnummer wird nicht gesendet. Anthropic verwendet diese Inhalte gemäß den kommerziellen Nutzungsbedingungen nicht zum Training von KI-Modellen. Die KI gibt nur eine Einschätzung ab; ob ein Fehler vorliegt und ob eine Belohnung gewährt wird, entscheidet der Entwickler selbst, und aus dieser Entscheidung ergeben sich keine automatischen Nachteile.</p>
+<p>Aufbewahrung: Meldungen und Fotos auf dem Server werden 30 Tage nach dem Senden automatisch gelöscht, und auch die vom Entwickler auf seinen Computer heruntergeladenen Kopien (Fotos, Texte) werden 30 Tage nach dem Herunterladen gelöscht.</p>
+<h3>Freunde einladen</h3>
+<p>Freunde einladen: Wenn Sie die Funktion „Freunde einladen“ nutzen, speichern wir auf dem Server den Einladungscode, den Zeitpunkt der Erstellung der Einladung, die zufälligen Installations-IDs des einladenden Geräts und des Geräts, das die Einladung erhalten und die App installiert hat, sowie den Installationszeitpunkt des eingeladenen Geräts (unter Android der Installationszeitpunkt, den Google Play mitteilt). Wir verwenden diese Daten für die Vergabe von Belohnungen und zur Verhinderung von Missbrauch. Beim Versenden einer Einladung wird zusätzlich die Regionseinstellung (das Land) des Geräts übermittelt. Sie wird ausschließlich verwendet, um zu bestimmen, ob in diesem Land Einladungsbelohnungen gewährt werden, und nicht gespeichert. Name oder Kontaktdaten der eingeladenen Person werden nicht erhoben; die Einladungsnachricht senden Sie selbst über die von Ihnen gewählte App. Die Aufzeichnungen werden nach Abschluss der Einladung 180 Tage lang aufbewahrt und anschließend gelöscht. Sie können sie jederzeit sofort über „Einladungen löschen“ im Bildschirm „Freunde einladen“ unter „Einstellungen“ der App löschen. Um jedoch Missbrauch durch den mehrfachen Erhalt derselben Belohnung zu verhindern, bleibt die Anzahl der erhaltenen Belohnungen je zufälliger Installations-ID gespeichert.</p>
+<h2>4. Auftragsverarbeitung und Übermittlung ins Ausland</h2>
+<h3>Auftragsverarbeitung</h3>
+<ul>
+<li>Anthropic, PBC (USA): Verarbeitung mit einem KI-Modell (Claude), wenn der Entwickler eingegangene Meldungen über „Dem Entwickler Bescheid geben“ sortiert. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Übermittlung ins Ausland</h3>
+<p>Anthropic, PBC (USA): „Text, Name des angezeigten Bildschirms, App-Version, Plattform, Sprache und Foto des Spielbildschirms“ einer über „Dem Entwickler Bescheid geben“ gesendeten Meldung werden verschlüsselt über das Internet übermittelt, wenn der Entwickler die Meldung sortiert (etwa alle 30 Minuten). Zweck ist das Sortieren der Meldungen. Gemäß den Bedingungen und Richtlinien von Anthropic können die Daten für Sicherheit, Missbrauchsprävention und Betrieb für einen festgelegten Zeitraum in Protokollen aufbewahrt werden; zum Training von KI-Modellen werden sie nicht verwendet. Wenn Sie die Übermittlung nicht wünschen, senden Sie einfach keine Meldung; die übrigen Funktionen des Spiels können Sie weiterhin uneingeschränkt nutzen. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Zahlungsabwicklung</h2>
+<p>Zahlungen werden vom Apple App Store bzw. von Google Play abgewickelt, und die Kaufbestätigung erfolgt durch RevenueCat (Purchases) anhand der Installationsnummer. Kartendaten erhält der Entwickler nicht. Unter iOS wird die Installationsnummer im iCloud-Schlüssel-Wert-Speicher der Nutzerin bzw. des Nutzers abgelegt, sodass die Wallet auch nach einer Neuinstallation wieder verknüpft wird. Unter Android wird beim Löschen der App auch die Wallet-Verknüpfung auf dem Gerät gelöscht.</p>
+<h2>6. Aufbewahrung und Löschung</h2>
+<p>Wallet-Daten werden aufbewahrt, solange die Wallet genutzt wird. Wenn Sie die Wallet-Nummer unter Einstellungen → Kaufkarte an <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> senden und die Löschung beantragen, werden die Daten der betreffenden Installationsnummer gelöscht. Rückerstattungen beantragen Sie im jeweiligen Store.</p>
+<h2>7. Vom Store verarbeitete Daten</h2>
+<p>Das Herunterladen und Aktualisieren der App, Absturzberichte und Ähnliches werden vom Apple App Store bzw. von Google Play nach deren jeweiligen Richtlinien verarbeitet.</p>
+<h2>8. Personenbezogene Daten von Kindern</h2>
+<p>Es werden keine Daten erhoben, mit denen ein Kind identifiziert werden kann.</p>
+<h2>9. Kontakt</h2>
+<p>Anfragen zum Datenschutz: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Änderungen</h2>
+<p>Wenn diese Erklärung geändert wird, veröffentlichen wir die Änderung zusammen mit dem Datum des Inkrafttretens auf dieser Seite.</p>
+</section>
+<section id="pt" lang="pt">
+<h1>Política de Privacidade &middot; Português</h1>
+<h2>1. Resumo</h2>
+<p>O Centro Espacial da Claire não exige cadastro nem login e não tem anúncios nem ferramentas de análise. O progresso do jogo é armazenado apenas no dispositivo. Somente se você usar compras opcionais (Fragmentos de Estrela) e a caixa de correio, as informações do item 3 abaixo são armazenadas para a carteira de Fragmentos de Estrela. Ao enviar um relatório por meio de «Avisar o desenvolvedor», recebemos a imagem da tela do jogo e o texto, e, para triar os relatórios, eles são processados pela IA da Anthropic (itens 3 e 4). Não recebemos nome, e-mail, localização nem contatos, e não realizamos rastreamento.</p>
+<h2>2. Informações armazenadas no dispositivo</h2>
+<ul>
+<li>O progresso do jogo (estado do centro, das instalações, dos pedidos e das pesquisas) e as configurações são armazenados apenas no espaço de armazenamento exclusivo do aplicativo, dentro do dispositivo, e não são enviados ao desenvolvedor. Ao excluir o aplicativo, eles também são apagados.</li>
+</ul>
+<h2>3. Informações armazenadas no servidor da carteira</h2>
+<ul>
+<li>Número de instalação aleatório criado pelo aplicativo na primeira execução (não é nome, e-mail nem número de identificação do dispositivo)</li>
+<li>Saldo de Fragmentos de Estrela e de bilhetes, permissões permanentes e totais acumulados de caixas de dados por centro</li>
+<li>Registro de compras (número da transação na loja, produto, preço, moeda) e registro de recebimento de presentes e correspondências</li>
+<li>Horário das solicitações (para limitar solicitações por minuto; excluído após 10 minutos)</li>
+</ul>
+<p>Local de armazenamento: Supabase (região de Seul). Momento do envio: somente ao abrir a loja ou a caixa de correio ou ao tocar em um botão da loja. O envio é criptografado por HTTPS.</p>
+<h3>Avisar o desenvolvedor (relatório de erros)</h3>
+<p>Somente quando você envia um relatório por meio de «Avisar o desenvolvedor» no jogo, armazenamos a imagem da tela do jogo naquele momento (JPEG reduzido), o texto que você escreveu (até 200 caracteres), o nome da tela que estava vendo, a versão do aplicativo, a plataforma e o idioma, junto com o número de instalação acima. O consentimento é solicitado no primeiro envio. Esses dados são usados apenas para que o desenvolvedor verifique se se trata de um erro e envie o resultado da verificação e a recompensa para a caixa de correio do mesmo número de instalação. Não recebemos fotos nem contatos fora da tela do jogo.</p>
+<p>O desenvolvedor verifica os novos relatórios aproximadamente a cada 30 minutos e baixa a imagem da tela e o texto para o computador do desenvolvedor. Para triar os relatórios rapidamente, enviamos ao modelo de IA da Anthropic (Claude, Estados Unidos) o «texto, a imagem da tela do jogo, o nome da tela que estava sendo vista, a versão do aplicativo, a plataforma e o idioma» do relatório, para que ele estime se parece ser um erro. O número de instalação não é enviado. Conforme os termos comerciais, a Anthropic não usa esse conteúdo para treinar modelos de IA. A IA apenas registra uma estimativa; se é um erro e qual será a recompensa é decidido diretamente pelo desenvolvedor, e nenhuma desvantagem é aplicada automaticamente em razão dessa decisão.</p>
+<p>Retenção: os relatórios e as imagens no servidor são excluídos automaticamente 30 dias após o envio, e as cópias (imagens e textos) baixadas pelo desenvolvedor para o computador do desenvolvedor também são excluídas 30 dias após o download.</p>
+<h3>Convite de amigos</h3>
+<p>Convidar amigo: Ao usar a função de convite de amigos, armazenamos em nossos servidores o código de convite, o horário em que o convite foi criado, o ID de instalação aleatório do dispositivo que convidou e do dispositivo que foi convidado e instalou o app, e o horário de instalação do dispositivo convidado (no Android, o horário de instalação informado pelo Google Play), para uso no pagamento de recompensas e na prevenção de uso indevido. Ao enviar um convite, enviamos também a configuração regional do dispositivo (país), que é usada apenas para determinar se a recompensa de convite é oferecida nesse país e não é armazenada. Não recebemos o nome nem os dados de contato da pessoa convidada, e a mensagem de convite é enviada diretamente pelo usuário, por meio do app que ele escolher. Os registros são mantidos por 180 dias após o término do convite e, em seguida, excluídos; também podem ser apagados imediatamente em “Apagar registro de convites”, na tela “Convidar amigo” em Configurações do app. No entanto, para impedir o uso indevido que consiste em receber a mesma recompensa novamente, mantemos o número de vezes que a recompensa foi recebida por ID de instalação aleatório.</p>
+<h2>4. Tratamento por terceiros contratados e transferência internacional</h2>
+<h3>Tratamento por terceiros contratados</h3>
+<ul>
+<li>Anthropic, PBC (Estados Unidos): tratamento por modelo de IA (Claude) ao triar os relatórios de «Avisar o desenvolvedor» recebidos pelo desenvolvedor. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Transferência internacional</h3>
+<p>Anthropic, PBC (Estados Unidos): o «texto, o nome da tela que estava sendo vista, a versão do aplicativo, a plataforma, o idioma e a imagem da tela do jogo» do relatório enviado por «Avisar o desenvolvedor» são transferidos de forma criptografada pela internet quando o desenvolvedor tria os relatórios (aproximadamente a cada 30 minutos). A finalidade é a triagem dos relatórios; conforme os termos e as políticas da Anthropic, podem ser mantidos por prazo determinado em registros para segurança, prevenção de abusos e operação, e não são usados para treinar modelos de IA. Se não desejar a transferência, basta não enviar relatórios; as demais funções do jogo continuam disponíveis normalmente. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Processamento de pagamentos</h2>
+<p>Os pagamentos são processados pela Apple App Store e pelo Google Play, e a confirmação das compras é feita pela RevenueCat (Purchases) por meio do número de instalação. O desenvolvedor não recebe dados de cartão. No iOS, o número de instalação é mantido no armazenamento de chave-valor do iCloud do usuário, de modo que a carteira é restabelecida mesmo após reinstalar o aplicativo. No Android, ao excluir o aplicativo, o vínculo da carteira no dispositivo também é apagado.</p>
+<h2>6. Retenção e exclusão</h2>
+<p>Os registros da carteira são mantidos enquanto a carteira for utilizada. Se você enviar o número da carteira, que consta no cartão de compras em Configurações, para <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> e solicitar a exclusão, os registros do respectivo número de instalação serão apagados. Os reembolsos devem ser solicitados em cada loja.</p>
+<h2>7. Informações tratadas pelas lojas</h2>
+<p>O download e as atualizações do aplicativo, os relatórios de falhas e similares são tratados pela Apple App Store ou pelo Google Play, conforme as políticas de cada empresa.</p>
+<h2>8. Informações pessoais de crianças</h2>
+<p>Não recebemos informações que permitam identificar crianças.</p>
+<h2>9. Contato</h2>
+<p>Consultas sobre privacidade: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Alterações</h2>
+<p>Se esta política for alterada, ela será publicada nesta página junto com a data de entrada em vigor.</p>
+</section>
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности &middot; Русский</h1>
+<h2>1. Краткое содержание</h2>
+<p>В игре «Космический центр Клэр» нет регистрации и входа в учётную запись, нет рекламы и аналитики. Игровой прогресс хранится только на устройстве. Только если вы пользуетесь необязательной покупкой (звёздные осколки) и почтовым ящиком, мы сохраняем для кошелька звёздных осколков сведения, перечисленные в пункте 3 ниже. Когда вы отправляете сообщение через «Сообщить разработчику», мы получаем снимок экрана игры и ваш текст и обрабатываем сообщение с помощью ИИ компании Anthropic, чтобы рассортировать сообщения (пункты 3 и 4). Мы не получаем имя, адрес электронной почты, местоположение и контактные данные и не ведём отслеживание (трекинг).</p>
+<h2>2. Информация, хранящаяся на устройстве</h2>
+<ul>
+<li>Игровой прогресс (состояние центра, объектов, заказов и исследований) и настройки хранятся только в закрытом хранилище приложения на устройстве и не передаются разработчику. При удалении приложения они удаляются вместе с ним.</li>
+</ul>
+<h2>3. Информация, хранящаяся на сервере кошелька</h2>
+<ul>
+<li>Случайный установочный номер, созданный приложением при первом запуске (это не имя, не адрес электронной почты и не уникальный идентификатор устройства)</li>
+<li>Баланс звёздных осколков и билетов, постоянные разрешения, суммарное количество ящиков с данными по каждому центру</li>
+<li>История покупок (номер транзакции в магазине, товар, цена, валюта), записи о получении подарков и почты</li>
+<li>Время запросов (для ограничения числа запросов в минуту, удаляется через 10 минут)</li>
+</ul>
+<p>Место хранения: Supabase (регион Сеул). Когда передаются данные: только при открытии магазина или почтового ящика либо при нажатии кнопки в магазине. Передача шифруется по протоколу HTTPS.</p>
+<h3>Сообщить разработчику (сообщение об ошибке)</h3>
+<p>Только когда вы отправляете сообщение через «Сообщить разработчику» в игре, мы сохраняем снимок экрана игры на тот момент (уменьшенный JPEG), написанный вами текст (не более 200 символов), название просматриваемого экрана, версию приложения, платформу и язык вместе с указанным выше установочным номером. Согласие запрашивается при первой отправке. Эти данные используются только для того, чтобы разработчик проверил, является ли это ошибкой, и отправил результат проверки и награду в почтовый ящик с тем же установочным номером. Фотографии и контактные данные вне экрана игры мы не получаем.</p>
+<p>Разработчик примерно каждые 30 минут проверяет новые сообщения и сохраняет снимки экрана и тексты на компьютер разработчика. Чтобы быстрее рассортировать сообщения, «текст, снимок экрана игры, название просматриваемого экрана, версия приложения, платформа и язык» из сообщения отправляются в модель ИИ компании Anthropic (Claude, США), которая предполагает, похоже ли оно на ошибку. Установочный номер не отправляется. В соответствии с коммерческими условиями Anthropic эти данные не используются для обучения моделей ИИ. ИИ лишь записывает предположение; является ли это ошибкой и какова награда, решает сам разработчик, и по результатам решения никакие неблагоприятные последствия не наступают автоматически.</p>
+<p>Хранение: сообщения и снимки на сервере автоматически удаляются по истечении 30 дней после отправки, а копии (снимки и тексты), сохранённые разработчиком на его компьютере, удаляются по истечении 30 дней после получения.</p>
+<h3>Приглашение друзей</h3>
+<p>Приглашение друзей: если вы используете функцию приглашения друзей, на сервере сохраняются код приглашения, время создания приглашения, случайные идентификаторы установки устройства, отправившего приглашение, и устройства, на которое приложение было установлено по приглашению, а также время установки на приглашённом устройстве (для Android — время установки, сообщаемое Google Play). Эти данные используются для выплаты вознаграждений и предотвращения злоупотреблений. При отправке приглашения вместе с ним передаётся региональная настройка устройства (страна); она используется только для определения того, предоставляется ли в этой стране вознаграждение за приглашение, и не сохраняется. Имя и контактные данные приглашённого лица не собираются; сообщение с приглашением пользователь отправляет самостоятельно через выбранное им приложение. Записи хранятся в течение 180 дней после завершения приглашения и затем удаляются; их можно сразу удалить с помощью кнопки «Удалить записи приглашений» на экране «Пригласить друга» в разделе «Настройки» приложения. Однако для предотвращения злоупотреблений, связанных с повторным получением одного и того же вознаграждения, сохраняется количество полученных вознаграждений по каждому случайному идентификатору установки.</p>
+<h2>4. Поручение обработки и передача за границу</h2>
+<h3>Поручение обработки</h3>
+<ul>
+<li>Anthropic, PBC (США): обработка с помощью модели ИИ (Claude) при сортировке сообщений «Сообщить разработчику», полученных разработчиком. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Передача за границу</h3>
+<p>Anthropic, PBC (США): «текст, название просматриваемого экрана, версия приложения, платформа, язык и снимок экрана игры» из сообщения, отправленного через «Сообщить разработчику», передаются в зашифрованном виде через интернет, когда разработчик сортирует сообщения (примерно каждые 30 минут). Цель — сортировка сообщений. В соответствии с условиями и политиками Anthropic данные могут храниться в течение установленного срока в журналах для обеспечения безопасности, предотвращения злоупотреблений и эксплуатации, но не используются для обучения моделей ИИ. Если вы не хотите такой передачи, не отправляйте сообщения; остальные функции игры останутся доступны. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Обработка платежей</h2>
+<p>Платежи обрабатывают Apple App Store и Google Play, а подтверждение покупок по установочному номеру выполняет RevenueCat (Purchases). Данные карты разработчик не получает. На iOS установочный номер хранится в хранилище «ключ-значение» iCloud пользователя, чтобы кошелёк сохранялся и после переустановки. На Android при удалении приложения удаляется и связь кошелька с устройством.</p>
+<h2>6. Хранение и удаление</h2>
+<p>Записи кошелька хранятся, пока вы пользуетесь кошельком. Если вы отправите номер кошелька из карточки покупок в разделе «Настройки» на адрес <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> с просьбой об удалении, записи по этому установочному номеру будут удалены. Возврат средств оформляется в соответствующем магазине.</p>
+<h2>7. Информация, обрабатываемая магазинами</h2>
+<p>Загрузку и обновление приложения, отчёты о сбоях и т. п. обрабатывают Apple App Store или Google Play в соответствии с политиками этих компаний.</p>
+<h2>8. Персональные данные детей</h2>
+<p>Мы не получаем информацию, позволяющую идентифицировать ребёнка.</p>
+<h2>9. Обращения</h2>
+<p>Вопросы о персональных данных: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Изменения</h2>
+<p>При изменении настоящей политики она будет опубликована на этой странице с указанием даты вступления в силу.</p>
+</section>
+<section id="id" lang="id">
+<h1>Kebijakan Privasi &middot; Bahasa Indonesia</h1>
+<h2>1. Ringkasan</h2>
+<p>Pusat Antariksa Claire tidak memiliki pendaftaran anggota maupun login, serta tidak memiliki iklan maupun analitik. Progres permainan hanya disimpan di perangkat. Hanya jika Anda menggunakan pembelian opsional (Serpihan Bintang) dan kotak surat, informasi pada butir 3 di bawah ini disimpan untuk dompet Serpihan Bintang. Jika Anda mengirim laporan melalui 「Beri Tahu Pengembang」, kami menerima foto layar permainan dan teks tersebut, dan untuk memilah laporan, laporan diproses menggunakan AI dari Anthropic (butir 3 dan 4). Kami tidak menerima nama, email, lokasi, maupun kontak, dan tidak melakukan pelacakan (tracking).</p>
+<h2>2. Informasi yang disimpan di perangkat</h2>
+<ul>
+<li>Progres permainan (status pusat, fasilitas, permintaan, dan penelitian) serta pengaturan hanya disimpan di ruang penyimpanan khusus aplikasi di dalam perangkat dan tidak dikirim kepada pengembang. Data tersebut ikut terhapus saat aplikasi dihapus.</li>
+</ul>
+<h2>3. Informasi yang disimpan di server dompet</h2>
+<ul>
+<li>Nomor instalasi acak yang pertama kali dibuat oleh aplikasi (bukan nama, email, maupun nomor unik perangkat)</li>
+<li>Saldo Serpihan Bintang dan tiket, izin permanen, serta akumulasi kotak data per pusat</li>
+<li>Catatan pembelian (nomor transaksi toko, produk, harga, mata uang) serta catatan penerimaan hadiah dan surat</li>
+<li>Waktu permintaan (untuk pembatasan permintaan per menit, dihapus setelah 10 menit)</li>
+</ul>
+<p>Lokasi penyimpanan: Supabase (wilayah Seoul). Waktu pengiriman: hanya saat membuka toko atau kotak surat, atau saat menekan tombol toko. Pengiriman dienkripsi dengan HTTPS.</p>
+<h3>Beri Tahu Pengembang (laporan kesalahan)</h3>
+<p>Hanya saat Anda mengirim laporan melalui 「Beri Tahu Pengembang」 dalam permainan, kami menyimpan foto layar permainan saat itu (JPEG yang diperkecil), teks yang Anda tulis sendiri (maksimal 200 karakter), nama layar yang sedang dilihat, serta versi aplikasi, platform, dan bahasa, bersama nomor instalasi di atas. Persetujuan diminta saat pengiriman pertama. Data ini hanya digunakan agar pengembang dapat memeriksa apakah itu merupakan kesalahan dan mengirimkan hasil pemeriksaan serta hadiah ke kotak surat dengan nomor instalasi yang sama. Kami tidak menerima foto atau kontak di luar layar permainan.</p>
+<p>Pengembang memeriksa laporan baru kira-kira setiap 30 menit dan mengunduh foto layar serta teks ke komputer pengembang. Untuk memilah laporan dengan cepat, 「teks, foto layar permainan, nama layar yang sedang dilihat, versi aplikasi, platform, dan bahasa」 dari laporan dikirim ke model AI Anthropic (Claude, Amerika Serikat) agar AI memperkirakan apakah laporan tersebut tampak sebagai kesalahan. Nomor instalasi tidak dikirim. Berdasarkan ketentuan komersialnya, Anthropic tidak menggunakan isi ini untuk melatih model AI. AI hanya menuliskan perkiraan; apakah itu kesalahan dan pemberian hadiah ditentukan langsung oleh pengembang, dan tidak ada kerugian otomatis yang timbul berdasarkan penilaian tersebut.</p>
+<p>Penyimpanan: Laporan dan foto di server dihapus otomatis setelah 30 hari sejak dikirim, dan salinan (foto dan teks) yang diunduh pengembang ke komputer pengembang juga dihapus setelah 30 hari sejak diunduh.</p>
+<h3>Undang Teman</h3>
+<p>Undang teman: Jika Anda menggunakan fitur undang teman, kami menyimpan kode undangan, waktu undangan dibuat, ID instalasi acak dari perangkat yang mengundang dan perangkat yang menginstal aplikasi setelah menerima undangan, serta waktu instalasi pada perangkat yang diundang (untuk Android, waktu instalasi yang diberikan oleh Google Play) di server untuk digunakan dalam pemberian hadiah dan pencegahan penyalahgunaan. Saat mengirim undangan, pengaturan wilayah (negara) pada perangkat ikut dikirim; data ini hanya digunakan untuk menentukan apakah hadiah undangan diberikan di negara tersebut dan tidak disimpan. Kami tidak menerima nama atau kontak orang yang diundang, dan pesan undangan dikirim langsung oleh pengguna melalui aplikasi yang dipilih pengguna. Catatan disimpan selama 180 hari setelah undangan berakhir lalu dihapus, dan dapat langsung dihapus melalui "Hapus riwayat undangan" pada layar "Undang teman" di Pengaturan aplikasi. Namun, untuk mencegah penyalahgunaan berupa penerimaan hadiah yang sama berulang kali, jumlah penerimaan hadiah untuk setiap ID instalasi acak tetap disimpan.</p>
+<h2>4. Pengolahan oleh pihak ketiga dan transfer ke luar negeri</h2>
+<h3>Pengolahan oleh pihak ketiga</h3>
+<ul>
+<li>Anthropic, PBC (Amerika Serikat): memproses dengan model AI (Claude) saat memilah laporan 「Beri Tahu Pengembang」 yang diterima pengembang. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+</ul>
+<h3>Transfer ke luar negeri</h3>
+<p>Anthropic, PBC (Amerika Serikat): 「teks, nama layar yang sedang dilihat, versi aplikasi, platform, bahasa, dan foto layar permainan」 dari laporan yang dikirim melalui 「Beri Tahu Pengembang」 ditransfer melalui internet secara terenkripsi pada saat pengembang memilah laporan (kira-kira setiap 30 menit). Tujuannya adalah pemilahan laporan, dan sesuai ketentuan serta kebijakan Anthropic, data dapat disimpan selama jangka waktu tertentu dalam catatan untuk keamanan, pencegahan penyalahgunaan, dan operasional, serta tidak digunakan untuk melatih model AI. Jika tidak ingin data ditransfer, cukup jangan kirim laporan; fitur lain dalam permainan tetap dapat digunakan seperti biasa. <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></p>
+<h2>5. Pemrosesan pembayaran</h2>
+<p>Pembayaran diproses oleh Apple App Store dan Google Play, dan konfirmasi pembelian dilakukan oleh RevenueCat (Purchases) berdasarkan nomor instalasi. Pengembang tidak menerima informasi kartu. Di iOS, nomor instalasi disimpan di penyimpanan kunci-nilai iCloud milik pengguna sehingga dompet tetap tersambung meskipun aplikasi dipasang ulang. Di Android, jika aplikasi dihapus, tautan dompet pada perangkat juga terhapus.</p>
+<h2>6. Penyimpanan dan penghapusan</h2>
+<p>Catatan dompet disimpan selama dompet digunakan. Jika Anda mengirim nomor dompet pada kartu pembelian di Pengaturan ke <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a> dan meminta penghapusan, catatan untuk nomor instalasi tersebut akan dihapus. Pengembalian dana diajukan melalui masing-masing toko.</p>
+<h2>7. Informasi yang diproses oleh toko</h2>
+<p>Pengunduhan dan pembaruan aplikasi, laporan kerusakan, dan sebagainya diproses oleh Apple App Store atau Google Play sesuai kebijakan masing-masing.</p>
+<h2>8. Informasi pribadi anak</h2>
+<p>Kami tidak menerima informasi yang dapat mengidentifikasi anak.</p>
+<h2>9. Kontak</h2>
+<p>Pertanyaan terkait privasi: <a href="mailto:mkideabox@gmail.com">mkideabox@gmail.com</a></p>
+<h2>10. Perubahan</h2>
+<p>Jika kebijakan ini berubah, perubahan akan diumumkan di halaman ini beserta tanggal berlakunya.</p>
 </section>
 </body>
 </html>
