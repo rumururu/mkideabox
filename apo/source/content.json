@@ -6,7 +6,7 @@
   "sections": [
    [
     "요약",
-    "아포칼립스 생존연습(이하 「게임」)은 회원가입이나 로그인이 없고, 광고·인앱 결제·분석 도구·자동 오류 보고 도구도 없습니다. 게임 진행은 기기 안에만 저장되고 인터넷 없이도 끝까지 할 수 있습니다.\n\n정보가 기기 밖으로 가는 것은 플레이어가 「개발자에게 알리기」나 「친구 초대」를 직접 고르고 안내에 동의했을 때뿐입니다. 한 번 쓴 뒤에는 우편함과 가진 상품권 수를 확인하려고 앱을 열 때 개발자의 서버에 접속합니다. 이름·전화번호·이메일은 받지 않습니다."
+    "아포칼립스 생존연습(이하 「게임」)은 회원가입이나 로그인이 없고, 광고·인앱 결제·분석 도구·자동 오류 보고 도구도 없습니다. 게임 진행은 기기 안에만 저장되고 인터넷 없이도 끝까지 할 수 있습니다.\n\n정보가 기기 밖으로 가는 것은 플레이어가 「개발자에게 알리기」나 「친구 초대」를 직접 고르고 안내에 동의했을 때, 그리고 「순위표」를 열거나 점수를 올릴 때뿐입니다. 한 번 쓴 뒤에는 우편함과 가진 상품권 수를 확인하려고 앱을 열 때 개발자의 서버에 접속합니다. 이름·전화번호·이메일은 받지 않습니다."
    ],
    [
     "기기에 저장하는 정보",
@@ -21,12 +21,16 @@
     "친구 초대를 쓰면 초대 코드, 초대를 만든 시각, 초대한 기기와 초대를 받아 설치한 기기의 무작위 설치 ID, 초대받은 기기의 설치 시각(Android는 Google Play가 알려 주는 설치 시각)을 서버에 저장해 보상 지급과 부정 이용 방지에 씁니다. 기기의 지역 설정(나라)을 함께 보내지만 초대 보상을 주는 나라인지 정하는 데만 쓰고 저장하지 않습니다. 초대받은 사람의 이름이나 연락처는 받지 않으며, 초대 메시지는 이용자가 고른 앱으로 이용자가 직접 보냅니다. 기록은 초대가 끝난 뒤 180일 동안 보관하고 삭제하며, 게임의 「보낸 기록 지우기」로 바로 지울 수 있습니다. 다만 같은 보상을 다시 받는 부정 이용을 막기 위해 무작위 설치 ID별로 보상을 받은 횟수는 남겨 둡니다."
    ],
    [
+    "순위표 (선택)",
+    "게임이 끝난 화면에서 「순위표에 올리기」를 누르면 점수, 버틴 날 수, 재난의 종류와 강도, 식구 수, 앱 버전, 그리고 게임이 낱말과 숫자로 만들어 준 별명을 무작위 설치 ID와 함께 개발자의 서버로 보냅니다. 별명과 점수, 버틴 날 수, 재난의 종류와 강도, 식구 수는 순위표를 여는 다른 플레이어에게 보입니다. 별명은 직접 적을 수 없고, 이름이나 연락처는 받지 않습니다. 기록은 게임의 「보낸 기록 지우기」를 누르면 바로 지워지며, 그때까지 보관합니다."
+   ],
+   [
     "상품권",
     "제보와 초대의 보상인 상품권의 수와 주고받은 기록은 무작위 설치 ID별로 서버에 저장합니다. 가진 상품권을 계속 쓸 수 있도록, 지워 달라고 요청할 때까지 보관합니다."
    ],
    [
     "기록 지우기와 권리",
-    "게임의 「알리기 · 우편 · 초대」 메뉴에서 「보낸 기록 지우기」를 누르면 서버의 제보와 초대 기록을 바로 지웁니다. 가진 상품권, 아직 받지 않은 보상, 그리고 같은 보상을 다시 받는 부정 이용을 막기 위한 설치 ID별 보상 횟수는 남습니다. 남은 기록까지 지우거나 AI 분류를 거부하거나 내 정보를 보고 싶으면 아래 이메일로 알려 주세요. 이름을 모르므로 어느 기록인지 찾는 데 필요한 것을 여쭐 수 있습니다."
+    "게임의 「알리기 · 우편 · 초대」 메뉴에서 「보낸 기록 지우기」를 누르면 서버의 제보·초대·순위표 기록을 바로 지웁니다. 가진 상품권, 아직 받지 않은 보상, 그리고 같은 보상을 다시 받는 부정 이용을 막기 위한 설치 ID별 보상 횟수는 남습니다. 남은 기록까지 지우거나 AI 분류를 거부하거나 내 정보를 보고 싶으면 아래 이메일로 알려 주세요. 이름을 모르므로 어느 기록인지 찾는 데 필요한 것을 여쭐 수 있습니다."
    ],
    [
     "처리 위탁과 국외 이전",
@@ -57,7 +61,7 @@
   "sections": [
    [
     "Summary",
-    "Apocalypse Survival Practice (the \"Game\") has no sign-up or login, and it has no ads, in-app purchases, analytics tools, or automatic error reporting tools. Game progress is stored only on your device, and you can play to the end without an internet connection.\n\nInformation leaves your device only when the player chooses \"Report to the developer\" or \"Invite a friend\" and agrees to the notice. After you use either of these once, the app connects to the developer's server when you open it, in order to check your mailbox and the number of vouchers you have. We do not collect names, phone numbers, or email addresses."
+    "Apocalypse Survival Practice (the \"Game\") has no sign-up or login, and it has no ads, in-app purchases, analytics tools, or automatic error reporting tools. Game progress is stored only on your device, and you can play to the end without an internet connection.\n\nInformation leaves your device only when the player chooses \"Report to the developer\" or \"Invite a friend\" and agrees to the notice, and when you open the \"Leaderboard\" or post a score. After you use any of these once, the app connects to the developer's server when you open it, in order to check your mailbox and the number of vouchers you have. We do not collect names, phone numbers, or email addresses."
    ],
    [
     "Information stored on your device",
@@ -72,12 +76,16 @@
     "When you use friend invitations, the invitation code, the time the invitation was created, the random installation IDs of the inviting device and of the device that installed the app after being invited, and the installation time of the invited device (on Android, the installation time provided by Google Play) are stored on the server and used to give rewards and prevent abuse. The device's region setting (country) is also sent, but it is used only to determine whether the country is eligible for invitation rewards and is not stored. The name or contact details of the invited person are not collected, and the invitation message is sent by you, using the app you choose. Records are kept for 180 days after the invitation ends and then deleted, and you can delete them right away with \"Delete sent records\" in the game. However, to prevent abuse such as receiving the same reward again, the number of times a reward has been received is kept for each random installation ID."
    ],
    [
+    "Leaderboard (optional)",
+    "If you tap \"Post to leaderboard\" on the screen shown when a game ends, your score, the number of days you survived, the type and intensity of the disaster, the number of family members, the app version, and a nickname that the game generates from words and numbers are sent to the developer's server together with your random installation ID. Your nickname, score, number of days survived, type and intensity of the disaster, and number of family members are visible to other players who open the \"Leaderboard\". You cannot type the nickname yourself, and we do not collect names or contact details. Records are kept until you tap \"Delete sent records\" in the game, at which point they are deleted immediately."
+   ],
+   [
     "Vouchers",
     "The number of vouchers given as rewards for reports and invitations, and the records of vouchers given and received, are stored on the server for each random installation ID. So that you can keep using the vouchers you have, they are kept until you ask for them to be deleted."
    ],
    [
     "Deleting records and your rights",
-    "If you tap \"Delete sent records\" in the game's \"Report · Mail · Invite\" menu, your report and invitation records on the server are deleted immediately. The vouchers you have, rewards you have not yet received, and the number of rewards per installation ID, which is kept to prevent misuse such as receiving the same reward again, remain. If you want the remaining records deleted, want to refuse AI sorting, or want to see your information, please contact us at the email address below. Because we do not know your name, we may ask you for what we need to find which records are yours."
+    "If you tap \"Delete sent records\" in the game's \"Report · Mail · Invite\" menu, your report, invitation, and leaderboard records on the server are deleted immediately. The vouchers you have, rewards you have not yet received, and the number of rewards per installation ID, which is kept to prevent misuse such as receiving the same reward again, remain. If you want the remaining records deleted, want to refuse AI sorting, or want to see your information, please contact us at the email address below. Because we do not know your name, we may ask you for what we need to find which records are yours."
    ],
    [
     "Processing entrusted to others and transfer abroad",
@@ -108,7 +116,7 @@
   "sections": [
    [
     "要約",
-    "終末サバイバル練習(以下「ゲーム」)には、会員登録やログインがなく、広告・アプリ内課金・分析ツール・自動エラー報告ツールもありません。ゲームの進行は端末内にのみ保存され、インターネットがなくても最後まで遊べます。\n\n情報が端末の外に送られるのは、プレイヤーが「開発者に報告する」や「友だち招待」を自分で選び、案内に同意した場合のみです。一度使った後は、郵便受けと所持している商品券の数を確認するためにアプリを開くと、開発者のサーバーに接続します。名前・電話番号・メールアドレスは受け取りません。"
+    "終末サバイバル練習(以下「ゲーム」)には、会員登録やログインがなく、広告・アプリ内課金・分析ツール・自動エラー報告ツールもありません。ゲームの進行は端末内にのみ保存され、インターネットがなくても最後まで遊べます。\n\n情報が端末の外に送られるのは、プレイヤーが「開発者に報告する」や「友だち招待」を自分で選び、案内に同意した場合、そして「ランキング」を開くときやスコアを投稿するときのみです。一度使った後は、郵便受けと所持している商品券の数を確認するためにアプリを開くと、開発者のサーバーに接続します。名前・電話番号・メールアドレスは受け取りません。"
    ],
    [
     "端末に保存する情報",
@@ -123,12 +131,16 @@
     "友達招待をご利用になると、招待コード、招待を作成した時刻、招待した端末と招待を受けてインストールした端末のランダムなインストールID、招待を受けた端末のインストール時刻(AndroidではGoogle Playが通知するインストール時刻)をサーバーに保存し、報酬の付与と不正利用の防止に使用します。端末の地域設定(国)も一緒に送信しますが、招待報酬の対象国かどうかを判断するためだけに使用し、保存はしません。招待を受けた方の氏名や連絡先は受け取らず、招待メッセージは利用者が選んだアプリから利用者ご自身で送信します。記録は招待が終了してから180日間保管した後に削除し、ゲームの「送信記録を削除」ですぐに削除することもできます。ただし、同じ報酬を繰り返し受け取る不正利用を防ぐため、ランダムなインストールIDごとの報酬の受け取り回数は残します。"
    ],
    [
+    "ランキング(任意)",
+    "ゲームの終了画面で「ランキングに投稿する」を押すと、スコア、生き延びた日数、災害の種類と強さ、家族の人数、アプリのバージョン、そしてゲームが単語と数字で作ったニックネームを、ランダムなインストールIDとともに開発者のサーバーに送信します。ニックネーム、スコア、生き延びた日数、災害の種類と強さ、家族の人数は、ランキングを開く他のプレイヤーに表示されます。ニックネームは自分で入力することはできず、名前や連絡先は受け取りません。記録はゲームの「送信記録を削除」を押すとすぐに削除され、それまでは保管します。"
+   ],
+   [
     "商品券",
     "報告や招待の報酬である商品券の数とやり取りの記録は、ランダムなインストールIDごとにサーバーに保存します。所持している商品券を引き続き使えるように、削除を求められるまで保管します。"
    ],
    [
     "記録の削除と権利",
-    "ゲームの「報告 · 郵便受け · 招待」メニューで「送信記録を削除」を押すと、サーバー上の報告と招待の記録がすぐに削除されます。所持している商品券、まだ受け取っていない報酬、そして同じ報酬を再び受け取る不正利用を防ぐためのインストールIDごとの報酬回数は残ります。残った記録まで削除したい場合、AIによる分類を拒否したい場合、または自分の情報を確認したい場合は、下記のメールアドレスにご連絡ください。名前を把握していないため、どの記録かを特定するために必要な事項をお尋ねすることがあります。"
+    "ゲームの「報告 · 郵便受け · 招待」メニューで「送信記録を削除」を押すと、サーバー上の報告・招待・ランキングの記録がすぐに削除されます。所持している商品券、まだ受け取っていない報酬、そして同じ報酬を再び受け取る不正利用を防ぐためのインストールIDごとの報酬回数は残ります。残った記録まで削除したい場合、AIによる分類を拒否したい場合、または自分の情報を確認したい場合は、下記のメールアドレスにご連絡ください。名前を把握していないため、どの記録かを特定するために必要な事項をお尋ねすることがあります。"
    ],
    [
     "処理の委託と国外への移転",
@@ -159,7 +171,7 @@
   "sections": [
    [
     "摘要",
-    "末日生存演练(以下简称「游戏」)没有注册或登录,也没有广告、应用内付费、分析工具和自动错误报告工具。游戏进度仅保存在设备内,无需联网即可玩到最后。\n\n只有当玩家主动选择「向开发者反馈」或「邀请朋友」并同意相关说明时,信息才会离开设备。使用一次之后,每当打开应用查看邮箱和所持礼券数量时,会连接开发者的服务器。我们不会收集姓名、电话号码和电子邮箱。"
+    "末日生存演练(以下简称「游戏」)没有注册或登录,也没有广告、应用内付费、分析工具和自动错误报告工具。游戏进度仅保存在设备内,无需联网即可玩到最后。\n\n只有当玩家主动选择「向开发者反馈」或「邀请好友」并同意相关说明时,以及打开「排行榜」或提交分数时,信息才会离开设备。使用一次之后,每当打开应用查看邮箱和所持礼券数量时,会连接开发者的服务器。我们不会收集姓名、电话号码和电子邮箱。"
    ],
    [
     "保存在设备中的信息",
@@ -174,12 +186,16 @@
     "使用邀请好友功能时，邀请码、邀请生成时间、发出邀请的设备与接受邀请并安装的设备的随机安装 ID，以及被邀请设备的安装时间（Android 为 Google Play 提供的安装时间）会保存在服务器上，用于发放奖励和防止不正当使用。设备的地区设置（国家）会一并发送，但仅用于判断该国家是否提供邀请奖励，不会保存。我们不会收集被邀请人的姓名或联系方式，邀请消息由用户通过自己选择的应用亲自发送。记录在邀请结束后保存 180 天后删除，也可以通过游戏中的「删除已发送的记录」立即删除。但为了防止重复领取同一奖励的不正当使用，我们会保留每个随机安装 ID 已领取奖励的次数。"
    ],
    [
+    "排行榜(可选)",
+    "在游戏结束画面中点击「提交到排行榜」后,分数、坚持的天数、灾难的种类和强度、家人数量、应用版本,以及游戏用词语和数字生成的昵称,会连同随机安装 ID 一起发送到开发者的服务器。昵称、分数、坚持的天数、灾难的种类和强度、家人数量会显示给打开排行榜的其他玩家。昵称无法自行填写,我们不会收集姓名或联系方式。记录会一直保存,直到您点击游戏中的「删除已发送的记录」后立即删除。"
+   ],
+   [
     "礼券",
     "作为反馈和邀请奖励的礼券数量以及发放和使用记录,按随机安装 ID 保存在服务器上。为了让您能继续使用所持有的礼券,这些记录会保存到您要求删除为止。"
    ],
    [
     "删除记录与权利",
-    "在游戏的「反馈 · 邮箱 · 邀请」菜单中点击「删除已发送的记录」,服务器上的反馈和邀请记录会立即删除。所持有的礼券、尚未领取的奖励,以及为防止重复领取同一奖励的不正当使用而按安装 ID 记录的奖励次数会保留。如果您希望删除保留的记录、拒绝 AI 分类或查看我的信息,请发送电子邮件至下方邮箱告知我们。由于我们不知道您的姓名,可能会向您询问查找相关记录所需的信息。"
+    "在游戏的「反馈 · 邮箱 · 邀请」菜单中点击「删除已发送的记录」,服务器上的反馈、邀请和排行榜记录会立即删除。所持有的礼券、尚未领取的奖励,以及为防止重复领取同一奖励的不正当使用而按安装 ID 记录的奖励次数会保留。如果您希望删除保留的记录、拒绝 AI 分类或查看我的信息,请发送电子邮件至下方邮箱告知我们。由于我们不知道您的姓名,可能会向您询问查找相关记录所需的信息。"
    ],
    [
     "委托处理与向境外传输",
@@ -210,7 +226,7 @@
   "sections": [
    [
     "Zusammenfassung",
-    "Apokalypse-Überlebenstraining (nachfolgend „Spiel“) kommt ohne Registrierung und ohne Anmeldung aus und enthält weder Werbung noch In-App-Käufe, noch Analysewerkzeuge oder Werkzeuge zur automatischen Fehlermeldung. Der Spielstand wird nur auf dem Gerät gespeichert, und das Spiel kann auch ohne Internet bis zum Ende gespielt werden.\n\nInformationen verlassen das Gerät nur dann, wenn der Spieler selbst „Dem Entwickler melden“ oder „Freunde einladen“ auswählt und dem Hinweis zustimmt. Nach der ersten Nutzung verbindet sich die App beim Öffnen mit dem Server des Entwicklers, um das Postfach und die Anzahl der vorhandenen Gutscheine zu prüfen. Name, Telefonnummer und E-Mail-Adresse werden nicht erhoben."
+    "Apokalypse-Überlebenstraining (nachfolgend „Spiel“) kommt ohne Registrierung und ohne Anmeldung aus und enthält weder Werbung noch In-App-Käufe, noch Analysewerkzeuge oder Werkzeuge zur automatischen Fehlermeldung. Der Spielstand wird nur auf dem Gerät gespeichert, und das Spiel kann auch ohne Internet bis zum Ende gespielt werden.\n\nInformationen verlassen das Gerät nur dann, wenn der Spieler selbst „Dem Entwickler melden“ oder „Freunde einladen“ auswählt und dem Hinweis zustimmt, sowie wenn er die „Bestenliste“ öffnet oder eine Punktzahl einträgt. Nach der ersten Nutzung verbindet sich die App beim Öffnen mit dem Server des Entwicklers, um das Postfach und die Anzahl der vorhandenen Gutscheine zu prüfen. Name, Telefonnummer und E-Mail-Adresse werden nicht erhoben."
    ],
    [
     "Auf dem Gerät gespeicherte Informationen",
@@ -225,12 +241,16 @@
     "Wenn Sie die Freundeseinladung nutzen, werden der Einladungscode, der Zeitpunkt der Erstellung der Einladung, die zufälligen Installations-IDs des einladenden Geräts und des Geräts, das die Einladung erhalten und die App installiert hat, sowie der Installationszeitpunkt des eingeladenen Geräts (bei Android der von Google Play mitgeteilte Installationszeitpunkt) auf dem Server gespeichert und für die Vergabe von Belohnungen und zur Verhinderung von Missbrauch verwendet. Die Regionseinstellung des Geräts (Land) wird mitgesendet, aber nur verwendet, um festzulegen, ob es sich um ein Land handelt, in dem Einladungsbelohnungen vergeben werden, und nicht gespeichert. Name oder Kontaktdaten der eingeladenen Person werden nicht erhoben, und die Einladungsnachricht senden Sie selbst über die von Ihnen gewählte App. Die Aufzeichnungen werden nach Abschluss der Einladung 180 Tage lang aufbewahrt und dann gelöscht; Sie können sie jederzeit sofort über „Gesendete Daten löschen“ im Spiel löschen. Um jedoch Missbrauch durch den mehrfachen Erhalt derselben Belohnung zu verhindern, wird die Anzahl der erhaltenen Belohnungen je zufälliger Installations-ID weiterhin gespeichert."
    ],
    [
+    "Bestenliste (optional)",
+    "Wenn Sie auf dem Bildschirm am Spielende „In Bestenliste eintragen“ drücken, werden Punktzahl, Anzahl der überstandenen Tage, Art und Stärke der Katastrophe, Anzahl der Familienmitglieder, App-Version sowie ein vom Spiel aus Wörtern und Zahlen erzeugter Spitzname zusammen mit der zufälligen Installations-ID an den Server des Entwicklers gesendet. Spitzname, Punktzahl, Anzahl der überstandenen Tage, Art und Stärke der Katastrophe und Anzahl der Familienmitglieder sind für andere Spieler sichtbar, die die Bestenliste öffnen. Der Spitzname kann nicht selbst eingegeben werden, und Name oder Kontaktdaten werden nicht erhoben. Der Eintrag wird bis dahin aufbewahrt und sofort gelöscht, wenn Sie im Spiel „Gesendete Daten löschen“ drücken."
+   ],
+   [
     "Gutscheine",
     "Die Anzahl der Gutscheine, die als Belohnung für Meldungen und Einladungen vergeben werden, sowie die Aufzeichnung der Vergaben werden pro zufälliger Installations-ID auf dem Server gespeichert. Damit Sie Ihre vorhandenen Gutscheine weiter nutzen können, werden sie aufbewahrt, bis Sie die Löschung verlangen."
    ],
    [
     "Aufzeichnungen löschen und Rechte",
-    "Wenn Sie im Menü „Melden · Post · Einladen“ des Spiels „Gesendete Daten löschen“ drücken, werden Ihre Meldungen und Einladungsaufzeichnungen auf dem Server sofort gelöscht. Vorhandene Gutscheine, noch nicht abgeholte Belohnungen sowie die Anzahl der Belohnungen pro Installations-ID, die verhindert, dass dieselbe Belohnung missbräuchlich erneut erlangt wird, bleiben erhalten. Wenn Sie auch die verbleibenden Aufzeichnungen löschen, der KI-Einstufung widersprechen oder Ihre Daten einsehen möchten, teilen Sie uns das bitte an die unten stehende E-Mail-Adresse mit. Da wir Ihren Namen nicht kennen, können wir Sie nach Angaben fragen, die zum Auffinden der Aufzeichnungen nötig sind."
+    "Wenn Sie im Menü „Melden · Post · Einladen“ des Spiels „Gesendete Daten löschen“ drücken, werden Ihre Meldungen, Einladungsaufzeichnungen und Bestenlisten-Einträge auf dem Server sofort gelöscht. Vorhandene Gutscheine, noch nicht abgeholte Belohnungen sowie die Anzahl der Belohnungen pro Installations-ID, die verhindert, dass dieselbe Belohnung missbräuchlich erneut erlangt wird, bleiben erhalten. Wenn Sie auch die verbleibenden Aufzeichnungen löschen, der KI-Einstufung widersprechen oder Ihre Daten einsehen möchten, teilen Sie uns das bitte an die unten stehende E-Mail-Adresse mit. Da wir Ihren Namen nicht kennen, können wir Sie nach Angaben fragen, die zum Auffinden der Aufzeichnungen nötig sind."
    ],
    [
     "Auftragsverarbeitung und Übermittlung ins Ausland",
@@ -261,7 +281,7 @@
   "sections": [
    [
     "Resumen",
-    "Práctica de Apocalipsis (en adelante, el «Juego») no tiene registro de usuarios ni inicio de sesión, y tampoco incluye publicidad, compras dentro de la aplicación, herramientas de análisis ni herramientas de informe automático de errores. El progreso del juego se guarda únicamente en el dispositivo y se puede jugar hasta el final sin conexión a internet.\n\nLa información sale del dispositivo únicamente cuando el jugador elige por sí mismo «Avisar al desarrollador» o «Invitar a un amigo» y acepta el aviso correspondiente. Después de usar una de estas funciones por primera vez, al abrir la aplicación esta se conecta al servidor del desarrollador para comprobar el buzón y el número de vales que se tienen. No se recopilan nombres, números de teléfono ni correos electrónicos."
+    "Práctica de Apocalipsis (en adelante, el «Juego») no tiene registro de usuarios ni inicio de sesión, y tampoco incluye publicidad, compras dentro de la aplicación, herramientas de análisis ni herramientas de informe automático de errores. El progreso del juego se guarda únicamente en el dispositivo y se puede jugar hasta el final sin conexión a internet.\n\nLa información sale del dispositivo únicamente cuando el jugador elige por sí mismo «Avisar al desarrollador» o «Invitar a un amigo» y acepta el aviso correspondiente, y cuando abre la «Clasificación» o sube una puntuación. Después de usar una de estas funciones por primera vez, al abrir la aplicación esta se conecta al servidor del desarrollador para comprobar el buzón y el número de vales que se tienen. No se recopilan nombres, números de teléfono ni correos electrónicos."
    ],
    [
     "Información que se guarda en el dispositivo",
@@ -276,12 +296,16 @@
     "Si utiliza la invitación de amigos, se guardan en el servidor el código de invitación, la hora en que se creó la invitación, los ID de instalación aleatorios del dispositivo que invita y del dispositivo que instala el juego tras recibir la invitación, y la hora de instalación del dispositivo invitado (en Android, la hora de instalación que comunica Google Play), y se utilizan para entregar recompensas y prevenir usos indebidos. También se envía la configuración regional del dispositivo (país), pero solo se utiliza para determinar si es un país en el que se dan recompensas por invitación y no se guarda. No se recibe el nombre ni los datos de contacto de la persona invitada, y el mensaje de invitación lo envía directamente el usuario con la aplicación que elija. Los registros se conservan durante 180 días después de que termine la invitación y luego se eliminan; puede borrarlos de inmediato con «Borrar registros enviados» del juego. No obstante, para evitar el uso indebido consistente en recibir de nuevo la misma recompensa, se conserva el número de veces que se ha recibido la recompensa por cada ID de instalación aleatorio."
    ],
    [
+    "Clasificación (opcional)",
+    "Si en la pantalla de fin de partida se pulsa «Subir a la clasificación», se envían al servidor del desarrollador la puntuación, el número de días resistidos, el tipo y la intensidad del desastre, el número de miembros de la familia, la versión de la aplicación y el apodo que el juego genera con palabras y números, junto con un ID de instalación aleatorio. El apodo, la puntuación, el número de días resistidos, el tipo y la intensidad del desastre y el número de miembros de la familia son visibles para los demás jugadores que abran la «Clasificación». El apodo no se puede escribir directamente, y no se reciben nombres ni datos de contacto. Los registros se conservan hasta que se pulse «Borrar registros enviados» del juego, momento en que se eliminan de inmediato."
+   ],
+   [
     "Vales",
     "El número de vales recibidos como recompensa por avisos e invitaciones, y el registro de los que se han dado y recibido, se guardan en el servidor por ID de instalación aleatorio. Para que se puedan seguir usando los vales que se tienen, se conservan hasta que se solicite su eliminación."
    ],
    [
     "Borrado de registros y derechos",
-    "Si en el menú «Avisar · Buzón · Invitar» del juego se pulsa «Borrar registros enviados», los registros de avisos e invitaciones del servidor se eliminan de inmediato. Permanecen los vales que se tienen, las recompensas aún no recibidas y el número de recompensas por ID de instalación, que sirve para impedir el uso fraudulento de volver a recibir la misma recompensa. Si desea que se eliminen también los registros restantes, oponerse a la clasificación por IA o consultar su información, indíquelo al correo electrónico que figura abajo. Como no conocemos su nombre, podremos pedirle lo necesario para localizar qué registros son los suyos."
+    "Si en el menú «Avisar · Buzón · Invitar» del juego se pulsa «Borrar registros enviados», los registros de avisos, invitaciones y clasificación del servidor se eliminan de inmediato. Permanecen los vales que se tienen, las recompensas aún no recibidas y el número de recompensas por ID de instalación, que sirve para impedir el uso fraudulento de volver a recibir la misma recompensa. Si desea que se eliminen también los registros restantes, oponerse a la clasificación por IA o consultar su información, indíquelo al correo electrónico que figura abajo. Como no conocemos su nombre, podremos pedirle lo necesario para localizar qué registros son los suyos."
    ],
    [
     "Encargados del tratamiento y transferencia internacional",
@@ -312,7 +336,7 @@
   "sections": [
    [
     "Résumé",
-    "Entraînement à l'Apocalypse (ci-après « le Jeu ») ne comporte ni inscription ni connexion, ni publicité, ni achats intégrés, ni outils d'analyse, ni outil de rapport d'erreurs automatique. La progression du jeu est enregistrée uniquement sur l'appareil, et il est possible de jouer jusqu'au bout sans connexion internet.\n\nDes informations ne quittent l'appareil que si le joueur choisit lui-même « Signaler au développeur » ou « Inviter un ami » et accepte les explications affichées. Après la première utilisation, l'application se connecte au serveur du développeur à chaque ouverture afin de vérifier la boîte aux lettres et le nombre de bons que vous possédez. Aucun nom, numéro de téléphone ni adresse e-mail n'est collecté."
+    "Entraînement à l'Apocalypse (ci-après « le Jeu ») ne comporte ni inscription ni connexion, ni publicité, ni achats intégrés, ni outils d'analyse, ni outil de rapport d'erreurs automatique. La progression du jeu est enregistrée uniquement sur l'appareil, et il est possible de jouer jusqu'au bout sans connexion internet.\n\nDes informations ne quittent l'appareil que si le joueur choisit lui-même « Signaler au développeur » ou « Inviter un ami » et accepte les explications affichées, ou lorsqu'il ouvre le « Classement » ou publie un score. Après la première utilisation, l'application se connecte au serveur du développeur à chaque ouverture afin de vérifier la boîte aux lettres et le nombre de bons que vous possédez. Aucun nom, numéro de téléphone ni adresse e-mail n'est collecté."
    ],
    [
     "Informations enregistrées sur l'appareil",
@@ -327,12 +351,16 @@
     "Invitation d'amis : si vous utilisez l'invitation d'amis, le code d'invitation, l'heure de création de l'invitation, les identifiants d'installation aléatoires de l'appareil qui invite et de l'appareil invité qui a installé le jeu, ainsi que l'heure d'installation de l'appareil invité (sur Android, l'heure d'installation indiquée par Google Play) sont enregistrés sur le serveur et servent à attribuer les récompenses et à prévenir les abus. Le réglage régional de l'appareil (le pays) est également transmis, mais il sert uniquement à déterminer si le pays donne droit à la récompense d'invitation, et il n'est pas enregistré. Le nom et les coordonnées de la personne invitée ne sont pas collectés, et le message d'invitation est envoyé directement par l'utilisateur, avec l'application de son choix. Les données sont conservées pendant 180 jours après la fin de l'invitation, puis supprimées, et vous pouvez les effacer immédiatement avec « Effacer les données envoyées » dans le jeu. Toutefois, afin d'empêcher les abus consistant à obtenir de nouveau la même récompense, le nombre de récompenses reçues est conservé pour chaque identifiant d'installation aléatoire."
    ],
    [
+    "Classement (facultatif)",
+    "Lorsque vous appuyez sur « Publier au classement » sur l'écran de fin de partie, le score, le nombre de jours tenus, le type et l'intensité de la catastrophe, le nombre de membres de la famille, la version de l'application et le pseudonyme généré par le jeu à partir de mots et de chiffres sont envoyés au serveur du développeur, avec l'identifiant d'installation aléatoire. Le pseudonyme, le score, le nombre de jours tenus, le type et l'intensité de la catastrophe et le nombre de membres de la famille sont visibles par les autres joueurs qui ouvrent le classement. Le pseudonyme ne peut pas être saisi par vous-même, et aucun nom ni coordonnée n'est collecté. Les données sont supprimées immédiatement lorsque vous appuyez sur « Effacer les données envoyées » dans le jeu, et sont conservées jusque-là."
+   ],
+   [
     "Bons",
     "Le nombre de bons obtenus en récompense de signalements et d'invitations, ainsi que l'historique des échanges, sont enregistrés sur le serveur pour chaque identifiant d'installation aléatoire. Afin que vous puissiez continuer à utiliser vos bons, ces données sont conservées jusqu'à ce que vous demandiez leur suppression."
    ],
    [
     "Effacement des données et droits",
-    "Lorsque vous appuyez sur « Effacer les données envoyées » dans le menu « Signaler · Courrier · Inviter » du jeu, les signalements et les enregistrements d'invitation présents sur le serveur sont immédiatement supprimés. Les bons que vous possédez, les récompenses non encore reçues, ainsi que le nombre de récompenses par identifiant d'installation, conservé pour empêcher les abus consistant à recevoir plusieurs fois la même récompense, sont conservés. Si vous souhaitez supprimer également les données restantes, refuser le tri par IA ou consulter vos informations, écrivez-nous à l'adresse e-mail ci-dessous. Comme nous ne connaissons pas votre nom, nous pourrons vous demander les éléments nécessaires pour retrouver les données concernées."
+    "Lorsque vous appuyez sur « Effacer les données envoyées » dans le menu « Signaler · Courrier · Inviter » du jeu, les signalements, les enregistrements d'invitation et les enregistrements du classement présents sur le serveur sont immédiatement supprimés. Les bons que vous possédez, les récompenses non encore reçues, ainsi que le nombre de récompenses par identifiant d'installation, conservé pour empêcher les abus consistant à recevoir plusieurs fois la même récompense, sont conservés. Si vous souhaitez supprimer également les données restantes, refuser le tri par IA ou consulter vos informations, écrivez-nous à l'adresse e-mail ci-dessous. Comme nous ne connaissons pas votre nom, nous pourrons vous demander les éléments nécessaires pour retrouver les données concernées."
    ],
    [
     "Sous-traitance et transfert à l'étranger",
@@ -363,7 +391,7 @@
   "sections": [
    [
     "Sintesi",
-    "Addestramento Apocalisse (di seguito il «Gioco») non prevede registrazione né login e non contiene pubblicità, acquisti in-app, strumenti di analisi né strumenti di segnalazione automatica degli errori. I progressi di gioco vengono salvati soltanto sul dispositivo ed è possibile giocare fino alla fine anche senza Internet.\n\nLe informazioni lasciano il dispositivo solo quando il giocatore sceglie di propria iniziativa «Segnala allo sviluppatore» o «Invita un amico» e accetta l'informativa. Dopo averne usata una almeno una volta, all'apertura dell'app il Gioco si collega al server dello sviluppatore per controllare la posta e il numero di buoni posseduti. Non raccogliamo nome, numero di telefono né indirizzo e-mail."
+    "Addestramento Apocalisse (di seguito il «Gioco») non prevede registrazione né login e non contiene pubblicità, acquisti in-app, strumenti di analisi né strumenti di segnalazione automatica degli errori. I progressi di gioco vengono salvati soltanto sul dispositivo ed è possibile giocare fino alla fine anche senza Internet.\n\nLe informazioni lasciano il dispositivo solo quando il giocatore sceglie di propria iniziativa «Segnala allo sviluppatore» o «Invita un amico» e accetta l'informativa, oppure quando apre la «Classifica» o pubblica un punteggio. Dopo averne usata una almeno una volta, all'apertura dell'app il Gioco si collega al server dello sviluppatore per controllare la posta e il numero di buoni posseduti. Non raccogliamo nome, numero di telefono né indirizzo e-mail."
    ],
    [
     "Informazioni salvate sul dispositivo",
@@ -378,12 +406,16 @@
     "Se usa l'invito agli amici, il codice di invito, l'ora in cui l'invito è stato creato, gli ID di installazione casuali del dispositivo che ha invitato e del dispositivo che ha installato l'app dopo l'invito, e l'ora di installazione del dispositivo invitato (su Android, l'ora di installazione comunicata da Google Play) vengono salvati sul server e usati per assegnare la ricompensa e prevenire usi illeciti. Insieme viene inviata anche l'impostazione regionale del dispositivo (il paese), ma è usata solo per stabilire se il paese è tra quelli in cui è prevista la ricompensa per l'invito e non viene salvata. Non vengono raccolti il nome né i recapiti della persona invitata, e il messaggio di invito viene inviato direttamente dall'utente tramite l'app da lui scelta. I dati vengono conservati per 180 giorni dopo la conclusione dell'invito e poi eliminati; possono essere cancellati subito con «Cancella i dati inviati» nel gioco. Tuttavia, per impedire usi illeciti volti a ottenere più volte la stessa ricompensa, viene conservato il numero di ricompense ricevute per ciascun ID di installazione casuale."
    ],
    [
+    "Classifica (facoltativo)",
+    "Se nella schermata di fine partita tocchi «Pubblica in classifica», il punteggio, il numero di giorni di sopravvivenza, il tipo e l'intensità della calamità, il numero di componenti della famiglia, la versione dell'app e il soprannome generato dal Gioco con parole e numeri vengono inviati al server dello sviluppatore insieme all'ID di installazione casuale. Il soprannome, il punteggio, il numero di giorni di sopravvivenza, il tipo e l'intensità della calamità e il numero di componenti della famiglia sono visibili agli altri giocatori che aprono la classifica. Il soprannome non può essere scritto direttamente e non raccogliamo nome né recapiti. I dati vengono conservati fino a quando non tocchi «Cancella i dati inviati» nel Gioco, e vengono cancellati subito."
+   ],
+   [
     "Buoni",
     "Il numero di buoni ottenuti come ricompensa per segnalazioni e inviti e lo storico di quelli ricevuti e utilizzati vengono salvati sul server per ciascun ID di installazione casuale. Per consentirti di continuare a usare i buoni che possiedi, vengono conservati finché non ne richiedi la cancellazione."
    ],
    [
     "Cancellazione dei dati e diritti",
-    "Se nel menu «Segnala · Posta · Invita» del Gioco tocchi «Cancella i dati inviati», le segnalazioni e i dati degli inviti presenti sul server vengono cancellati subito. Restano i buoni posseduti, le ricompense non ancora ritirate e il numero di ricompense per ID di installazione, necessario a impedire l'uso fraudolento che consiste nel ricevere più volte la stessa ricompensa. Se desideri cancellare anche i dati rimasti, opporti alla classificazione tramite IA o consultare i tuoi dati, scrivi all'indirizzo e-mail indicato di seguito. Poiché non conosciamo il tuo nome, potremmo chiederti le informazioni necessarie per individuare quali dati siano tuoi."
+    "Se nel menu «Segnala · Posta · Invita» del Gioco tocchi «Cancella i dati inviati», le segnalazioni, i dati degli inviti e i dati della classifica presenti sul server vengono cancellati subito. Restano i buoni posseduti, le ricompense non ancora ritirate e il numero di ricompense per ID di installazione, necessario a impedire l'uso fraudolento che consiste nel ricevere più volte la stessa ricompensa. Se desideri cancellare anche i dati rimasti, opporti alla classificazione tramite IA o consultare i tuoi dati, scrivi all'indirizzo e-mail indicato di seguito. Poiché non conosciamo il tuo nome, potremmo chiederti le informazioni necessarie per individuare quali dati siano tuoi."
    ],
    [
     "Trattamento affidato a terzi e trasferimento all'estero",
@@ -414,7 +446,7 @@
   "sections": [
    [
     "Resumo",
-    "Treino para o Apocalipse (doravante, o «Jogo») não possui cadastro nem login, e também não possui anúncios, compras no aplicativo, ferramentas de análise nem ferramentas de relatório automático de erros. O progresso do jogo é salvo apenas no aparelho, e é possível jogar até o fim mesmo sem internet.\n\nAs informações só saem do aparelho quando o jogador escolhe diretamente «Avisar o desenvolvedor» ou «Convidar amigos» e concorda com o aviso. Depois de usar uma dessas funções uma vez, o aplicativo se conecta ao servidor do desenvolvedor ao ser aberto, para verificar a caixa de correio e a quantidade de vales que você possui. Não recebemos nome, número de telefone nem e-mail."
+    "Treino para o Apocalipse (doravante, o «Jogo») não possui cadastro nem login, e também não possui anúncios, compras no aplicativo, ferramentas de análise nem ferramentas de relatório automático de erros. O progresso do jogo é salvo apenas no aparelho, e é possível jogar até o fim mesmo sem internet.\n\nAs informações só saem do aparelho quando o jogador escolhe diretamente «Avisar o desenvolvedor» ou «Convidar amigos» e concorda com o aviso, e quando abre o «Ranking» ou envia uma pontuação. Depois de usar uma dessas funções uma vez, o aplicativo se conecta ao servidor do desenvolvedor ao ser aberto, para verificar a caixa de correio e a quantidade de vales que você possui. Não recebemos nome, número de telefone nem e-mail."
    ],
    [
     "Informações salvas no dispositivo",
@@ -429,12 +461,16 @@
     "Ao usar o convite de amigos, são armazenados no servidor o código de convite, o horário em que o convite foi criado, os IDs de instalação aleatórios do dispositivo que convidou e do dispositivo que instalou após receber o convite, e o horário de instalação do dispositivo convidado (no Android, o horário de instalação informado pelo Google Play). Esses dados são usados para conceder recompensas e prevenir uso indevido. A configuração regional do dispositivo (país) também é enviada, mas é usada apenas para definir se o país oferece recompensa por convite, e não é armazenada. Não coletamos o nome nem o contato da pessoa convidada, e a mensagem de convite é enviada diretamente pelo usuário, por meio do aplicativo que ele escolher. Os registros são mantidos por 180 dias após o término do convite e depois excluídos, e podem ser apagados imediatamente por meio de “Apagar registros enviados” no jogo. No entanto, para impedir o uso indevido para receber a mesma recompensa novamente, o número de vezes que a recompensa foi recebida é mantido por ID de instalação aleatório."
    ],
    [
+    "Ranking (opcional)",
+    "Ao tocar em «Enviar ao ranking» na tela exibida ao fim da partida, são enviados ao servidor do desenvolvedor a pontuação, o número de dias resistidos, o tipo e a intensidade do desastre, o número de membros da família, a versão do aplicativo e um apelido gerado pelo jogo com palavras e números, junto com o ID de instalação aleatório. O apelido, a pontuação, o número de dias resistidos, o tipo e a intensidade do desastre e o número de membros da família ficam visíveis para os outros jogadores que abrirem o «Ranking». O apelido não pode ser digitado diretamente, e não recebemos nome nem contato. Os registros são apagados imediatamente ao tocar em «Apagar registros enviados» no jogo, e são mantidos até esse momento."
+   ],
+   [
     "Vales",
     "A quantidade de vales recebidos como recompensa por relatos e convites, bem como o histórico de recebimentos e envios, é armazenada no servidor por ID de instalação aleatório. Para que você possa continuar usando os vales que possui, esses dados são mantidos até que você solicite sua exclusão."
    ],
    [
     "Exclusão de registros e direitos",
-    "Ao tocar em «Apagar registros enviados» no menu «Reportar · Correio · Convidar» do jogo, os registros de relatos e convites no servidor são apagados imediatamente. Permanecem os vales que você possui, as recompensas ainda não recebidas e o número de recompensas por ID de instalação, mantido para impedir o uso indevido de receber a mesma recompensa novamente. Se quiser que os registros restantes também sejam apagados, recusar a classificação por IA ou consultar suas informações, avise-nos pelo e-mail abaixo. Como não sabemos o seu nome, poderemos perguntar o que for necessário para localizar o seu registro."
+    "Ao tocar em «Apagar registros enviados» no menu «Reportar · Correio · Convidar» do jogo, os registros de relatos, convites e ranking no servidor são apagados imediatamente. Permanecem os vales que você possui, as recompensas ainda não recebidas e o número de recompensas por ID de instalação, mantido para impedir o uso indevido de receber a mesma recompensa novamente. Se quiser que os registros restantes também sejam apagados, recusar a classificação por IA ou consultar suas informações, avise-nos pelo e-mail abaixo. Como não sabemos o seu nome, poderemos perguntar o que for necessário para localizar o seu registro."
    ],
    [
     "Tratamento por terceiros e transferência internacional",
@@ -465,7 +501,7 @@
   "sections": [
    [
     "Кратко",
-    "В «Тренировке к апокалипсису» (далее — «Игра») нет регистрации и входа в аккаунт, нет рекламы, внутриигровых покупок, инструментов аналитики и инструментов автоматической отправки отчётов об ошибках. Прогресс игры хранится только на устройстве, и играть до конца можно без интернета.\n\nИнформация покидает устройство только в том случае, если игрок сам выбирает «Сообщить разработчику» или «Позвать друга» и соглашается с пояснением. После первого использования при открытии приложения происходит подключение к серверу разработчика, чтобы проверить почту и количество имеющихся ваучеров. Имя, номер телефона и адрес электронной почты не запрашиваются."
+    "В «Тренировке к апокалипсису» (далее — «Игра») нет регистрации и входа в аккаунт, нет рекламы, внутриигровых покупок, инструментов аналитики и инструментов автоматической отправки отчётов об ошибках. Прогресс игры хранится только на устройстве, и играть до конца можно без интернета.\n\nИнформация покидает устройство только в том случае, если игрок сам выбирает «Сообщить разработчику» или «Позвать друга» и соглашается с пояснением, а также когда он открывает «Рейтинг» или отправляет счёт. После первого использования при открытии приложения происходит подключение к серверу разработчика, чтобы проверить почту и количество имеющихся ваучеров. Имя, номер телефона и адрес электронной почты не запрашиваются."
    ],
    [
     "Информация, которая хранится на устройстве",
@@ -480,12 +516,16 @@
     "При использовании приглашения друзей на сервере сохраняются код приглашения, время создания приглашения, случайные идентификаторы установки устройства, приславшего приглашение, и устройства, на котором приложение было установлено по приглашению, а также время установки на приглашённом устройстве (для Android это время установки, которое сообщает Google Play). Эти данные используются для выдачи наград и предотвращения злоупотреблений. Региональная настройка устройства (страна) также передаётся, но используется только для определения того, предоставляется ли в этой стране награда за приглашение, и не сохраняется. Имя и контактные данные приглашённого человека не собираются, а сообщение с приглашением пользователь отправляет сам через выбранное им приложение. Записи хранятся 180 дней после завершения приглашения, после чего удаляются; их можно сразу удалить с помощью пункта «Удалить отправленные данные» в игре. Однако для предотвращения злоупотреблений, при которых одна и та же награда получается повторно, количество полученных наград по каждому случайному идентификатору установки сохраняется."
    ],
    [
+    "Рейтинг (по желанию)",
+    "Если на экране после окончания игры нажать «Отправить в рейтинг», на сервер разработчика вместе со случайным идентификатором установки будут отправлены счёт, количество продержавшихся дней, вид и сила бедствия, количество членов семьи, версия приложения, а также псевдоним, который игра составляет из слов и цифр. Псевдоним, счёт, количество продержавшихся дней, вид и сила бедствия и количество членов семьи видны другим игрокам, которые открывают «Рейтинг». Псевдоним нельзя ввести самостоятельно; имя и контактные данные не запрашиваются. Запись удаляется сразу после нажатия «Удалить отправленные данные» в игре, а до этого момента хранится."
+   ],
+   [
     "Ваучеры",
     "Количество ваучеров, полученных в качестве награды за сообщения и приглашения, и записи об их получении и расходовании хранятся на сервере по случайным идентификаторам установки. Чтобы вы могли и дальше пользоваться имеющимися ваучерами, эти данные хранятся до тех пор, пока вы не попросите их удалить."
    ],
    [
     "Удаление записей и права",
-    "Если в меню игры «Сообщить · Почта · Позвать» нажать «Удалить отправленные данные», записи о сообщениях и приглашениях на сервере будут сразу удалены. Останутся имеющиеся ваучеры, ещё не полученные награды, а также количество полученных наград по каждому идентификатору установки, которое нужно, чтобы не допустить повторного получения одной и той же награды. Если вы хотите удалить и оставшиеся записи, отказаться от классификации с помощью ИИ или узнать, какие данные о вас хранятся, сообщите об этом по электронной почте ниже. Поскольку нам неизвестно ваше имя, мы можем уточнить у вас сведения, необходимые для поиска нужных записей."
+    "Если в меню игры «Сообщить · Почта · Позвать» нажать «Удалить отправленные данные», записи о сообщениях, приглашениях и рейтинге на сервере будут сразу удалены. Останутся имеющиеся ваучеры, ещё не полученные награды, а также количество полученных наград по каждому идентификатору установки, которое нужно, чтобы не допустить повторного получения одной и той же награды. Если вы хотите удалить и оставшиеся записи, отказаться от классификации с помощью ИИ или узнать, какие данные о вас хранятся, сообщите об этом по электронной почте ниже. Поскольку нам неизвестно ваше имя, мы можем уточнить у вас сведения, необходимые для поиска нужных записей."
    ],
    [
     "Поручение обработки и передача за границу",
