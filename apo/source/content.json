@@ -30,7 +30,7 @@
    ],
    [
     "기록 지우기와 권리",
-    "게임의 「알리기 · 우편 · 초대」 메뉴에서 「보낸 기록 지우기」를 누르면 서버의 제보·초대·순위표 기록을 바로 지웁니다. 가진 상품권, 아직 받지 않은 보상, 그리고 같은 보상을 다시 받는 부정 이용을 막기 위한 설치 ID별 보상 횟수는 남습니다. 남은 기록까지 지우거나 AI 분류를 거부하거나 내 정보를 보고 싶으면 아래 이메일로 알려 주세요. 이름을 모르므로 어느 기록인지 찾는 데 필요한 것을 여쭐 수 있습니다."
+    "게임의 「우편 · 초대」 메뉴에서 「보낸 기록 지우기」를 누르면 서버의 제보·초대·순위표 기록을 바로 지웁니다. 가진 상품권, 아직 받지 않은 보상, 그리고 같은 보상을 다시 받는 부정 이용을 막기 위한 설치 ID별 보상 횟수는 남습니다. 남은 기록까지 지우거나 AI 분류를 거부하거나 내 정보를 보고 싶으면 아래 이메일로 알려 주세요. 이름을 모르므로 어느 기록인지 찾는 데 필요한 것을 여쭐 수 있습니다."
    ],
    [
     "처리 위탁과 국외 이전",
@@ -85,7 +85,7 @@
    ],
    [
     "Deleting records and your rights",
-    "If you tap \"Delete sent records\" in the game's \"Report · Mail · Invite\" menu, your report, invitation, and leaderboard records on the server are deleted immediately. The vouchers you have, rewards you have not yet received, and the number of rewards per installation ID, which is kept to prevent misuse such as receiving the same reward again, remain. If you want the remaining records deleted, want to refuse AI sorting, or want to see your information, please contact us at the email address below. Because we do not know your name, we may ask you for what we need to find which records are yours."
+    "If you tap \"Delete sent records\" in the game's \"Mail · Invites\" menu, your report, invitation, and leaderboard records on the server are deleted immediately. The vouchers you have, rewards you have not yet received, and the number of rewards per installation ID, which is kept to prevent misuse such as receiving the same reward again, remain. If you want the remaining records deleted, want to refuse AI sorting, or want to see your information, please contact us at the email address below. Because we do not know your name, we may ask you for what we need to find which records are yours."
    ],
    [
     "Processing entrusted to others and transfer abroad",
@@ -140,7 +140,7 @@
    ],
    [
     "記録の削除と権利",
-    "ゲームの「報告 · 郵便受け · 招待」メニューで「送信記録を削除」を押すと、サーバー上の報告・招待・ランキングの記録がすぐに削除されます。所持している商品券、まだ受け取っていない報酬、そして同じ報酬を再び受け取る不正利用を防ぐためのインストールIDごとの報酬回数は残ります。残った記録まで削除したい場合、AIによる分類を拒否したい場合、または自分の情報を確認したい場合は、下記のメールアドレスにご連絡ください。名前を把握していないため、どの記録かを特定するために必要な事項をお尋ねすることがあります。"
+    "ゲームの「郵便・招待」メニューで「送信記録を削除」を押すと、サーバー上の報告・招待・ランキングの記録がすぐに削除されます。所持している商品券、まだ受け取っていない報酬、そして同じ報酬を再び受け取る不正利用を防ぐためのインストールIDごとの報酬回数は残ります。残った記録まで削除したい場合、AIによる分類を拒否したい場合、または自分の情報を確認したい場合は、下記のメールアドレスにご連絡ください。名前を把握していないため、どの記録かを特定するために必要な事項をお尋ねすることがあります。"
    ],
    [
     "処理の委託と国外への移転",
@@ -195,7 +195,7 @@
    ],
    [
     "删除记录与权利",
-    "在游戏的「反馈 · 邮箱 · 邀请」菜单中点击「删除已发送的记录」,服务器上的反馈、邀请和排行榜记录会立即删除。所持有的礼券、尚未领取的奖励,以及为防止重复领取同一奖励的不正当使用而按安装 ID 记录的奖励次数会保留。如果您希望删除保留的记录、拒绝 AI 分类或查看我的信息,请发送电子邮件至下方邮箱告知我们。由于我们不知道您的姓名,可能会向您询问查找相关记录所需的信息。"
+    "在游戏的「邮件 · 邀请」菜单中点击「删除已发送的记录」,服务器上的反馈、邀请和排行榜记录会立即删除。所持有的礼券、尚未领取的奖励,以及为防止重复领取同一奖励的不正当使用而按安装 ID 记录的奖励次数会保留。如果您希望删除保留的记录、拒绝 AI 分类或查看我的信息,请发送电子邮件至下方邮箱告知我们。由于我们不知道您的姓名,可能会向您询问查找相关记录所需的信息。"
    ],
    [
     "委托处理与向境外传输",
@@ -250,7 +250,7 @@
    ],
    [
     "Aufzeichnungen löschen und Rechte",
-    "Wenn Sie im Menü „Melden · Post · Einladen“ des Spiels „Gesendete Daten löschen“ drücken, werden Ihre Meldungen, Einladungsaufzeichnungen und Bestenlisten-Einträge auf dem Server sofort gelöscht. Vorhandene Gutscheine, noch nicht abgeholte Belohnungen sowie die Anzahl der Belohnungen pro Installations-ID, die verhindert, dass dieselbe Belohnung missbräuchlich erneut erlangt wird, bleiben erhalten. Wenn Sie auch die verbleibenden Aufzeichnungen löschen, der KI-Einstufung widersprechen oder Ihre Daten einsehen möchten, teilen Sie uns das bitte an die unten stehende E-Mail-Adresse mit. Da wir Ihren Namen nicht kennen, können wir Sie nach Angaben fragen, die zum Auffinden der Aufzeichnungen nötig sind."
+    "Wenn Sie im Menü „Post · Einladungen“ des Spiels „Gesendete Daten löschen“ drücken, werden Ihre Meldungen, Einladungsaufzeichnungen und Bestenlisten-Einträge auf dem Server sofort gelöscht. Vorhandene Gutscheine, noch nicht abgeholte Belohnungen sowie die Anzahl der Belohnungen pro Installations-ID, die verhindert, dass dieselbe Belohnung missbräuchlich erneut erlangt wird, bleiben erhalten. Wenn Sie auch die verbleibenden Aufzeichnungen löschen, der KI-Einstufung widersprechen oder Ihre Daten einsehen möchten, teilen Sie uns das bitte an die unten stehende E-Mail-Adresse mit. Da wir Ihren Namen nicht kennen, können wir Sie nach Angaben fragen, die zum Auffinden der Aufzeichnungen nötig sind."
    ],
    [
     "Auftragsverarbeitung und Übermittlung ins Ausland",
@@ -305,7 +305,7 @@
    ],
    [
     "Borrado de registros y derechos",
-    "Si en el menú «Avisar · Buzón · Invitar» del juego se pulsa «Borrar registros enviados», los registros de avisos, invitaciones y clasificación del servidor se eliminan de inmediato. Permanecen los vales que se tienen, las recompensas aún no recibidas y el número de recompensas por ID de instalación, que sirve para impedir el uso fraudulento de volver a recibir la misma recompensa. Si desea que se eliminen también los registros restantes, oponerse a la clasificación por IA o consultar su información, indíquelo al correo electrónico que figura abajo. Como no conocemos su nombre, podremos pedirle lo necesario para localizar qué registros son los suyos."
+    "Si en el menú «Correo · Invitaciones» del juego se pulsa «Borrar registros enviados», los registros de avisos, invitaciones y clasificación del servidor se eliminan de inmediato. Permanecen los vales que se tienen, las recompensas aún no recibidas y el número de recompensas por ID de instalación, que sirve para impedir el uso fraudulento de volver a recibir la misma recompensa. Si desea que se eliminen también los registros restantes, oponerse a la clasificación por IA o consultar su información, indíquelo al correo electrónico que figura abajo. Como no conocemos su nombre, podremos pedirle lo necesario para localizar qué registros son los suyos."
    ],
    [
     "Encargados del tratamiento y transferencia internacional",
@@ -360,7 +360,7 @@
    ],
    [
     "Effacement des données et droits",
-    "Lorsque vous appuyez sur « Effacer les données envoyées » dans le menu « Signaler · Courrier · Inviter » du jeu, les signalements, les enregistrements d'invitation et les enregistrements du classement présents sur le serveur sont immédiatement supprimés. Les bons que vous possédez, les récompenses non encore reçues, ainsi que le nombre de récompenses par identifiant d'installation, conservé pour empêcher les abus consistant à recevoir plusieurs fois la même récompense, sont conservés. Si vous souhaitez supprimer également les données restantes, refuser le tri par IA ou consulter vos informations, écrivez-nous à l'adresse e-mail ci-dessous. Comme nous ne connaissons pas votre nom, nous pourrons vous demander les éléments nécessaires pour retrouver les données concernées."
+    "Lorsque vous appuyez sur « Effacer les données envoyées » dans le menu « Courrier · Invitations » du jeu, les signalements, les enregistrements d'invitation et les enregistrements du classement présents sur le serveur sont immédiatement supprimés. Les bons que vous possédez, les récompenses non encore reçues, ainsi que le nombre de récompenses par identifiant d'installation, conservé pour empêcher les abus consistant à recevoir plusieurs fois la même récompense, sont conservés. Si vous souhaitez supprimer également les données restantes, refuser le tri par IA ou consulter vos informations, écrivez-nous à l'adresse e-mail ci-dessous. Comme nous ne connaissons pas votre nom, nous pourrons vous demander les éléments nécessaires pour retrouver les données concernées."
    ],
    [
     "Sous-traitance et transfert à l'étranger",
@@ -415,7 +415,7 @@
    ],
    [
     "Cancellazione dei dati e diritti",
-    "Se nel menu «Segnala · Posta · Invita» del Gioco tocchi «Cancella i dati inviati», le segnalazioni, i dati degli inviti e i dati della classifica presenti sul server vengono cancellati subito. Restano i buoni posseduti, le ricompense non ancora ritirate e il numero di ricompense per ID di installazione, necessario a impedire l'uso fraudolento che consiste nel ricevere più volte la stessa ricompensa. Se desideri cancellare anche i dati rimasti, opporti alla classificazione tramite IA o consultare i tuoi dati, scrivi all'indirizzo e-mail indicato di seguito. Poiché non conosciamo il tuo nome, potremmo chiederti le informazioni necessarie per individuare quali dati siano tuoi."
+    "Se nel menu «Posta · Inviti» del Gioco tocchi «Cancella i dati inviati», le segnalazioni, i dati degli inviti e i dati della classifica presenti sul server vengono cancellati subito. Restano i buoni posseduti, le ricompense non ancora ritirate e il numero di ricompense per ID di installazione, necessario a impedire l'uso fraudolento che consiste nel ricevere più volte la stessa ricompensa. Se desideri cancellare anche i dati rimasti, opporti alla classificazione tramite IA o consultare i tuoi dati, scrivi all'indirizzo e-mail indicato di seguito. Poiché non conosciamo il tuo nome, potremmo chiederti le informazioni necessarie per individuare quali dati siano tuoi."
    ],
    [
     "Trattamento affidato a terzi e trasferimento all'estero",
@@ -470,7 +470,7 @@
    ],
    [
     "Exclusão de registros e direitos",
-    "Ao tocar em «Apagar registros enviados» no menu «Reportar · Correio · Convidar» do jogo, os registros de relatos, convites e ranking no servidor são apagados imediatamente. Permanecem os vales que você possui, as recompensas ainda não recebidas e o número de recompensas por ID de instalação, mantido para impedir o uso indevido de receber a mesma recompensa novamente. Se quiser que os registros restantes também sejam apagados, recusar a classificação por IA ou consultar suas informações, avise-nos pelo e-mail abaixo. Como não sabemos o seu nome, poderemos perguntar o que for necessário para localizar o seu registro."
+    "Ao tocar em «Apagar registros enviados» no menu «Correio · Convites» do jogo, os registros de relatos, convites e ranking no servidor são apagados imediatamente. Permanecem os vales que você possui, as recompensas ainda não recebidas e o número de recompensas por ID de instalação, mantido para impedir o uso indevido de receber a mesma recompensa novamente. Se quiser que os registros restantes também sejam apagados, recusar a classificação por IA ou consultar suas informações, avise-nos pelo e-mail abaixo. Como não sabemos o seu nome, poderemos perguntar o que for necessário para localizar o seu registro."
    ],
    [
     "Tratamento por terceiros e transferência internacional",
@@ -525,7 +525,7 @@
    ],
    [
     "Удаление записей и права",
-    "Если в меню игры «Сообщить · Почта · Позвать» нажать «Удалить отправленные данные», записи о сообщениях, приглашениях и рейтинге на сервере будут сразу удалены. Останутся имеющиеся ваучеры, ещё не полученные награды, а также количество полученных наград по каждому идентификатору установки, которое нужно, чтобы не допустить повторного получения одной и той же награды. Если вы хотите удалить и оставшиеся записи, отказаться от классификации с помощью ИИ или узнать, какие данные о вас хранятся, сообщите об этом по электронной почте ниже. Поскольку нам неизвестно ваше имя, мы можем уточнить у вас сведения, необходимые для поиска нужных записей."
+    "Если в меню игры «Почта · Приглашения» нажать «Удалить отправленные данные», записи о сообщениях, приглашениях и рейтинге на сервере будут сразу удалены. Останутся имеющиеся ваучеры, ещё не полученные награды, а также количество полученных наград по каждому идентификатору установки, которое нужно, чтобы не допустить повторного получения одной и той же награды. Если вы хотите удалить и оставшиеся записи, отказаться от классификации с помощью ИИ или узнать, какие данные о вас хранятся, сообщите об этом по электронной почте ниже. Поскольку нам неизвестно ваше имя, мы можем уточнить у вас сведения, необходимые для поиска нужных записей."
    ],
    [
     "Поручение обработки и передача за границу",
